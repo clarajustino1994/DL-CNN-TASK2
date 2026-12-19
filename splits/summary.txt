@@ -1,0 +1,81 @@
+split         images  classes
+train          33359       43
+val             5850       43
+test_seen      12630       43
+unseen_val      1489       26
+unseen_test     1489       26
+
+SEEN (GTSRB)
+  id  name                                             train         val   test_seen
+   0  Speed limit (20km/h)                               180          30          60
+   1  Speed limit (30km/h)                              1890         330         720
+   2  Speed limit (50km/h)                              1920         330         750
+   3  Speed limit (60km/h)                              1200         210         450
+   4  Speed limit (70km/h)                              1680         300         660
+   5  Speed limit (80km/h)                              1590         270         630
+   6  End of speed limit (80km/h)                        360          60         150
+   7  Speed limit (100km/h)                             1230         210         450
+   8  Speed limit (120km/h)                             1200         210         450
+   9  No passing                                        1260         210         480
+  10  No passing for vehicles over 3.5t                 1710         300         660
+  11  Right-of-way at next intersection                 1110         210         420
+  12  Priority road                                     1800         300         690
+  13  Yield                                             1830         330         720
+  14  Stop                                               660         120         270
+  15  No vehicles                                        540          90         210
+  16  Vehicles over 3.5t prohibited                      360          60         150
+  17  No entry                                           930         180         360
+  18  General caution                                   1020         180         390
+  19  Dangerous curve left                               180          30          60
+  20  Dangerous curve right                              300          60          90
+  21  Double curve                                       270          60          90
+  22  Bumpy road                                         330          60         120
+  23  Slippery road                                      420          90         150
+  24  Road narrows on the right                          240          30          90
+  25  Road work                                         1260         240         480
+  26  Traffic signals                                    510          90         180
+  27  Pedestrians                                        210          30          60
+  28  Children crossing                                  450          90         150
+  29  Bicycles crossing                                  240          30          90
+  30  Beware of ice/snow                                 390          60         150
+  31  Wild animals crossing                              660         120         270
+  32  End of all speed and passing limits                210          30          60
+  33  Turn right ahead                                   599          90         210
+  34  Turn left ahead                                    360          60         120
+  35  Ahead only                                        1020         180         390
+  36  Go straight or right                               330          60         120
+  37  Go straight or left                                180          30          60
+  38  Keep right                                        1770         300         690
+  39  Keep left                                          240          60          90
+  40  Roundabout mandatory                               300          60          90
+  41  End of no passing                                  210          30          60
+  42  End of no passing for vehicles over 3.5t           210          30          90
+
+UNSEEN (TSRD)
+  id  name                                        unseen_val unseen_test
+   8  No straight or left turn                            11          11
+   9  No straight or right turn                            1           1
+  10  No straight ahead                                   65          65
+  11  No left turn                                       123         123
+  12  No left or right turn                               59          59
+  13  No right turn                                       64          64
+  15  No U-turn                                           29          29
+  16  No motor vehicles                                  109         109
+  17  No honking                                          96          96
+  23  Turn left or right                                   8           8
+  28  Motor vehicles only                                257         257
+  29  Honk                                                35          35
+  30  Bicycle lane                                        92          92
+  31  U-turn                                              30          30
+  32  Detour left or right (warning)                       8           8
+  40  Steep descent                                       20          20
+  41  Steep ascent                                        13          13
+  42  Slow down                                           25          25
+  43  Side road on the right                              94          94
+  44  Side road on the left                               27          27
+  45  Village                                             13          13
+  47  Railway crossing without barrier                    11          11
+  50  Railway crossing with barrier                       38          38
+  51  Accident-prone area                                  6           6
+  54  No parking                                         250         250
+  57  Stop for inspection                                  5           5
