@@ -143,28 +143,46 @@ def gtsrb_rows(csv_name):
     return rows
 
 
+def png_size(path):
+    """(width, height) read from the PNG header."""
+    with open(path, "rb") as f:
+        head = f.read(24)
+    assert head[:8] == b"\x89PNG\r\n\x1a\n", f"{path} is not a PNG"
+    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+
 def tsrd_rows():
-    rows, done = [], set()
+    annotations = defaultdict(list)
     with open(TSRD_DIR / "annotations.csv", newline="") as f:
         for r in csv.DictReader(f):
-            cid = int(r["category"])
-            # 166 files are annotated twice (same class): keep the first box.
-            if cid not in TSRD_UNSEEN or r["file_name"] in done:
-                continue
-            done.add(r["file_name"])
-            rows.append(
-                {
-                    "path": (TSRD_DIR / "images" / r["file_name"]).as_posix(),
-                    "dataset": "tsrd",
-                    "class_id": cid,
-                    "label": -1,
-                    "class_name": TSRD_UNSEEN[cid],
-                    "x1": r["x1"],
-                    "y1": r["y1"],
-                    "x2": r["x2"],
-                    "y2": r["y2"],
-                }
-            )
+            if int(r["category"]) in TSRD_UNSEEN:
+                annotations[r["file_name"]].append(r)
+
+    rows = []
+    for name, found in annotations.items():
+        path = TSRD_DIR / "images" / name
+        # 166 files are annotated twice (same class), once for another version
+        # of the image: keep the box made for an image of this size.
+        if len(found) > 1:
+            size = png_size(path)
+            found = [
+                r for r in found if (int(r["width"]), int(r["height"])) == size
+            ] or found
+        r = found[0]
+        cid = int(r["category"])
+        rows.append(
+            {
+                "path": path.as_posix(),
+                "dataset": "tsrd",
+                "class_id": cid,
+                "label": -1,
+                "class_name": TSRD_UNSEEN[cid],
+                "x1": r["x1"],
+                "y1": r["y1"],
+                "x2": r["x2"],
+                "y2": r["y2"],
+            }
+        )
     return rows
 
 
