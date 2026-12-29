@@ -14,46 +14,22 @@ analysis steps in outputs/classifier/:
     probs_<split>.npy          softmax probabilities (N x 43)
 
 The pretrained weights must be a local file: MareNostrum has no internet.
-    python train_classifier.py --weights weights/resnet18-f37072fd.pth
+    python -m src.train.train_classifier --weights weights/resnet18-f37072fd.pth
 """
 
 import argparse
 import csv
-import math
-import random
 import time
 from pathlib import Path
 
 import numpy as np
 import torch
 from torch import nn
-from torch.utils.data import DataLoader
-from torchvision import models
 
-from dataset import SignDataset, get_transform
+from src.models.classifier import build_classifier
+from src.train.utils import get_device, make_loader, set_seed, warmup_cosine
 
-N_CLASSES = 43
 SPLITS = ["val", "test_seen", "unseen_val", "unseen_test"]
-
-
-def build_model(weights=None):
-    model = models.resnet18(weights=None)
-    if weights:
-        model.load_state_dict(torch.load(weights, map_location="cpu"))
-    model.fc = nn.Linear(model.fc.in_features, N_CLASSES)
-    return model
-
-
-def warmup_cosine(warmup_steps, total_steps):
-    """LR factor per step: linear warmup, then cosine decay to 0 (session 2)."""
-
-    def factor(step):
-        if step < warmup_steps:
-            return (step + 1) / warmup_steps
-        progress = (step - warmup_steps) / max(1, total_steps - warmup_steps)
-        return 0.5 * (1 + math.cos(math.pi * progress))
-
-    return factor
 
 
 def run_epoch(model, loader, device, optimizer=None, scheduler=None):
@@ -135,35 +111,19 @@ def main():
     p.add_argument("--seed", type=int, default=42)
     args = p.parse_args()
 
-    random.seed(args.seed)
-    np.random.seed(args.seed)
-    torch.manual_seed(args.seed)
-    if torch.cuda.is_available():
-        device = torch.device("cuda")
-    elif torch.backends.mps.is_available():  # Apple Silicon GPU (local runs)
-        device = torch.device("mps")
-    else:
-        device = torch.device("cpu")
+    set_seed(args.seed)
+    device = get_device()
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"device {device}, args {vars(args)}", flush=True)
 
     def loader(split, train=False):
-        ds = SignDataset(
-            f"splits/{split}.csv", get_transform(args.image_size, train=train)
-        )
-        return DataLoader(
-            ds,
-            batch_size=args.batch_size,
-            shuffle=train,
-            num_workers=args.workers,
-            # keep workers alive between epochs (on macOS they would otherwise
-            # be re-created and re-copy all cached images every epoch)
-            persistent_workers=args.workers > 0,
+        return make_loader(
+            split, args.image_size, args.batch_size, args.workers, train=train
         )
 
     train_loader, val_loader = loader("train", train=True), loader("val")
-    model = build_model(args.weights).to(device)
+    model = build_classifier(args.weights).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
     )
