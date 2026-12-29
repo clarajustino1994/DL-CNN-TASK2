@@ -15,6 +15,8 @@ analysis steps in outputs/classifier/:
 
 The pretrained weights must be a local file: MareNostrum has no internet.
     python -m src.train.train_classifier --weights weights/resnet18-f37072fd.pth
+Only redo the predictions (e.g. after the splits changed), without training:
+    python -m src.train.train_classifier --eval-only
 """
 
 import argparse
@@ -29,7 +31,7 @@ from torch import nn
 from src.models.classifier import build_classifier
 from src.train.utils import get_device, make_loader, set_seed, warmup_cosine
 
-SPLITS = ["val", "test_seen", "unseen_val", "unseen_test"]
+SPLITS = ["val", "test_seen", "unseen_test"]
 
 
 def run_epoch(model, loader, device, optimizer=None, scheduler=None):
@@ -109,6 +111,11 @@ def main():
     )
     p.add_argument("--workers", type=int, default=8)
     p.add_argument("--seed", type=int, default=42)
+    p.add_argument(
+        "--eval-only",
+        action="store_true",
+        help="skip training: predict every split with the existing best.pt",
+    )
     args = p.parse_args()
 
     set_seed(args.seed)
@@ -122,6 +129,22 @@ def main():
             split, args.image_size, args.batch_size, args.workers, train=train
         )
 
+    if not args.eval_only:
+        train(args, device, out_dir, loader)
+
+    model = build_classifier().to(device)
+    model.load_state_dict(torch.load(out_dir / "best.pt", map_location=device))
+    print(f"predicting with {out_dir / 'best.pt'}", flush=True)
+    names = None
+    for split in SPLITS:
+        lo = loader(split)
+        if names is None:  # val (first split) contains all 43 seen classes
+            names = {int(r["label"]): r["class_name"] for r in lo.dataset.rows}
+        save_predictions(predict(model, lo, device), lo.dataset, names, out_dir, split)
+
+
+def train(args, device, out_dir, loader):
+    """Fine-tune the classifier; the best val-accuracy weights go to best.pt."""
     train_loader, val_loader = loader("train", train=True), loader("val")
     model = build_classifier(args.weights).to(device)
     optimizer = torch.optim.AdamW(
@@ -162,11 +185,6 @@ def main():
                 break
 
     print(f"best val accuracy {best_acc:.4f}", flush=True)
-    model.load_state_dict(torch.load(out_dir / "best.pt", map_location=device))
-    names = {int(r["label"]): r["class_name"] for r in train_loader.dataset.rows}
-    for split in SPLITS:
-        lo = loader(split)
-        save_predictions(predict(model, lo, device), lo.dataset, names, out_dir, split)
 
 
 if __name__ == "__main__":

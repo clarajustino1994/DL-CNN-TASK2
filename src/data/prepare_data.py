@@ -7,8 +7,7 @@ Output in splits/ (paths are relative to the project root):
     train.csv        GTSRB Train/, 85% of the tracks  -> fit the models
     val.csv          GTSRB Train/, 15% of the tracks  -> model selection, step 2
     test_seen.csv    GTSRB Test/                      -> final evaluation, seen
-    unseen_val.csv   TSRD unseen classes, 50%         -> tune OOD thresholds
-    unseen_test.csv  TSRD unseen classes, 50%         -> final evaluation, unseen
+    unseen_test.csv  all TSRD unseen-class images     -> final evaluation, unseen
     summary.txt      image counts per split and class
 
 Columns: path, dataset, class_id, label, class_name, x1, y1, x2, y2
@@ -19,7 +18,13 @@ GTSRB Train/ contains 30 consecutive frames of each physical sign (a "track").
 Val is split by track so that near-identical frames are never in both train
 and val. No Test/ image and no TSRD image is used for training.
 
-Run from the project root:  python3 -m src.data.prepare_data
+TSRD images come from the cleaned annotations written by clean_tsrd.py
+(duplicated images removed, one correct box per image). All of them form the
+unseen test set: Approach 1 never trains or tunes anything on unseen data.
+
+Run from the project root:
+    python -m src.data.clean_tsrd          # once, needs Pillow and numpy
+    python3 -m src.data.prepare_data
 """
 
 import csv
@@ -31,7 +36,6 @@ GTSRB_DIR = Path("data")
 TSRD_DIR = Path("for_unseen_data")
 OUT_DIR = Path("splits")
 VAL_FRAC = 0.15
-UNSEEN_VAL_FRAC = 0.5
 SEED = 42
 
 GTSRB_NAMES = [
@@ -143,46 +147,35 @@ def gtsrb_rows(csv_name):
     return rows
 
 
-def png_size(path):
-    """(width, height) read from the PNG header."""
-    with open(path, "rb") as f:
-        head = f.read(24)
-    assert head[:8] == b"\x89PNG\r\n\x1a\n", f"{path} is not a PNG"
-    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
-
-
 def tsrd_rows():
-    annotations = defaultdict(list)
-    with open(TSRD_DIR / "annotations.csv", newline="") as f:
-        for r in csv.DictReader(f):
-            if int(r["category"]) in TSRD_UNSEEN:
-                annotations[r["file_name"]].append(r)
+    """Unseen TSRD images from the cleaned annotations (see clean_tsrd.py).
 
+    The cleaned file already has one correct box per image and no duplicated
+    images; ``group`` joins near-identical photos of the same physical sign.
+    """
+    clean = TSRD_DIR / "annotations_clean.csv"
+    if not clean.is_file():
+        raise SystemExit(f"{clean} not found: run `python -m src.data.clean_tsrd`")
     rows = []
-    for name, found in annotations.items():
-        path = TSRD_DIR / "images" / name
-        # 166 files are annotated twice (same class), once for another version
-        # of the image: keep the box made for an image of this size.
-        if len(found) > 1:
-            size = png_size(path)
-            found = [
-                r for r in found if (int(r["width"]), int(r["height"])) == size
-            ] or found
-        r = found[0]
-        cid = int(r["category"])
-        rows.append(
-            {
-                "path": path.as_posix(),
-                "dataset": "tsrd",
-                "class_id": cid,
-                "label": -1,
-                "class_name": TSRD_UNSEEN[cid],
-                "x1": r["x1"],
-                "y1": r["y1"],
-                "x2": r["x2"],
-                "y2": r["y2"],
-            }
-        )
+    with open(clean, newline="") as f:
+        for r in csv.DictReader(f):
+            cid = int(r["category"])
+            if cid not in TSRD_UNSEEN:
+                continue
+            rows.append(
+                {
+                    "path": (TSRD_DIR / "images" / r["file_name"]).as_posix(),
+                    "dataset": "tsrd",
+                    "class_id": cid,
+                    "label": -1,
+                    "class_name": TSRD_UNSEEN[cid],
+                    "x1": r["x1"],
+                    "y1": r["y1"],
+                    "x2": r["x2"],
+                    "y2": r["y2"],
+                    "group": r["group"],
+                }
+            )
     return rows
 
 
@@ -209,15 +202,13 @@ def main():
     # Train/20/00020_00007_00012.png -> track "00007"
     track = lambda r: Path(r["path"]).stem.split("_")[1]  # noqa: E731
     train, val = split_by_group(gtsrb_rows("Train.csv"), VAL_FRAC, track, rng)
-    unseen_test, unseen_val = split_by_group(
-        tsrd_rows(), UNSEEN_VAL_FRAC, lambda r: r["path"], rng
-    )
+    # Approach 1 never trains or tunes on unseen data (thresholds come from
+    # seen val images only), so every unseen image goes to the test set.
     splits = {
         "train": train,
         "val": val,
         "test_seen": gtsrb_rows("Test.csv"),
-        "unseen_val": unseen_val,
-        "unseen_test": unseen_test,
+        "unseen_test": tsrd_rows(),
     }
 
     missing = [
@@ -230,11 +221,10 @@ def main():
     assert not {(r["class_id"], track(r)) for r in train} & {
         (r["class_id"], track(r)) for r in val
     }
-    assert not {r["path"] for r in unseen_val} & {r["path"] for r in unseen_test}
 
     for name, rows in splits.items():
         with open(OUT_DIR / f"{name}.csv", "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=FIELDS)
+            w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
             w.writeheader()
             w.writerows(rows)
 
@@ -243,12 +233,12 @@ def main():
         lines.append(f"{name:<12}{len(rows):>8}{len({r['class_id'] for r in rows}):>9}")
     for group, names in (
         ("SEEN (GTSRB)", splits["train"]),
-        ("UNSEEN (TSRD)", splits["unseen_val"]),
+        ("UNSEEN (TSRD)", splits["unseen_test"]),
     ):
         keys = (
             ["train", "val", "test_seen"]
             if group.startswith("SEEN")
-            else ["unseen_val", "unseen_test"]
+            else ["unseen_test"]
         )
         counts = {k: Counter(r["class_id"] for r in splits[k]) for k in keys}
         cls = {r["class_id"]: r["class_name"] for k in keys for r in splits[k]}

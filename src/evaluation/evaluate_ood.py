@@ -5,12 +5,12 @@ split with a score per image: autoencoder reconstruction error, Mahalanobis
 distance, CLIP, or the classifier's own confidence (baseline).
 
 Protocol (no training image is ever used):
-  1. Threshold chosen on the validation splits only
-       tpr95   accept 95% of seen val images (needs no unseen data)
-       youden  maximise TPR - FPR on val + unseen_val
+  1. Threshold chosen on seen val images only: accept 95% of them (TPR 95%).
+     No unseen image is used to tune anything, as in a real deployment where
+     examples of the unknown signs are not available.
   2. Metrics on the test splits (test_seen vs unseen_test)
        AUROC, AUPR (unseen = positive), FPR at 95% TPR, and accuracy /
-       confusion counts at each threshold, per class as well
+       confusion counts at the threshold, per class as well
   3. Full Approach 1 pipeline on test: images flagged as unseen get a
      warning; every image also gets the base classifier's prediction and
      confidence (for unseen ones, for information only).
@@ -85,17 +85,6 @@ def average_precision(is_ood, score):
 def threshold_tpr(seen_scores, tpr=TARGET_TPR):
     """Score below which a fraction `tpr` of seen images is accepted."""
     return float(np.quantile(seen_scores, tpr))
-
-
-def threshold_youden(is_ood, score):
-    """Threshold maximising TPR + TNR - 1 (seen accepted + unseen rejected)."""
-    best_t, best_j = None, -1.0
-    for t in np.unique(score):
-        tpr = (score[~is_ood] <= t).mean()
-        tnr = (score[is_ood] > t).mean()
-        if tpr + tnr - 1 > best_j:
-            best_t, best_j = float(t), tpr + tnr - 1
-    return best_t
 
 
 def at_threshold(is_ood, score, t):
@@ -197,13 +186,9 @@ def main():
             np.array([r["score"] for r in rows]),
         )
 
-    # 1. thresholds from validation data only
-    val_rows = load("val") + load("unseen_val")
-    val_ood, val_score = arrays(val_rows)
-    thresholds = {
-        "tpr95": threshold_tpr(val_score[~val_ood]),
-        "youden": threshold_youden(val_ood, val_score),
-    }
+    # 1. threshold from seen val images only
+    _, val_score = arrays(load("val"))
+    threshold = threshold_tpr(val_score)
 
     # 2. metrics on test data
     test_rows = load("test_seen") + load("unseen_test")
@@ -215,15 +200,15 @@ def main():
         "n_test_unseen": int(is_ood.sum()),
         "auroc": auroc(is_ood, score),
         "aupr_unseen": average_precision(is_ood, score),
+        # threshold-free: computed with the TPR-95% point of the test set itself
         "fpr_at_95_tpr": float((score[is_ood] <= threshold_tpr(score[~is_ood])).mean()),
-        "val_auroc": auroc(val_ood, val_score),
+        # with the threshold chosen on val, as the deployed system would use it
+        "at_val_threshold": at_threshold(is_ood, score, threshold),
     }
-    for name, t in thresholds.items():
-        metrics[name] = at_threshold(is_ood, score, t)
-        write_csv(per_class(test_rows, t), out_dir / f"per_class_{name}.csv")
+    write_csv(per_class(test_rows, threshold), out_dir / "per_class.csv")
     (out_dir / "metrics.json").write_text(json.dumps(metrics, indent=2))
 
-    # 3. Approach 1 pipeline on test, with the tpr95 threshold
+    # 3. Approach 1 pipeline on test, with the val threshold
     predictions = read_classifier(
         Path(args.classifier_dir) / "predictions_test_seen.csv"
     )
@@ -231,20 +216,19 @@ def main():
         read_classifier(Path(args.classifier_dir) / "predictions_unseen_test.csv")
     )
     write_csv(
-        pipeline(test_rows, thresholds["tpr95"], predictions),
+        pipeline(test_rows, threshold, predictions),
         out_dir / "pipeline_test.csv",
     )
 
+    m = metrics["at_val_threshold"]
     print(f"OOD score: {args.score}  ({src})")
     print(f"  AUROC {metrics['auroc']:.4f}   AUPR(unseen) {metrics['aupr_unseen']:.4f}")
     print(f"  FPR at 95% TPR {metrics['fpr_at_95_tpr']:.4f}")
-    for name in thresholds:
-        m = metrics[name]
-        print(
-            f"  [{name:<6}] seen accepted {m['seen_accepted (TPR)']:.3f}  "
-            f"unseen rejected {m['unseen_rejected (TNR)']:.3f}  "
-            f"balanced acc {m['balanced_accuracy']:.3f}"
-        )
+    print(
+        f"  [val threshold] seen accepted {m['seen_accepted (TPR)']:.3f}  "
+        f"unseen rejected {m['unseen_rejected (TNR)']:.3f}  "
+        f"balanced acc {m['balanced_accuracy']:.3f}"
+    )
     print(f"outputs in {out_dir}")
 
 

@@ -39,7 +39,7 @@ from pathlib import Path
 
 import numpy as np
 
-SPLITS = ["train", "val", "test_seen", "unseen_val", "unseen_test"]
+SPLITS = ["train", "val", "test_seen", "unseen_test"]
 SCORES = ["mahalanobis", "mahalanobis_class", "combined"]
 
 

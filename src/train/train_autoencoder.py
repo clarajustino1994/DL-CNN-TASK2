@@ -15,6 +15,8 @@ outputs/autoencoder/:
 
 Run from the project root:
     python -m src.train.train_autoencoder
+Only redo the scores (e.g. after the splits changed), without training:
+    python -m src.train.train_autoencoder --eval-only
 """
 
 import argparse
@@ -29,7 +31,7 @@ import torch
 from src.models.autoencoder import IMAGE_SIZE, ConvAutoencoder, reconstruction_error
 from src.train.utils import get_device, make_loader, set_seed, warmup_cosine
 
-SCORE_SPLITS = ["train", "val", "test_seen", "unseen_val", "unseen_test"]
+SCORE_SPLITS = ["train", "val", "test_seen", "unseen_test"]
 
 
 def parse_args():
@@ -46,6 +48,11 @@ def parse_args():
     )
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--seed", type=int, default=42)
+    p.add_argument(
+        "--eval-only",
+        action="store_true",
+        help="skip training: score every split with the existing best.pt",
+    )
     return p.parse_args()
 
 
@@ -173,7 +180,8 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"device {device}, args {vars(args)}", flush=True)
 
-    train(args, device, out_dir)
+    if not args.eval_only:
+        train(args, device, out_dir)
 
     ckpt = torch.load(out_dir / "best.pt", map_location=device)
     model = ConvAutoencoder(ckpt["latent_dim"]).to(device)
