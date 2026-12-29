@@ -19,7 +19,7 @@ GTSRB Train/ contains 30 consecutive frames of each physical sign (a "track").
 Val is split by track so that near-identical frames are never in both train
 and val. No Test/ image and no TSRD image is used for training.
 
-Run:  python3 prepare_data.py
+Run from the project root:  python3 -m src.data.prepare_data
 """
 
 import csv

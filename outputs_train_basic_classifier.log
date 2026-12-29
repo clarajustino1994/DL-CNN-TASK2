@@ -1,0 +1,16 @@
+device mps, args {'weights': 'weights/resnet18-f37072fd.pth', 'out_dir': 'outputs/classifier', 'image_size': 64, 'epochs': 10, 'batch_size': 128, 'lr': 0.0003, 'weight_decay': 0.0001, 'warmup_epochs': 1, 'patience': 5, 'workers': 6, 'seed': 42}
+epoch  1  train loss 1.1690 acc 0.6963  val loss 0.1139 acc 0.9674  58s
+epoch  2  train loss 0.0476 acc 0.9862  val loss 0.0480 acc 0.9863  18s
+epoch  3  train loss 0.0259 acc 0.9923  val loss 0.0567 acc 0.9844  18s
+epoch  4  train loss 0.0161 acc 0.9954  val loss 0.0343 acc 0.9909  19s
+epoch  5  train loss 0.0109 acc 0.9967  val loss 0.0353 acc 0.9904  19s
+epoch  6  train loss 0.0061 acc 0.9983  val loss 0.0260 acc 0.9933  19s
+epoch  7  train loss 0.0032 acc 0.9990  val loss 0.0275 acc 0.9926  19s
+epoch  8  train loss 0.0020 acc 0.9994  val loss 0.0279 acc 0.9928  19s
+epoch  9  train loss 0.0017 acc 0.9995  val loss 0.0271 acc 0.9930  19s
+epoch 10  train loss 0.0011 acc 0.9998  val loss 0.0249 acc 0.9938  19s
+best val accuracy 0.9938
+val          n=5850   accuracy 0.9938  mean confidence 0.9967  mean entropy 0.0117
+test_seen    n=12630  accuracy 0.9910  mean confidence 0.9946  mean entropy 0.0206
+unseen_val   n=1489   mean confidence 0.5485  mean entropy 1.6270
+unseen_test  n=1489   mean confidence 0.5512  mean entropy 1.6208

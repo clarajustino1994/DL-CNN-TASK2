@@ -39,7 +39,7 @@ from torchvision import transforms
 from transformers import AutoTokenizer, CLIPModel
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from dataset import SignDataset  # noqa: E402
+from src.data.dataset import SignDataset  # noqa: E402
 from prompts import STRATEGIES, class_prompts  # noqa: E402
 
 CLIP_MEAN = (0.48145466, 0.4578275, 0.40821073)

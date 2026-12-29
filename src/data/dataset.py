@@ -1,6 +1,6 @@
 """Shared dataset for every part of the project (classifier, autoencoder, CLIP...).
 
-    from dataset import SignDataset, get_transform
+    from src.data.dataset import SignDataset, get_transform
     ds = SignDataset("splits/train.csv", get_transform(64, train=True))
     image, label, class_id = ds[0]      # label = -1 for unseen (TSRD) images
 
