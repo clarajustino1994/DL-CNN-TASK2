@@ -1,0 +1,22 @@
+{
+  "score": "confidence",
+  "source": "outputs/classifier",
+  "n_test_seen": 12630,
+  "n_test_unseen": 1338,
+  "auroc": 0.9937875689244414,
+  "aupr_unseen": 0.9317879792987641,
+  "fpr_at_95_tpr": 0.008221225710014948,
+  "at_val_threshold": {
+    "threshold": -0.99943205,
+    "seen_accepted (TPR)": 0.9014251781472684,
+    "unseen_rejected (TNR)": 0.9992526158445441,
+    "accuracy": 0.9107961053837342,
+    "balanced_accuracy": 0.9503388969959062,
+    "counts": {
+      "seen_as_seen": 11385,
+      "seen_as_unseen": 1245,
+      "unseen_as_seen": 1,
+      "unseen_as_unseen": 1337
+    }
+  }
+}

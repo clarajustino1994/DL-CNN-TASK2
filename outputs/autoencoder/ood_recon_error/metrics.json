@@ -1,0 +1,22 @@
+{
+  "score": "recon_error",
+  "source": "outputs/autoencoder",
+  "n_test_seen": 12630,
+  "n_test_unseen": 1338,
+  "auroc": 0.936534155396729,
+  "aupr_unseen": 0.7034297329801283,
+  "fpr_at_95_tpr": 0.3221225710014948,
+  "at_val_threshold": {
+    "threshold": 0.00859355,
+    "seen_accepted (TPR)": 0.9615993665874901,
+    "unseen_rejected (TNR)": 0.6360239162929746,
+    "accuracy": 0.9304123711340206,
+    "balanced_accuracy": 0.7988116414402324,
+    "counts": {
+      "seen_as_seen": 12145,
+      "seen_as_unseen": 485,
+      "unseen_as_seen": 487,
+      "unseen_as_unseen": 851
+    }
+  }
+}

@@ -3,6 +3,5 @@ __pycache__/
 data/
 for_unseen_data/
 weights/
-outputs/
 *.out
 *.err

@@ -1,0 +1,70 @@
+group,class_name,n,flagged_unseen
+seen,Ahead only,390,0.007692307692307693
+seen,Beware of ice/snow,150,0.0
+seen,Bicycles crossing,90,0.34444444444444444
+seen,Bumpy road,120,0.19166666666666668
+seen,Children crossing,150,0.08
+seen,Dangerous curve left,60,0.0
+seen,Dangerous curve right,90,0.022222222222222223
+seen,Double curve,90,0.3333333333333333
+seen,End of all speed and passing limits,60,0.0
+seen,End of no passing,60,0.0
+seen,End of no passing for vehicles over 3.5t,90,0.0
+seen,End of speed limit (80km/h),150,0.0
+seen,General caution,390,0.023076923076923078
+seen,Go straight or left,60,0.0
+seen,Go straight or right,120,0.008333333333333333
+seen,Keep left,90,0.0
+seen,Keep right,690,0.02608695652173913
+seen,No entry,360,0.03888888888888889
+seen,No passing,480,0.0
+seen,No passing for vehicles over 3.5t,660,0.0
+seen,No vehicles,210,0.0380952380952381
+seen,Pedestrians,60,0.5
+seen,Priority road,690,0.10434782608695652
+seen,Right-of-way at next intersection,420,0.03333333333333333
+seen,Road narrows on the right,90,0.2
+seen,Road work,480,0.16458333333333333
+seen,Roundabout mandatory,90,0.022222222222222223
+seen,Slippery road,150,0.09333333333333334
+seen,Speed limit (100km/h),450,0.0022222222222222222
+seen,Speed limit (120km/h),450,0.0
+seen,Speed limit (20km/h),60,0.0
+seen,Speed limit (30km/h),720,0.015277777777777777
+seen,Speed limit (50km/h),750,0.005333333333333333
+seen,Speed limit (60km/h),450,0.0
+seen,Speed limit (70km/h),660,0.007575757575757576
+seen,Speed limit (80km/h),630,0.0
+seen,Stop,270,0.018518518518518517
+seen,Traffic signals,180,0.005555555555555556
+seen,Turn left ahead,120,0.008333333333333333
+seen,Turn right ahead,210,0.05714285714285714
+seen,Vehicles over 3.5t prohibited,150,0.0
+seen,Wild animals crossing,270,0.0
+seen,Yield,720,0.09027777777777778
+unseen,Accident-prone area,6,0.8333333333333334
+unseen,Bicycle lane,63,0.5555555555555556
+unseen,Detour left or right (warning),8,0.875
+unseen,Honk,35,0.17142857142857143
+unseen,Motor vehicles only,183,0.2459016393442623
+unseen,No U-turn,29,0.8620689655172413
+unseen,No honking,95,0.8315789473684211
+unseen,No left or right turn,53,0.6226415094339622
+unseen,No left turn,114,0.7719298245614035
+unseen,No motor vehicles,105,0.7142857142857143
+unseen,No parking,239,0.799163179916318
+unseen,No right turn,62,0.532258064516129
+unseen,No straight ahead,62,0.9354838709677419
+unseen,No straight or left turn,9,1.0
+unseen,No straight or right turn,1,0.0
+unseen,Railway crossing with barrier,38,0.7894736842105263
+unseen,Railway crossing without barrier,11,0.2727272727272727
+unseen,Side road on the left,27,0.48148148148148145
+unseen,Side road on the right,87,0.6206896551724138
+unseen,Slow down,25,0.88
+unseen,Steep ascent,13,0.38461538461538464
+unseen,Steep descent,20,0.4
+unseen,Stop for inspection,3,1.0
+unseen,Turn left or right,7,0.14285714285714285
+unseen,U-turn,30,0.36666666666666664
+unseen,Village,13,0.9230769230769231

@@ -1,0 +1,1339 @@
+path,true_class_id,true_class_name,true_label,pred_label,pred_class_name,confidence,entropy
+for_unseen_data/images/008_0001.png,8,No straight or left turn,-1,16,Vehicles over 3.5t prohibited,0.607185,1.492859
+for_unseen_data/images/008_0001_j.png,8,No straight or left turn,-1,1,Speed limit (30km/h),0.483265,1.474060
+for_unseen_data/images/008_0002_j.png,8,No straight or left turn,-1,16,Vehicles over 3.5t prohibited,0.519958,1.568055
+for_unseen_data/images/008_0004_j.png,8,No straight or left turn,-1,41,End of no passing,0.300190,2.246577
+for_unseen_data/images/008_0005_j.png,8,No straight or left turn,-1,41,End of no passing,0.367758,2.124626
+for_unseen_data/images/008_0006_j.png,8,No straight or left turn,-1,41,End of no passing,0.366784,2.006094
+for_unseen_data/images/008_0007_j.png,8,No straight or left turn,-1,1,Speed limit (30km/h),0.333406,2.301283
+for_unseen_data/images/008_0008_j.png,8,No straight or left turn,-1,1,Speed limit (30km/h),0.326903,2.133881
+for_unseen_data/images/008_0009.png,8,No straight or left turn,-1,1,Speed limit (30km/h),0.872276,0.693753
+for_unseen_data/images/009_0001.png,9,No straight or right turn,-1,1,Speed limit (30km/h),0.997454,0.024298
+for_unseen_data/images/010_0001.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.661147,1.487977
+for_unseen_data/images/010_0001_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.838125,0.778726
+for_unseen_data/images/010_0002.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.644960,1.468837
+for_unseen_data/images/010_0002_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.492926,1.913440
+for_unseen_data/images/010_0003.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.816264,0.940867
+for_unseen_data/images/010_0003_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.635655,1.456905
+for_unseen_data/images/010_0004.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.502396,1.726139
+for_unseen_data/images/010_0004_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.739476,0.984763
+for_unseen_data/images/010_0005.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.397672,1.980448
+for_unseen_data/images/010_0005_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.643025,1.460590
+for_unseen_data/images/010_0006.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.897691,0.605923
+for_unseen_data/images/010_0006_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.451080,1.874429
+for_unseen_data/images/010_0007.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.655223,1.413468
+for_unseen_data/images/010_0007_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.649481,1.413199
+for_unseen_data/images/010_0008.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.404207,2.012825
+for_unseen_data/images/010_0008_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.569869,1.740456
+for_unseen_data/images/010_0009.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.538180,1.753393
+for_unseen_data/images/010_0009_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.405140,2.224509
+for_unseen_data/images/010_0010.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.588302,1.479398
+for_unseen_data/images/010_0011.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.786806,0.857058
+for_unseen_data/images/010_0011_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.341055,2.308240
+for_unseen_data/images/010_0012.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.481035,1.967638
+for_unseen_data/images/010_0012_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.498655,1.848519
+for_unseen_data/images/010_0013.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.599660,1.627116
+for_unseen_data/images/010_0013_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.732171,1.076343
+for_unseen_data/images/010_0014.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.515016,1.652584
+for_unseen_data/images/010_0014_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.680994,1.311472
+for_unseen_data/images/010_0015.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.589676,1.611378
+for_unseen_data/images/010_0015_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.327381,2.266320
+for_unseen_data/images/010_0016.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.403143,2.281655
+for_unseen_data/images/010_0016_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.659793,1.215661
+for_unseen_data/images/010_0017.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.593868,1.679140
+for_unseen_data/images/010_0017_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.589604,1.185278
+for_unseen_data/images/010_0018.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.357145,2.264464
+for_unseen_data/images/010_0018_j.png,10,No straight ahead,-1,2,Speed limit (50km/h),0.619665,1.685574
+for_unseen_data/images/010_0019.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.299272,2.289058
+for_unseen_data/images/010_0019_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.313694,2.100492
+for_unseen_data/images/010_0020.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.350157,2.005543
+for_unseen_data/images/010_0020_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.471613,1.890199
+for_unseen_data/images/010_0021.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.961346,0.261110
+for_unseen_data/images/010_0021_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.523464,1.897071
+for_unseen_data/images/010_0022.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.495799,1.825914
+for_unseen_data/images/010_0022_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.463928,1.897316
+for_unseen_data/images/010_0023.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.778170,0.968533
+for_unseen_data/images/010_0023_j.png,10,No straight ahead,-1,7,Speed limit (100km/h),0.294048,2.196678
+for_unseen_data/images/010_0024.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.436972,1.953458
+for_unseen_data/images/010_0024_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.346755,2.207807
+for_unseen_data/images/010_0025_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.482360,1.924898
+for_unseen_data/images/010_0026.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.691977,1.248117
+for_unseen_data/images/010_0026_j.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.412791,2.009866
+for_unseen_data/images/010_0027.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.653750,1.332189
+for_unseen_data/images/010_0027_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.520365,1.828724
+for_unseen_data/images/010_0028.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.269905,2.442631
+for_unseen_data/images/010_0028_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.413632,2.084716
+for_unseen_data/images/010_0029.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.602663,1.594026
+for_unseen_data/images/010_0029_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.748619,1.162652
+for_unseen_data/images/010_0030_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.449360,2.138858
+for_unseen_data/images/010_0031.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.744162,1.033956
+for_unseen_data/images/010_0031_j.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.489138,2.001878
+for_unseen_data/images/010_0032.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.399645,2.298410
+for_unseen_data/images/010_0033.png,10,No straight ahead,-1,4,Speed limit (70km/h),0.366563,2.227887
+for_unseen_data/images/010_0034.png,10,No straight ahead,-1,1,Speed limit (30km/h),0.420295,1.844419
+for_unseen_data/images/011_0001.png,11,No left turn,-1,2,Speed limit (50km/h),0.436191,1.845848
+for_unseen_data/images/011_0001_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.869183,0.767344
+for_unseen_data/images/011_0002_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.457006,1.731873
+for_unseen_data/images/011_0003.png,11,No left turn,-1,2,Speed limit (50km/h),0.317464,2.470750
+for_unseen_data/images/011_0003_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.505459,1.846130
+for_unseen_data/images/011_0004.png,11,No left turn,-1,2,Speed limit (50km/h),0.263314,2.388268
+for_unseen_data/images/011_0004_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.946915,0.369064
+for_unseen_data/images/011_0005.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.907561,0.565111
+for_unseen_data/images/011_0005_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.705759,1.337322
+for_unseen_data/images/011_0006.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.947655,0.342609
+for_unseen_data/images/011_0006_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.462063,1.501347
+for_unseen_data/images/011_0007.png,11,No left turn,-1,2,Speed limit (50km/h),0.306722,2.329973
+for_unseen_data/images/011_0007_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.529338,1.940210
+for_unseen_data/images/011_0008.png,11,No left turn,-1,2,Speed limit (50km/h),0.286989,2.161857
+for_unseen_data/images/011_0008_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.772705,0.976154
+for_unseen_data/images/011_0009_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.877696,0.658519
+for_unseen_data/images/011_0010.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.922020,0.479358
+for_unseen_data/images/011_0010_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.620879,1.239721
+for_unseen_data/images/011_0011.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.869322,0.767041
+for_unseen_data/images/011_0011_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.402555,1.717658
+for_unseen_data/images/011_0012.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.886826,0.698531
+for_unseen_data/images/011_0012_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.986975,0.111418
+for_unseen_data/images/011_0013.png,11,No left turn,-1,9,No passing,0.325212,2.176024
+for_unseen_data/images/011_0013_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.854001,0.829510
+for_unseen_data/images/011_0014.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.752713,1.146347
+for_unseen_data/images/011_0014_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.783553,1.042054
+for_unseen_data/images/011_0015.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.771851,1.069040
+for_unseen_data/images/011_0015_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.451411,1.719819
+for_unseen_data/images/011_0016.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.717034,1.238053
+for_unseen_data/images/011_0016_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.840291,0.885037
+for_unseen_data/images/011_0017.png,11,No left turn,-1,2,Speed limit (50km/h),0.314601,2.395286
+for_unseen_data/images/011_0017_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.576071,1.345170
+for_unseen_data/images/011_0018_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.261997,2.398380
+for_unseen_data/images/011_0019.png,11,No left turn,-1,2,Speed limit (50km/h),0.332061,2.360157
+for_unseen_data/images/011_0019_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.566807,1.490428
+for_unseen_data/images/011_0020.png,11,No left turn,-1,2,Speed limit (50km/h),0.341642,2.289948
+for_unseen_data/images/011_0020_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.988743,0.098614
+for_unseen_data/images/011_0021.png,11,No left turn,-1,2,Speed limit (50km/h),0.321497,2.427071
+for_unseen_data/images/011_0021_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.257293,2.412305
+for_unseen_data/images/011_0022.png,11,No left turn,-1,2,Speed limit (50km/h),0.314232,2.433854
+for_unseen_data/images/011_0022_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.994585,0.050305
+for_unseen_data/images/011_0023.png,11,No left turn,-1,2,Speed limit (50km/h),0.262510,2.401600
+for_unseen_data/images/011_0023_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.889909,0.543257
+for_unseen_data/images/011_0024_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.487044,1.385596
+for_unseen_data/images/011_0025.png,11,No left turn,-1,2,Speed limit (50km/h),0.332525,2.379116
+for_unseen_data/images/011_0025_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.942570,0.354153
+for_unseen_data/images/011_0026_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.256631,2.419027
+for_unseen_data/images/011_0027.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.243252,2.468990
+for_unseen_data/images/011_0027_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.880590,0.627338
+for_unseen_data/images/011_0028.png,11,No left turn,-1,2,Speed limit (50km/h),0.803601,1.064726
+for_unseen_data/images/011_0028_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.648716,1.377567
+for_unseen_data/images/011_0029.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.423837,1.709703
+for_unseen_data/images/011_0029_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.911980,0.547397
+for_unseen_data/images/011_0030.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.433992,1.716632
+for_unseen_data/images/011_0030_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.562976,1.354326
+for_unseen_data/images/011_0031.png,11,No left turn,-1,2,Speed limit (50km/h),0.636796,1.412844
+for_unseen_data/images/011_0031_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.686827,1.259361
+for_unseen_data/images/011_0032_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.580968,1.644696
+for_unseen_data/images/011_0033.png,11,No left turn,-1,2,Speed limit (50km/h),0.424467,1.519727
+for_unseen_data/images/011_0033_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.899370,0.616680
+for_unseen_data/images/011_0034.png,11,No left turn,-1,2,Speed limit (50km/h),0.938184,0.412631
+for_unseen_data/images/011_0034_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.847406,0.835773
+for_unseen_data/images/011_0035.png,11,No left turn,-1,2,Speed limit (50km/h),0.710815,1.298168
+for_unseen_data/images/011_0035_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.969660,0.221502
+for_unseen_data/images/011_0036.png,11,No left turn,-1,2,Speed limit (50km/h),0.560457,1.409066
+for_unseen_data/images/011_0036_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.942015,0.338657
+for_unseen_data/images/011_0037.png,11,No left turn,-1,2,Speed limit (50km/h),0.314895,2.301405
+for_unseen_data/images/011_0037_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.790544,0.974466
+for_unseen_data/images/011_0038.png,11,No left turn,-1,2,Speed limit (50km/h),0.923213,0.463834
+for_unseen_data/images/011_0038_j.png,11,No left turn,-1,4,Speed limit (70km/h),0.864420,0.741012
+for_unseen_data/images/011_0039.png,11,No left turn,-1,2,Speed limit (50km/h),0.953258,0.299747
+for_unseen_data/images/011_0039_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.344865,2.069386
+for_unseen_data/images/011_0040.png,11,No left turn,-1,2,Speed limit (50km/h),0.618153,1.196173
+for_unseen_data/images/011_0040_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.938957,0.394669
+for_unseen_data/images/011_0041.png,11,No left turn,-1,2,Speed limit (50km/h),0.823440,0.874120
+for_unseen_data/images/011_0041_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.967184,0.239439
+for_unseen_data/images/011_0042.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.521647,1.344410
+for_unseen_data/images/011_0042_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.765877,1.182910
+for_unseen_data/images/011_0043.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.478035,1.331290
+for_unseen_data/images/011_0043_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.559989,1.272638
+for_unseen_data/images/011_0044.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.712784,1.185747
+for_unseen_data/images/011_0044_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.455586,2.172257
+for_unseen_data/images/011_0045.png,11,No left turn,-1,2,Speed limit (50km/h),0.990118,0.088307
+for_unseen_data/images/011_0045_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.872506,0.733560
+for_unseen_data/images/011_0046_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.656312,1.563836
+for_unseen_data/images/011_0047.png,11,No left turn,-1,2,Speed limit (50km/h),0.581834,1.708851
+for_unseen_data/images/011_0047_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.594756,1.784327
+for_unseen_data/images/011_0048_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.968047,0.212549
+for_unseen_data/images/011_0049.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.466922,1.675511
+for_unseen_data/images/011_0049_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.992934,0.062745
+for_unseen_data/images/011_0050.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.554284,1.633709
+for_unseen_data/images/011_0050_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.510337,1.728912
+for_unseen_data/images/011_0051.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.734155,1.216061
+for_unseen_data/images/011_0051_j.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.540884,1.752170
+for_unseen_data/images/011_0052.png,11,No left turn,-1,2,Speed limit (50km/h),0.446675,1.643473
+for_unseen_data/images/011_0052_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.918986,0.531464
+for_unseen_data/images/011_0053.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.650774,1.377092
+for_unseen_data/images/011_0053_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.863159,0.692127
+for_unseen_data/images/011_0054_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.665036,1.314753
+for_unseen_data/images/011_0055.png,11,No left turn,-1,2,Speed limit (50km/h),0.970868,0.219529
+for_unseen_data/images/011_0055_j.png,11,No left turn,-1,2,Speed limit (50km/h),0.256165,2.508912
+for_unseen_data/images/011_0056.png,11,No left turn,-1,2,Speed limit (50km/h),0.806732,0.789109
+for_unseen_data/images/011_0057.png,11,No left turn,-1,2,Speed limit (50km/h),0.673208,1.159791
+for_unseen_data/images/011_0058.png,11,No left turn,-1,2,Speed limit (50km/h),0.985532,0.120346
+for_unseen_data/images/011_0059.png,11,No left turn,-1,2,Speed limit (50km/h),0.954475,0.320996
+for_unseen_data/images/011_0060.png,11,No left turn,-1,2,Speed limit (50km/h),0.921571,0.497569
+for_unseen_data/images/011_0061.png,11,No left turn,-1,2,Speed limit (50km/h),0.942872,0.385338
+for_unseen_data/images/011_0062.png,11,No left turn,-1,2,Speed limit (50km/h),0.667678,1.124495
+for_unseen_data/images/011_0063.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.601042,1.199852
+for_unseen_data/images/011_0064.png,11,No left turn,-1,2,Speed limit (50km/h),0.571178,1.852855
+for_unseen_data/images/011_0065.png,11,No left turn,-1,2,Speed limit (50km/h),0.797950,1.092237
+for_unseen_data/images/011_0066.png,11,No left turn,-1,2,Speed limit (50km/h),0.985342,0.122662
+for_unseen_data/images/011_0067.png,11,No left turn,-1,10,No passing for vehicles over 3.5t,0.246047,2.441665
+for_unseen_data/images/011_0068.png,11,No left turn,-1,2,Speed limit (50km/h),0.251503,2.507965
+for_unseen_data/images/012_0001.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.236348,2.871742
+for_unseen_data/images/012_0001_j.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.335206,2.059586
+for_unseen_data/images/012_0002.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.286981,2.784041
+for_unseen_data/images/012_0002_j.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.433301,1.997444
+for_unseen_data/images/012_0003.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.287400,2.833626
+for_unseen_data/images/012_0003_j.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.453670,1.669627
+for_unseen_data/images/012_0004.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.912791,0.460986
+for_unseen_data/images/012_0004_j.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.546032,1.813695
+for_unseen_data/images/012_0005.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.365957,1.870717
+for_unseen_data/images/012_0005_j.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.309765,2.390624
+for_unseen_data/images/012_0006.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.375905,2.367471
+for_unseen_data/images/012_0006_j.png,12,No left or right turn,-1,1,Speed limit (30km/h),0.409632,1.893421
+for_unseen_data/images/012_0007.png,12,No left or right turn,-1,1,Speed limit (30km/h),0.283126,2.401000
+for_unseen_data/images/012_0007_j.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.336300,2.004432
+for_unseen_data/images/012_0008.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.238124,2.819610
+for_unseen_data/images/012_0008_j.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.385526,2.013869
+for_unseen_data/images/012_0009.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.309849,2.704885
+for_unseen_data/images/012_0009_j.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.227301,2.283935
+for_unseen_data/images/012_0010.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.383156,1.739411
+for_unseen_data/images/012_0010_j.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.848599,0.834443
+for_unseen_data/images/012_0011.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.320654,1.938029
+for_unseen_data/images/012_0011_j.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.964329,0.255616
+for_unseen_data/images/012_0012.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.356818,2.324223
+for_unseen_data/images/012_0012_j.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.501238,1.783312
+for_unseen_data/images/012_0013.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.248639,2.493824
+for_unseen_data/images/012_0014.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.389281,1.946268
+for_unseen_data/images/012_0015.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.237420,2.183730
+for_unseen_data/images/012_0016.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.365555,2.020996
+for_unseen_data/images/012_0017.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.518110,1.845348
+for_unseen_data/images/012_0018.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.416489,2.003956
+for_unseen_data/images/012_0019.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.356540,2.074142
+for_unseen_data/images/012_0020.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.273546,2.182055
+for_unseen_data/images/012_0021.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.341813,1.912913
+for_unseen_data/images/012_0022.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.418145,1.922033
+for_unseen_data/images/012_0023.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.360331,1.919129
+for_unseen_data/images/012_0024.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.249523,2.511241
+for_unseen_data/images/012_0026.png,12,No left or right turn,-1,1,Speed limit (30km/h),0.287425,2.202400
+for_unseen_data/images/012_0027.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.419220,1.905787
+for_unseen_data/images/012_0028.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.461766,1.964828
+for_unseen_data/images/012_0029.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.287034,2.153332
+for_unseen_data/images/012_0030.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.304046,2.147366
+for_unseen_data/images/012_0032.png,12,No left or right turn,-1,2,Speed limit (50km/h),0.520552,1.762706
+for_unseen_data/images/012_0033.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.668813,1.435320
+for_unseen_data/images/012_0034.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.622789,1.644142
+for_unseen_data/images/012_0035.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.473806,1.453724
+for_unseen_data/images/012_0036.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.472826,2.312589
+for_unseen_data/images/012_0038.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.196740,2.900201
+for_unseen_data/images/012_0039.png,12,No left or right turn,-1,7,Speed limit (100km/h),0.512655,1.765163
+for_unseen_data/images/012_0040.png,12,No left or right turn,-1,1,Speed limit (30km/h),0.372538,2.267480
+for_unseen_data/images/012_0041.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.325920,2.369858
+for_unseen_data/images/012_0043.png,12,No left or right turn,-1,1,Speed limit (30km/h),0.250640,2.545418
+for_unseen_data/images/012_0044.png,12,No left or right turn,-1,4,Speed limit (70km/h),0.338412,2.315875
+for_unseen_data/images/012_0047.png,12,No left or right turn,-1,16,Vehicles over 3.5t prohibited,0.281769,2.849442
+for_unseen_data/images/013_0001.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.550265,2.033774
+for_unseen_data/images/013_0001_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.451845,2.159286
+for_unseen_data/images/013_0002.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.283164,2.429375
+for_unseen_data/images/013_0002_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.389412,2.097891
+for_unseen_data/images/013_0003.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.379276,2.476107
+for_unseen_data/images/013_0003_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.659511,1.641728
+for_unseen_data/images/013_0004.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.368259,2.360575
+for_unseen_data/images/013_0005.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.261580,2.700773
+for_unseen_data/images/013_0005_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.286495,2.291632
+for_unseen_data/images/013_0006.png,13,No right turn,-1,42,End of no passing for vehicles over 3.5t,0.237264,2.654236
+for_unseen_data/images/013_0006_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.502200,1.939467
+for_unseen_data/images/013_0007.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.387514,2.428565
+for_unseen_data/images/013_0007_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.478189,2.154435
+for_unseen_data/images/013_0008.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.736998,1.369765
+for_unseen_data/images/013_0008_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.300898,2.332998
+for_unseen_data/images/013_0009.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.405185,2.455506
+for_unseen_data/images/013_0009_j.png,13,No right turn,-1,18,General caution,0.159695,2.809052
+for_unseen_data/images/013_0010.png,13,No right turn,-1,4,Speed limit (70km/h),0.815963,1.026025
+for_unseen_data/images/013_0010_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.574944,1.754702
+for_unseen_data/images/013_0011.png,13,No right turn,-1,4,Speed limit (70km/h),0.659402,1.664899
+for_unseen_data/images/013_0011_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.730702,1.302262
+for_unseen_data/images/013_0012.png,13,No right turn,-1,4,Speed limit (70km/h),0.469717,2.256401
+for_unseen_data/images/013_0012_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.689052,1.613042
+for_unseen_data/images/013_0013.png,13,No right turn,-1,4,Speed limit (70km/h),0.507399,2.167788
+for_unseen_data/images/013_0013_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.600986,1.712873
+for_unseen_data/images/013_0014.png,13,No right turn,-1,4,Speed limit (70km/h),0.445027,2.259906
+for_unseen_data/images/013_0014_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.681594,1.572658
+for_unseen_data/images/013_0015.png,13,No right turn,-1,4,Speed limit (70km/h),0.848976,0.852420
+for_unseen_data/images/013_0015_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.712944,1.437975
+for_unseen_data/images/013_0016.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.538150,2.064159
+for_unseen_data/images/013_0016_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.905337,0.599006
+for_unseen_data/images/013_0017_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.945533,0.374721
+for_unseen_data/images/013_0018_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.807209,1.052933
+for_unseen_data/images/013_0019_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.550824,1.916119
+for_unseen_data/images/013_0020_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.669920,1.487765
+for_unseen_data/images/013_0021_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.521487,2.023330
+for_unseen_data/images/013_0022_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.320822,2.367789
+for_unseen_data/images/013_0023_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.541883,2.085588
+for_unseen_data/images/013_0024_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.441639,2.010342
+for_unseen_data/images/013_0025_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.450260,1.763523
+for_unseen_data/images/013_0026_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.576583,1.961646
+for_unseen_data/images/013_0027_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.255421,2.355481
+for_unseen_data/images/013_0028_j.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.698064,1.301280
+for_unseen_data/images/013_0029_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.405311,2.427615
+for_unseen_data/images/013_0030_j.png,13,No right turn,-1,38,Keep right,0.185458,2.794757
+for_unseen_data/images/013_0031_j.png,13,No right turn,-1,4,Speed limit (70km/h),0.695611,1.550558
+for_unseen_data/images/013_0032.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.670700,1.288145
+for_unseen_data/images/013_0033.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.639622,1.275006
+for_unseen_data/images/013_0034.png,13,No right turn,-1,4,Speed limit (70km/h),0.878323,0.728585
+for_unseen_data/images/013_0035.png,13,No right turn,-1,4,Speed limit (70km/h),0.881664,0.715663
+for_unseen_data/images/013_0036.png,13,No right turn,-1,4,Speed limit (70km/h),0.741131,1.329768
+for_unseen_data/images/013_0037.png,13,No right turn,-1,4,Speed limit (70km/h),0.870803,0.771944
+for_unseen_data/images/013_0038.png,13,No right turn,-1,4,Speed limit (70km/h),0.348554,2.295330
+for_unseen_data/images/013_0039.png,13,No right turn,-1,4,Speed limit (70km/h),0.637213,1.644272
+for_unseen_data/images/013_0040.png,13,No right turn,-1,16,Vehicles over 3.5t prohibited,0.379713,1.662751
+for_unseen_data/images/013_0042.png,13,No right turn,-1,4,Speed limit (70km/h),0.866808,0.784231
+for_unseen_data/images/013_0043.png,13,No right turn,-1,4,Speed limit (70km/h),0.884565,0.701351
+for_unseen_data/images/013_0044.png,13,No right turn,-1,4,Speed limit (70km/h),0.342909,2.436841
+for_unseen_data/images/013_0045.png,13,No right turn,-1,4,Speed limit (70km/h),0.351856,2.272362
+for_unseen_data/images/013_0046.png,13,No right turn,-1,4,Speed limit (70km/h),0.833837,0.789510
+for_unseen_data/images/013_0047.png,13,No right turn,-1,4,Speed limit (70km/h),0.794115,0.928598
+for_unseen_data/images/013_0048.png,13,No right turn,-1,38,Keep right,0.218987,2.704043
+for_unseen_data/images/015_0001.png,15,No U-turn,-1,1,Speed limit (30km/h),0.977884,0.152249
+for_unseen_data/images/015_0001_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.998787,0.012149
+for_unseen_data/images/015_0002.png,15,No U-turn,-1,1,Speed limit (30km/h),0.978020,0.147949
+for_unseen_data/images/015_0002_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.999174,0.008807
+for_unseen_data/images/015_0003.png,15,No U-turn,-1,1,Speed limit (30km/h),0.985961,0.098058
+for_unseen_data/images/015_0003_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.998291,0.016337
+for_unseen_data/images/015_0004.png,15,No U-turn,-1,1,Speed limit (30km/h),0.985517,0.095384
+for_unseen_data/images/015_0004_j.png,15,No U-turn,-1,16,Vehicles over 3.5t prohibited,0.343901,2.571099
+for_unseen_data/images/015_0005.png,15,No U-turn,-1,1,Speed limit (30km/h),0.956669,0.211203
+for_unseen_data/images/015_0005_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.727438,0.859421
+for_unseen_data/images/015_0006.png,15,No U-turn,-1,1,Speed limit (30km/h),0.986856,0.104573
+for_unseen_data/images/015_0006_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.597032,1.217398
+for_unseen_data/images/015_0007.png,15,No U-turn,-1,1,Speed limit (30km/h),0.834310,0.743148
+for_unseen_data/images/015_0007_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.985171,0.098955
+for_unseen_data/images/015_0008.png,15,No U-turn,-1,1,Speed limit (30km/h),0.954017,0.294835
+for_unseen_data/images/015_0008_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.957520,0.284153
+for_unseen_data/images/015_0009.png,15,No U-turn,-1,1,Speed limit (30km/h),0.981679,0.136310
+for_unseen_data/images/015_0009_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.987360,0.091407
+for_unseen_data/images/015_0010.png,15,No U-turn,-1,1,Speed limit (30km/h),0.997627,0.022983
+for_unseen_data/images/015_0010_j.png,15,No U-turn,-1,16,Vehicles over 3.5t prohibited,0.624153,0.886752
+for_unseen_data/images/015_0011_j.png,15,No U-turn,-1,1,Speed limit (30km/h),0.998701,0.012470
+for_unseen_data/images/015_0012.png,15,No U-turn,-1,1,Speed limit (30km/h),0.893642,0.601875
+for_unseen_data/images/015_0013.png,15,No U-turn,-1,1,Speed limit (30km/h),0.920130,0.464861
+for_unseen_data/images/015_0014.png,15,No U-turn,-1,1,Speed limit (30km/h),0.983742,0.107116
+for_unseen_data/images/015_0015.png,15,No U-turn,-1,1,Speed limit (30km/h),0.981003,0.125264
+for_unseen_data/images/015_0016.png,15,No U-turn,-1,1,Speed limit (30km/h),0.998691,0.013965
+for_unseen_data/images/015_0017.png,15,No U-turn,-1,1,Speed limit (30km/h),0.998684,0.013760
+for_unseen_data/images/015_0018.png,15,No U-turn,-1,1,Speed limit (30km/h),0.954621,0.221960
+for_unseen_data/images/015_0019.png,15,No U-turn,-1,1,Speed limit (30km/h),0.743223,0.985057
+for_unseen_data/images/016_0001.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.599650,1.809888
+for_unseen_data/images/016_0001_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.671196,1.121942
+for_unseen_data/images/016_0002.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.365665,1.969182
+for_unseen_data/images/016_0002_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.567948,1.633544
+for_unseen_data/images/016_0003.png,16,No motor vehicles,-1,9,No passing,0.401344,2.124387
+for_unseen_data/images/016_0003_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.972071,0.194825
+for_unseen_data/images/016_0004.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.548625,1.523069
+for_unseen_data/images/016_0004_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.927156,0.469489
+for_unseen_data/images/016_0005.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.499240,1.253790
+for_unseen_data/images/016_0005_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.646534,1.502981
+for_unseen_data/images/016_0006.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.597443,1.483124
+for_unseen_data/images/016_0006_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.415559,1.928213
+for_unseen_data/images/016_0007.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.651105,1.328151
+for_unseen_data/images/016_0007_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.909285,0.465241
+for_unseen_data/images/016_0008.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.582861,1.090705
+for_unseen_data/images/016_0008_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.842983,0.727501
+for_unseen_data/images/016_0009.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.484442,1.884884
+for_unseen_data/images/016_0009_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.544214,1.444709
+for_unseen_data/images/016_0010.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.500450,1.913154
+for_unseen_data/images/016_0010_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.501701,1.351252
+for_unseen_data/images/016_0011.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.887721,0.584655
+for_unseen_data/images/016_0011_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.254856,2.226098
+for_unseen_data/images/016_0012.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.671745,1.458441
+for_unseen_data/images/016_0012_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.475936,1.777579
+for_unseen_data/images/016_0013.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.721674,1.274745
+for_unseen_data/images/016_0013_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.968416,0.209560
+for_unseen_data/images/016_0014.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.269276,2.422058
+for_unseen_data/images/016_0014_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.666599,1.495880
+for_unseen_data/images/016_0015.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.359287,1.955652
+for_unseen_data/images/016_0015_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.857845,0.742847
+for_unseen_data/images/016_0016.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.523101,1.454155
+for_unseen_data/images/016_0016_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.305231,2.449731
+for_unseen_data/images/016_0017.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.607222,1.626506
+for_unseen_data/images/016_0017_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.851238,0.800741
+for_unseen_data/images/016_0018.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.685244,1.286033
+for_unseen_data/images/016_0018_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.818405,0.935708
+for_unseen_data/images/016_0019.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.621149,1.619113
+for_unseen_data/images/016_0019_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.627208,1.187184
+for_unseen_data/images/016_0020.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.977488,0.168352
+for_unseen_data/images/016_0020_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.615009,1.266749
+for_unseen_data/images/016_0021.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.939771,0.395104
+for_unseen_data/images/016_0021_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.868865,0.581021
+for_unseen_data/images/016_0022.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.959773,0.271788
+for_unseen_data/images/016_0022_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.512968,1.784838
+for_unseen_data/images/016_0023.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.889619,0.634936
+for_unseen_data/images/016_0023_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.628230,1.748508
+for_unseen_data/images/016_0024.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.339181,1.793136
+for_unseen_data/images/016_0024_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.820916,0.810308
+for_unseen_data/images/016_0025.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.637395,1.486269
+for_unseen_data/images/016_0025_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.558091,1.686181
+for_unseen_data/images/016_0026.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.987476,0.098013
+for_unseen_data/images/016_0026_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.977871,0.162347
+for_unseen_data/images/016_0027.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.794793,1.089151
+for_unseen_data/images/016_0027_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.467461,1.730937
+for_unseen_data/images/016_0028.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.743658,1.198729
+for_unseen_data/images/016_0028_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.326970,1.916085
+for_unseen_data/images/016_0029.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.292933,2.434907
+for_unseen_data/images/016_0029_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.545161,1.520096
+for_unseen_data/images/016_0030.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.576588,1.098782
+for_unseen_data/images/016_0030_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.520014,1.644042
+for_unseen_data/images/016_0031.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.577415,1.423866
+for_unseen_data/images/016_0031_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.460869,1.827709
+for_unseen_data/images/016_0032.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.539041,1.500577
+for_unseen_data/images/016_0032_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.721646,1.264351
+for_unseen_data/images/016_0033.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.535514,1.426888
+for_unseen_data/images/016_0033_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.576810,1.202947
+for_unseen_data/images/016_0034.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.756094,1.224077
+for_unseen_data/images/016_0034_j.png,16,No motor vehicles,-1,7,Speed limit (100km/h),0.444460,1.563807
+for_unseen_data/images/016_0035.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.603998,1.594561
+for_unseen_data/images/016_0035_j.png,16,No motor vehicles,-1,2,Speed limit (50km/h),0.447120,1.882886
+for_unseen_data/images/016_0036.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.385860,2.174207
+for_unseen_data/images/016_0036_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.423493,1.663678
+for_unseen_data/images/016_0037.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.539493,1.837247
+for_unseen_data/images/016_0037_j.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.524640,1.637507
+for_unseen_data/images/016_0038.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.380767,2.124028
+for_unseen_data/images/016_0038_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.302385,2.379877
+for_unseen_data/images/016_0039.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.427467,2.062721
+for_unseen_data/images/016_0039_j.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.735604,1.228979
+for_unseen_data/images/016_0040.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.423617,2.061447
+for_unseen_data/images/016_0041.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.520477,1.873786
+for_unseen_data/images/016_0042.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.456329,1.920324
+for_unseen_data/images/016_0043.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.400788,1.954053
+for_unseen_data/images/016_0044.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.532484,1.337296
+for_unseen_data/images/016_0045.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.347996,1.774301
+for_unseen_data/images/016_0047.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.718299,1.419703
+for_unseen_data/images/016_0048.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.704804,1.353404
+for_unseen_data/images/016_0049.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.308237,2.378384
+for_unseen_data/images/016_0050.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.833331,0.868065
+for_unseen_data/images/016_0051.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.712326,1.169844
+for_unseen_data/images/016_0052.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.468822,1.527812
+for_unseen_data/images/016_0054.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.551961,1.859024
+for_unseen_data/images/016_0055.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.512905,1.716429
+for_unseen_data/images/016_0056.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.481871,1.944327
+for_unseen_data/images/016_0057.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.320483,2.308746
+for_unseen_data/images/016_0058.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.316685,2.201194
+for_unseen_data/images/016_0059.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.723443,1.329300
+for_unseen_data/images/016_0060.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.452973,2.044467
+for_unseen_data/images/016_0062.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.587302,1.546639
+for_unseen_data/images/016_0064.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.609350,1.357647
+for_unseen_data/images/016_0065.png,16,No motor vehicles,-1,5,Speed limit (80km/h),0.645800,1.470568
+for_unseen_data/images/016_0066.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.727702,1.218694
+for_unseen_data/images/016_0067.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.894965,0.599569
+for_unseen_data/images/016_0068.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.914400,0.463124
+for_unseen_data/images/016_0069.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.602457,1.507500
+for_unseen_data/images/016_0070.png,16,No motor vehicles,-1,16,Vehicles over 3.5t prohibited,0.626623,1.538328
+for_unseen_data/images/017_0001.png,17,No honking,-1,9,No passing,0.980027,0.144526
+for_unseen_data/images/017_0001_j.png,17,No honking,-1,9,No passing,0.797663,0.933922
+for_unseen_data/images/017_0002.png,17,No honking,-1,9,No passing,0.981787,0.134557
+for_unseen_data/images/017_0002_j.png,17,No honking,-1,2,Speed limit (50km/h),0.955210,0.319969
+for_unseen_data/images/017_0003.png,17,No honking,-1,9,No passing,0.858086,0.584164
+for_unseen_data/images/017_0003_j.png,17,No honking,-1,9,No passing,0.914159,0.522478
+for_unseen_data/images/017_0004.png,17,No honking,-1,9,No passing,0.974952,0.175047
+for_unseen_data/images/017_0004_j.png,17,No honking,-1,10,No passing for vehicles over 3.5t,0.367357,2.084978
+for_unseen_data/images/017_0005.png,17,No honking,-1,9,No passing,0.929227,0.388181
+for_unseen_data/images/017_0005_j.png,17,No honking,-1,2,Speed limit (50km/h),0.871980,0.748854
+for_unseen_data/images/017_0006.png,17,No honking,-1,9,No passing,0.969962,0.198608
+for_unseen_data/images/017_0006_j.png,17,No honking,-1,2,Speed limit (50km/h),0.877051,0.716984
+for_unseen_data/images/017_0007.png,17,No honking,-1,9,No passing,0.850642,0.664244
+for_unseen_data/images/017_0007_j.png,17,No honking,-1,2,Speed limit (50km/h),0.747975,1.278842
+for_unseen_data/images/017_0008.png,17,No honking,-1,9,No passing,0.971949,0.170586
+for_unseen_data/images/017_0008_j.png,17,No honking,-1,2,Speed limit (50km/h),0.895419,0.596500
+for_unseen_data/images/017_0009.png,17,No honking,-1,9,No passing,0.912236,0.469854
+for_unseen_data/images/017_0009_j.png,17,No honking,-1,2,Speed limit (50km/h),0.894456,0.594058
+for_unseen_data/images/017_0010.png,17,No honking,-1,9,No passing,0.985808,0.116248
+for_unseen_data/images/017_0010_j.png,17,No honking,-1,2,Speed limit (50km/h),0.723620,1.326057
+for_unseen_data/images/017_0011.png,17,No honking,-1,9,No passing,0.963901,0.247821
+for_unseen_data/images/017_0011_j.png,17,No honking,-1,2,Speed limit (50km/h),0.717381,1.389745
+for_unseen_data/images/017_0012.png,17,No honking,-1,9,No passing,0.972011,0.201964
+for_unseen_data/images/017_0012_j.png,17,No honking,-1,2,Speed limit (50km/h),0.784925,1.102307
+for_unseen_data/images/017_0013.png,17,No honking,-1,9,No passing,0.927173,0.411395
+for_unseen_data/images/017_0013_j.png,17,No honking,-1,2,Speed limit (50km/h),0.641825,1.691586
+for_unseen_data/images/017_0014.png,17,No honking,-1,9,No passing,0.674466,1.223787
+for_unseen_data/images/017_0014_j.png,17,No honking,-1,2,Speed limit (50km/h),0.916854,0.513639
+for_unseen_data/images/017_0015.png,17,No honking,-1,9,No passing,0.560524,1.528151
+for_unseen_data/images/017_0015_j.png,17,No honking,-1,2,Speed limit (50km/h),0.836039,0.938974
+for_unseen_data/images/017_0016.png,17,No honking,-1,9,No passing,0.919546,0.458982
+for_unseen_data/images/017_0016_j.png,17,No honking,-1,2,Speed limit (50km/h),0.676759,1.495216
+for_unseen_data/images/017_0017.png,17,No honking,-1,9,No passing,0.716496,1.100231
+for_unseen_data/images/017_0017_j.png,17,No honking,-1,2,Speed limit (50km/h),0.574589,1.908806
+for_unseen_data/images/017_0018.png,17,No honking,-1,9,No passing,0.927494,0.425973
+for_unseen_data/images/017_0018_j.png,17,No honking,-1,2,Speed limit (50km/h),0.895162,0.654621
+for_unseen_data/images/017_0019.png,17,No honking,-1,9,No passing,0.627154,1.190770
+for_unseen_data/images/017_0019_j.png,17,No honking,-1,2,Speed limit (50km/h),0.956090,0.320029
+for_unseen_data/images/017_0020.png,17,No honking,-1,9,No passing,0.918016,0.450059
+for_unseen_data/images/017_0020_j.png,17,No honking,-1,2,Speed limit (50km/h),0.873663,0.741357
+for_unseen_data/images/017_0021.png,17,No honking,-1,9,No passing,0.877893,0.691900
+for_unseen_data/images/017_0021_j.png,17,No honking,-1,2,Speed limit (50km/h),0.717241,1.260722
+for_unseen_data/images/017_0022.png,17,No honking,-1,9,No passing,0.835954,0.749478
+for_unseen_data/images/017_0022_j.png,17,No honking,-1,2,Speed limit (50km/h),0.780976,1.184695
+for_unseen_data/images/017_0023.png,17,No honking,-1,9,No passing,0.807922,0.745592
+for_unseen_data/images/017_0023_j.png,17,No honking,-1,2,Speed limit (50km/h),0.994080,0.054757
+for_unseen_data/images/017_0024.png,17,No honking,-1,9,No passing,0.727959,0.822768
+for_unseen_data/images/017_0024_j.png,17,No honking,-1,9,No passing,0.690632,1.406407
+for_unseen_data/images/017_0025.png,17,No honking,-1,9,No passing,0.900239,0.449757
+for_unseen_data/images/017_0025_j.png,17,No honking,-1,9,No passing,0.654574,1.429852
+for_unseen_data/images/017_0026.png,17,No honking,-1,9,No passing,0.850998,0.596869
+for_unseen_data/images/017_0026_j.png,17,No honking,-1,2,Speed limit (50km/h),0.859897,0.685826
+for_unseen_data/images/017_0027.png,17,No honking,-1,9,No passing,0.982683,0.128458
+for_unseen_data/images/017_0027_j.png,17,No honking,-1,2,Speed limit (50km/h),0.974106,0.170130
+for_unseen_data/images/017_0028.png,17,No honking,-1,9,No passing,0.984929,0.114579
+for_unseen_data/images/017_0028_j.png,17,No honking,-1,4,Speed limit (70km/h),0.549202,0.952694
+for_unseen_data/images/017_0029.png,17,No honking,-1,9,No passing,0.993249,0.058702
+for_unseen_data/images/017_0029_j.png,17,No honking,-1,9,No passing,0.861122,0.634225
+for_unseen_data/images/017_0030.png,17,No honking,-1,9,No passing,0.260173,2.349511
+for_unseen_data/images/017_0030_j.png,17,No honking,-1,9,No passing,0.659498,1.069420
+for_unseen_data/images/017_0031.png,17,No honking,-1,9,No passing,0.569482,1.640250
+for_unseen_data/images/017_0031_j.png,17,No honking,-1,9,No passing,0.634535,1.574185
+for_unseen_data/images/017_0032.png,17,No honking,-1,9,No passing,0.892412,0.614075
+for_unseen_data/images/017_0032_j.png,17,No honking,-1,9,No passing,0.998569,0.014804
+for_unseen_data/images/017_0033.png,17,No honking,-1,2,Speed limit (50km/h),0.394416,2.106660
+for_unseen_data/images/017_0035.png,17,No honking,-1,2,Speed limit (50km/h),0.746706,1.186548
+for_unseen_data/images/017_0036.png,17,No honking,-1,2,Speed limit (50km/h),0.803878,1.023502
+for_unseen_data/images/017_0037.png,17,No honking,-1,2,Speed limit (50km/h),0.966174,0.247967
+for_unseen_data/images/017_0038.png,17,No honking,-1,2,Speed limit (50km/h),0.891136,0.634279
+for_unseen_data/images/017_0039.png,17,No honking,-1,2,Speed limit (50km/h),0.454699,1.509534
+for_unseen_data/images/017_0040.png,17,No honking,-1,2,Speed limit (50km/h),0.396119,2.052900
+for_unseen_data/images/017_0041.png,17,No honking,-1,2,Speed limit (50km/h),0.532592,1.435405
+for_unseen_data/images/017_0042.png,17,No honking,-1,9,No passing,0.901246,0.562543
+for_unseen_data/images/017_0043.png,17,No honking,-1,2,Speed limit (50km/h),0.789309,0.975028
+for_unseen_data/images/017_0044.png,17,No honking,-1,9,No passing,0.926983,0.425967
+for_unseen_data/images/017_0045.png,17,No honking,-1,9,No passing,0.507861,0.939848
+for_unseen_data/images/017_0046.png,17,No honking,-1,9,No passing,0.742616,1.151667
+for_unseen_data/images/017_0047.png,17,No honking,-1,9,No passing,0.775464,0.883295
+for_unseen_data/images/017_0048.png,17,No honking,-1,9,No passing,0.808746,0.768772
+for_unseen_data/images/017_0049.png,17,No honking,-1,9,No passing,0.712799,1.085849
+for_unseen_data/images/017_0050.png,17,No honking,-1,9,No passing,0.869752,0.656439
+for_unseen_data/images/017_0051.png,17,No honking,-1,9,No passing,0.778506,1.028981
+for_unseen_data/images/017_0052.png,17,No honking,-1,2,Speed limit (50km/h),0.871002,0.639679
+for_unseen_data/images/017_0053.png,17,No honking,-1,2,Speed limit (50km/h),0.947795,0.329760
+for_unseen_data/images/017_0054.png,17,No honking,-1,2,Speed limit (50km/h),0.860086,0.692097
+for_unseen_data/images/017_0055.png,17,No honking,-1,9,No passing,0.738900,1.269121
+for_unseen_data/images/017_0056.png,17,No honking,-1,9,No passing,0.807037,0.938329
+for_unseen_data/images/017_0057.png,17,No honking,-1,2,Speed limit (50km/h),0.577514,1.360789
+for_unseen_data/images/017_0058.png,17,No honking,-1,2,Speed limit (50km/h),0.409389,1.648237
+for_unseen_data/images/017_0059.png,17,No honking,-1,9,No passing,0.565672,1.549074
+for_unseen_data/images/017_0060.png,17,No honking,-1,9,No passing,0.958315,0.301811
+for_unseen_data/images/017_0061.png,17,No honking,-1,9,No passing,0.929471,0.471809
+for_unseen_data/images/017_0062.png,17,No honking,-1,9,No passing,0.764714,0.916385
+for_unseen_data/images/017_0063.png,17,No honking,-1,9,No passing,0.820492,0.791484
+for_unseen_data/images/017_0064.png,17,No honking,-1,9,No passing,0.481760,1.958402
+for_unseen_data/images/023_0001.png,23,Turn left or right,-1,34,Turn left ahead,0.907666,0.534044
+for_unseen_data/images/023_0001_j.png,23,Turn left or right,-1,34,Turn left ahead,0.714187,0.974298
+for_unseen_data/images/023_0002.png,23,Turn left or right,-1,34,Turn left ahead,0.716726,0.796601
+for_unseen_data/images/023_0002_j.png,23,Turn left or right,-1,34,Turn left ahead,0.772575,0.979285
+for_unseen_data/images/023_0003.png,23,Turn left or right,-1,34,Turn left ahead,0.779440,1.095555
+for_unseen_data/images/023_0005.png,23,Turn left or right,-1,34,Turn left ahead,0.995788,0.037440
+for_unseen_data/images/023_0006.png,23,Turn left or right,-1,34,Turn left ahead,0.993203,0.055130
+for_unseen_data/images/028_0001.png,28,Motor vehicles only,-1,39,Keep left,0.594975,1.520410
+for_unseen_data/images/028_0001_j.png,28,Motor vehicles only,-1,39,Keep left,0.340657,2.192714
+for_unseen_data/images/028_0002.png,28,Motor vehicles only,-1,38,Keep right,0.667459,1.280104
+for_unseen_data/images/028_0002_j.png,28,Motor vehicles only,-1,39,Keep left,0.342986,2.236225
+for_unseen_data/images/028_0003.png,28,Motor vehicles only,-1,39,Keep left,0.514365,1.661488
+for_unseen_data/images/028_0003_j.png,28,Motor vehicles only,-1,39,Keep left,0.382136,2.142083
+for_unseen_data/images/028_0004.png,28,Motor vehicles only,-1,39,Keep left,0.638786,1.484292
+for_unseen_data/images/028_0004_j.png,28,Motor vehicles only,-1,39,Keep left,0.240316,2.402113
+for_unseen_data/images/028_0005.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.268847,2.339804
+for_unseen_data/images/028_0005_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.748541,0.944534
+for_unseen_data/images/028_0006.png,28,Motor vehicles only,-1,39,Keep left,0.581071,1.759155
+for_unseen_data/images/028_0006_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.410622,1.839032
+for_unseen_data/images/028_0007.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.211610,2.249749
+for_unseen_data/images/028_0007_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.486712,2.161302
+for_unseen_data/images/028_0008.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.926353,0.404422
+for_unseen_data/images/028_0008_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.245181,2.618456
+for_unseen_data/images/028_0009.png,28,Motor vehicles only,-1,9,No passing,0.187743,2.679351
+for_unseen_data/images/028_0009_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.720591,1.422733
+for_unseen_data/images/028_0010.png,28,Motor vehicles only,-1,38,Keep right,0.212029,2.614862
+for_unseen_data/images/028_0010_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.357429,2.299157
+for_unseen_data/images/028_0011.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.431901,2.161658
+for_unseen_data/images/028_0011_j.png,28,Motor vehicles only,-1,8,Speed limit (120km/h),0.373708,2.023360
+for_unseen_data/images/028_0012.png,28,Motor vehicles only,-1,9,No passing,0.599199,1.777073
+for_unseen_data/images/028_0012_j.png,28,Motor vehicles only,-1,8,Speed limit (120km/h),0.531219,1.660806
+for_unseen_data/images/028_0013.png,28,Motor vehicles only,-1,9,No passing,0.728970,1.330287
+for_unseen_data/images/028_0013_j.png,28,Motor vehicles only,-1,9,No passing,0.422068,2.163705
+for_unseen_data/images/028_0014.png,28,Motor vehicles only,-1,9,No passing,0.788408,1.090310
+for_unseen_data/images/028_0014_j.png,28,Motor vehicles only,-1,9,No passing,0.566360,1.821839
+for_unseen_data/images/028_0015.png,28,Motor vehicles only,-1,39,Keep left,0.505967,1.425961
+for_unseen_data/images/028_0015_j.png,28,Motor vehicles only,-1,9,No passing,0.240767,2.463394
+for_unseen_data/images/028_0016_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.484494,1.764241
+for_unseen_data/images/028_0017.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.745125,1.120592
+for_unseen_data/images/028_0017_j.png,28,Motor vehicles only,-1,9,No passing,0.338302,2.417001
+for_unseen_data/images/028_0018_j.png,28,Motor vehicles only,-1,16,Vehicles over 3.5t prohibited,0.210794,2.568301
+for_unseen_data/images/028_0019.png,28,Motor vehicles only,-1,9,No passing,0.226488,2.513258
+for_unseen_data/images/028_0019_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.400178,2.198635
+for_unseen_data/images/028_0020.png,28,Motor vehicles only,-1,9,No passing,0.426119,2.021681
+for_unseen_data/images/028_0020_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.651722,1.527295
+for_unseen_data/images/028_0021_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.876872,0.693436
+for_unseen_data/images/028_0022.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.754747,1.203981
+for_unseen_data/images/028_0022_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.900865,0.572912
+for_unseen_data/images/028_0023.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.454874,2.080706
+for_unseen_data/images/028_0023_j.png,28,Motor vehicles only,-1,7,Speed limit (100km/h),0.381485,2.183525
+for_unseen_data/images/028_0024.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.547898,1.836363
+for_unseen_data/images/028_0024_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.235182,2.479276
+for_unseen_data/images/028_0025.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.297398,2.289392
+for_unseen_data/images/028_0025_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.374632,2.139193
+for_unseen_data/images/028_0026.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.609981,1.593402
+for_unseen_data/images/028_0026_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.346292,2.015100
+for_unseen_data/images/028_0027.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.502909,1.695252
+for_unseen_data/images/028_0027_j.png,28,Motor vehicles only,-1,8,Speed limit (120km/h),0.649692,1.374448
+for_unseen_data/images/028_0028.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.458108,2.133847
+for_unseen_data/images/028_0028_j.png,28,Motor vehicles only,-1,8,Speed limit (120km/h),0.885559,0.602268
+for_unseen_data/images/028_0029.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.302375,2.359710
+for_unseen_data/images/028_0029_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.897134,0.534198
+for_unseen_data/images/028_0030.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.522547,1.979941
+for_unseen_data/images/028_0030_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.368054,2.473307
+for_unseen_data/images/028_0031.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.308649,2.289021
+for_unseen_data/images/028_0031_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.351668,2.185425
+for_unseen_data/images/028_0032_j.png,28,Motor vehicles only,-1,7,Speed limit (100km/h),0.769738,1.128981
+for_unseen_data/images/028_0033_j.png,28,Motor vehicles only,-1,7,Speed limit (100km/h),0.469193,2.143942
+for_unseen_data/images/028_0034_j.png,28,Motor vehicles only,-1,2,Speed limit (50km/h),0.309496,2.317128
+for_unseen_data/images/028_0035.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.642396,1.356738
+for_unseen_data/images/028_0035_j.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.902520,0.518006
+for_unseen_data/images/028_0036.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.797155,0.933358
+for_unseen_data/images/028_0038.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.772422,1.147137
+for_unseen_data/images/028_0042.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.522721,1.696882
+for_unseen_data/images/028_0045.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.333934,2.290882
+for_unseen_data/images/028_0046.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.741561,1.138516
+for_unseen_data/images/028_0048.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.804434,0.918585
+for_unseen_data/images/028_0050.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.673222,1.458584
+for_unseen_data/images/028_0052.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.546922,1.623939
+for_unseen_data/images/028_0053.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.799973,1.022176
+for_unseen_data/images/028_0054.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.659622,1.437086
+for_unseen_data/images/028_0055.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.616981,1.651634
+for_unseen_data/images/028_0056.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.778864,1.074751
+for_unseen_data/images/028_0058.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.658944,1.312931
+for_unseen_data/images/028_0060.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.626427,1.529628
+for_unseen_data/images/028_0061.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.606656,1.765214
+for_unseen_data/images/028_0063.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.695345,1.430009
+for_unseen_data/images/028_0064.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.562258,1.855765
+for_unseen_data/images/028_0066.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.662861,1.389645
+for_unseen_data/images/028_0067.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.349420,2.464047
+for_unseen_data/images/028_0068.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.663575,1.522931
+for_unseen_data/images/028_0071.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.487726,1.881961
+for_unseen_data/images/028_0074.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.747822,1.150781
+for_unseen_data/images/028_0076.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.496243,1.763284
+for_unseen_data/images/028_0079.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.643788,1.404820
+for_unseen_data/images/028_0080.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.693808,1.239789
+for_unseen_data/images/028_0081.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.348366,2.199335
+for_unseen_data/images/028_0083.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.597822,1.592746
+for_unseen_data/images/028_0085.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.717836,1.206851
+for_unseen_data/images/028_0087.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.410199,2.046607
+for_unseen_data/images/028_0088.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.242729,2.385046
+for_unseen_data/images/028_0089.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.438641,1.867303
+for_unseen_data/images/028_0090.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.413721,1.960486
+for_unseen_data/images/028_0091.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.727745,1.211276
+for_unseen_data/images/028_0092.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.704596,1.314516
+for_unseen_data/images/028_0095.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.527664,1.957768
+for_unseen_data/images/028_0096.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.297745,2.453729
+for_unseen_data/images/028_0097.png,28,Motor vehicles only,-1,39,Keep left,0.615591,1.710878
+for_unseen_data/images/028_0098.png,28,Motor vehicles only,-1,39,Keep left,0.228314,2.582211
+for_unseen_data/images/028_0099.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.554177,1.905570
+for_unseen_data/images/028_0100.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.538809,1.921517
+for_unseen_data/images/028_0101.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.520394,1.997075
+for_unseen_data/images/028_0102.png,28,Motor vehicles only,-1,39,Keep left,0.300894,2.583222
+for_unseen_data/images/028_0103.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.289651,2.305210
+for_unseen_data/images/028_0104.png,28,Motor vehicles only,-1,39,Keep left,0.245586,2.539615
+for_unseen_data/images/028_0105.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.276891,2.511239
+for_unseen_data/images/028_0106.png,28,Motor vehicles only,-1,9,No passing,0.404748,2.083965
+for_unseen_data/images/028_0107.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.251262,2.417338
+for_unseen_data/images/028_0108.png,28,Motor vehicles only,-1,9,No passing,0.274534,2.356341
+for_unseen_data/images/028_0109.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.271342,2.410031
+for_unseen_data/images/028_0110.png,28,Motor vehicles only,-1,9,No passing,0.236671,2.537762
+for_unseen_data/images/028_0111.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.257150,2.558757
+for_unseen_data/images/028_0112.png,28,Motor vehicles only,-1,9,No passing,0.527635,1.929695
+for_unseen_data/images/028_0114.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.581199,1.732017
+for_unseen_data/images/028_0115.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.355836,2.196124
+for_unseen_data/images/028_0116.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.546700,1.829792
+for_unseen_data/images/028_0117.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.670540,1.457155
+for_unseen_data/images/028_0118.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.435195,2.092574
+for_unseen_data/images/028_0119.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.467812,1.973087
+for_unseen_data/images/028_0121.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.628656,1.594507
+for_unseen_data/images/028_0122.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.618349,1.445659
+for_unseen_data/images/028_0125.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.766727,1.055370
+for_unseen_data/images/028_0126.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.660368,1.224616
+for_unseen_data/images/028_0127.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.589278,1.761657
+for_unseen_data/images/028_0128.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.748867,1.221220
+for_unseen_data/images/028_0129.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.852633,0.746401
+for_unseen_data/images/028_0130.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.841928,0.824955
+for_unseen_data/images/028_0131.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.488121,1.898986
+for_unseen_data/images/028_0132.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.793785,1.053566
+for_unseen_data/images/028_0134.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.729402,1.214005
+for_unseen_data/images/028_0135.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.790868,0.998375
+for_unseen_data/images/028_0138.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.814700,0.875046
+for_unseen_data/images/028_0141.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.484583,2.147098
+for_unseen_data/images/028_0147.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.498970,1.879062
+for_unseen_data/images/028_0148.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.382133,2.334776
+for_unseen_data/images/028_0149.png,28,Motor vehicles only,-1,39,Keep left,0.325585,2.142503
+for_unseen_data/images/028_0150.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.551626,1.848176
+for_unseen_data/images/028_0155.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.573253,1.539129
+for_unseen_data/images/028_0158.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.691950,1.304915
+for_unseen_data/images/028_0161.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.578818,1.580475
+for_unseen_data/images/028_0165.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.530567,1.668922
+for_unseen_data/images/028_0168.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.447165,1.729863
+for_unseen_data/images/028_0176.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.465812,1.858586
+for_unseen_data/images/028_0178.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.746112,1.120540
+for_unseen_data/images/028_0179.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.644150,1.480943
+for_unseen_data/images/028_0180.png,28,Motor vehicles only,-1,9,No passing,0.299081,2.370551
+for_unseen_data/images/028_0181.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.694003,1.315768
+for_unseen_data/images/028_0182.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.650006,1.422080
+for_unseen_data/images/028_0183.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.597433,1.590334
+for_unseen_data/images/028_0184.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.449009,1.912317
+for_unseen_data/images/028_0185.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.742731,1.254020
+for_unseen_data/images/028_0186.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.840950,0.810437
+for_unseen_data/images/028_0188.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.427808,2.054820
+for_unseen_data/images/028_0189.png,28,Motor vehicles only,-1,39,Keep left,0.544942,1.471164
+for_unseen_data/images/028_0190.png,28,Motor vehicles only,-1,39,Keep left,0.498182,2.037131
+for_unseen_data/images/028_0191.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.291005,2.297463
+for_unseen_data/images/028_0193.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.401731,2.282510
+for_unseen_data/images/028_0194.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.363271,2.218716
+for_unseen_data/images/028_0195.png,28,Motor vehicles only,-1,39,Keep left,0.247007,2.684563
+for_unseen_data/images/028_0196.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.385855,2.271245
+for_unseen_data/images/028_0198.png,28,Motor vehicles only,-1,39,Keep left,0.211044,2.650041
+for_unseen_data/images/028_0199.png,28,Motor vehicles only,-1,39,Keep left,0.323316,2.515968
+for_unseen_data/images/028_0200.png,28,Motor vehicles only,-1,39,Keep left,0.399556,2.161021
+for_unseen_data/images/028_0201.png,28,Motor vehicles only,-1,9,No passing,0.212717,2.543922
+for_unseen_data/images/028_0202.png,28,Motor vehicles only,-1,9,No passing,0.301388,2.302826
+for_unseen_data/images/028_0203.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.336350,2.224973
+for_unseen_data/images/028_0204.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.562597,1.778389
+for_unseen_data/images/028_0205.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.460798,2.025097
+for_unseen_data/images/028_0207.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.576670,1.571290
+for_unseen_data/images/028_0208.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.352491,2.332255
+for_unseen_data/images/028_0210.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.460360,1.939671
+for_unseen_data/images/028_0211.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.322680,2.170739
+for_unseen_data/images/028_0213.png,28,Motor vehicles only,-1,39,Keep left,0.491634,1.562776
+for_unseen_data/images/028_0214.png,28,Motor vehicles only,-1,39,Keep left,0.319680,2.198444
+for_unseen_data/images/028_0215.png,28,Motor vehicles only,-1,39,Keep left,0.558601,1.637743
+for_unseen_data/images/028_0216.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.264906,2.558882
+for_unseen_data/images/028_0217.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.377909,1.985880
+for_unseen_data/images/028_0219.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.687885,1.283478
+for_unseen_data/images/028_0221.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.659367,1.527639
+for_unseen_data/images/028_0222.png,28,Motor vehicles only,-1,40,Roundabout mandatory,0.468448,2.097126
+for_unseen_data/images/029_0001.png,29,Honk,-1,40,Roundabout mandatory,0.531435,1.661565
+for_unseen_data/images/029_0001_j.png,29,Honk,-1,40,Roundabout mandatory,0.363368,2.092820
+for_unseen_data/images/029_0002.png,29,Honk,-1,9,No passing,0.596353,1.506556
+for_unseen_data/images/029_0002_j.png,29,Honk,-1,9,No passing,0.449260,1.706394
+for_unseen_data/images/029_0003.png,29,Honk,-1,40,Roundabout mandatory,0.415982,1.764819
+for_unseen_data/images/029_0003_j.png,29,Honk,-1,9,No passing,0.468797,1.772476
+for_unseen_data/images/029_0004.png,29,Honk,-1,9,No passing,0.574428,1.394203
+for_unseen_data/images/029_0004_j.png,29,Honk,-1,9,No passing,0.582584,1.461329
+for_unseen_data/images/029_0005.png,29,Honk,-1,40,Roundabout mandatory,0.374455,1.906481
+for_unseen_data/images/029_0005_j.png,29,Honk,-1,9,No passing,0.315784,1.999262
+for_unseen_data/images/029_0006.png,29,Honk,-1,9,No passing,0.329674,2.084017
+for_unseen_data/images/029_0006_j.png,29,Honk,-1,40,Roundabout mandatory,0.315955,2.000574
+for_unseen_data/images/029_0007.png,29,Honk,-1,40,Roundabout mandatory,0.331478,2.122354
+for_unseen_data/images/029_0007_j.png,29,Honk,-1,9,No passing,0.381645,2.108865
+for_unseen_data/images/029_0008.png,29,Honk,-1,40,Roundabout mandatory,0.466475,2.001459
+for_unseen_data/images/029_0008_j.png,29,Honk,-1,9,No passing,0.430350,1.770105
+for_unseen_data/images/029_0009.png,29,Honk,-1,40,Roundabout mandatory,0.286427,2.105284
+for_unseen_data/images/029_0009_j.png,29,Honk,-1,9,No passing,0.525322,1.511688
+for_unseen_data/images/029_0010.png,29,Honk,-1,9,No passing,0.270946,2.169164
+for_unseen_data/images/029_0010_j.png,29,Honk,-1,9,No passing,0.581627,1.595610
+for_unseen_data/images/029_0011.png,29,Honk,-1,40,Roundabout mandatory,0.558184,1.626427
+for_unseen_data/images/029_0011_j.png,29,Honk,-1,9,No passing,0.564228,1.770234
+for_unseen_data/images/029_0012.png,29,Honk,-1,40,Roundabout mandatory,0.326588,1.988986
+for_unseen_data/images/029_0012_j.png,29,Honk,-1,40,Roundabout mandatory,0.397305,2.042800
+for_unseen_data/images/029_0013.png,29,Honk,-1,40,Roundabout mandatory,0.512547,1.780628
+for_unseen_data/images/029_0013_j.png,29,Honk,-1,9,No passing,0.427434,1.339190
+for_unseen_data/images/029_0014.png,29,Honk,-1,9,No passing,0.465478,1.826518
+for_unseen_data/images/029_0014_j.png,29,Honk,-1,40,Roundabout mandatory,0.513890,1.792012
+for_unseen_data/images/029_0015.png,29,Honk,-1,40,Roundabout mandatory,0.436398,1.547108
+for_unseen_data/images/029_0016.png,29,Honk,-1,9,No passing,0.638722,1.461296
+for_unseen_data/images/029_0017.png,29,Honk,-1,9,No passing,0.462371,1.876451
+for_unseen_data/images/029_0018.png,29,Honk,-1,40,Roundabout mandatory,0.413555,2.025893
+for_unseen_data/images/029_0019.png,29,Honk,-1,40,Roundabout mandatory,0.628644,1.360447
+for_unseen_data/images/029_0020.png,29,Honk,-1,9,No passing,0.410219,1.399173
+for_unseen_data/images/029_0021.png,29,Honk,-1,40,Roundabout mandatory,0.444307,1.877257
+for_unseen_data/images/030_0001.png,30,Bicycle lane,-1,8,Speed limit (120km/h),0.184484,2.749403
+for_unseen_data/images/030_0001_j.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.377084,1.791481
+for_unseen_data/images/030_0002.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.260014,2.526208
+for_unseen_data/images/030_0002_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.725595,1.208791
+for_unseen_data/images/030_0003.png,30,Bicycle lane,-1,36,Go straight or right,0.192201,2.644537
+for_unseen_data/images/030_0003_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.483418,1.878144
+for_unseen_data/images/030_0004.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.241787,2.640347
+for_unseen_data/images/030_0004_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.835963,0.658827
+for_unseen_data/images/030_0005_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.509548,1.609544
+for_unseen_data/images/030_0006.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.455421,1.642151
+for_unseen_data/images/030_0006_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.947661,0.324069
+for_unseen_data/images/030_0007_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.923213,0.454144
+for_unseen_data/images/030_0008.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.430357,1.754729
+for_unseen_data/images/030_0008_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.963162,0.227251
+for_unseen_data/images/030_0009.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.405736,1.645769
+for_unseen_data/images/030_0009_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.976418,0.162407
+for_unseen_data/images/030_0010.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.402830,1.724371
+for_unseen_data/images/030_0010_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.980691,0.136937
+for_unseen_data/images/030_0011_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.646537,1.115690
+for_unseen_data/images/030_0012.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.556481,1.479129
+for_unseen_data/images/030_0012_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.928851,0.326245
+for_unseen_data/images/030_0013_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.848233,0.688074
+for_unseen_data/images/030_0014_j.png,30,Bicycle lane,-1,38,Keep right,0.348281,1.911128
+for_unseen_data/images/030_0015_j.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.417318,1.933177
+for_unseen_data/images/030_0016_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.840635,0.813507
+for_unseen_data/images/030_0017_j.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.350239,2.066836
+for_unseen_data/images/030_0018_j.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.317994,2.216555
+for_unseen_data/images/030_0019.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.476977,1.688806
+for_unseen_data/images/030_0022.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.421920,1.614516
+for_unseen_data/images/030_0023.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.443882,1.653525
+for_unseen_data/images/030_0025.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.209990,2.614410
+for_unseen_data/images/030_0026.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.230975,2.558999
+for_unseen_data/images/030_0027.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.198326,2.611525
+for_unseen_data/images/030_0028.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.302342,2.418246
+for_unseen_data/images/030_0029.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.187938,2.743548
+for_unseen_data/images/030_0030.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.203677,2.742120
+for_unseen_data/images/030_0031.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.194634,2.645246
+for_unseen_data/images/030_0032.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.200328,2.616484
+for_unseen_data/images/030_0037.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.450734,1.676329
+for_unseen_data/images/030_0039.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.703847,1.125429
+for_unseen_data/images/030_0040.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.457924,1.422824
+for_unseen_data/images/030_0042.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.476847,1.688171
+for_unseen_data/images/030_0053.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.259080,2.636882
+for_unseen_data/images/030_0054.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.262811,2.613100
+for_unseen_data/images/030_0055.png,30,Bicycle lane,-1,2,Speed limit (50km/h),0.303959,2.522866
+for_unseen_data/images/030_0056.png,30,Bicycle lane,-1,36,Go straight or right,0.190444,2.666755
+for_unseen_data/images/030_0057.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.175378,2.736249
+for_unseen_data/images/030_0058.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.181973,2.686849
+for_unseen_data/images/030_0060.png,30,Bicycle lane,-1,36,Go straight or right,0.312761,2.347641
+for_unseen_data/images/030_0061.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.920168,0.489024
+for_unseen_data/images/030_0062.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.861296,0.767058
+for_unseen_data/images/030_0063.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.425669,2.106879
+for_unseen_data/images/030_0064.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.244968,2.455030
+for_unseen_data/images/030_0065.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.274319,2.442634
+for_unseen_data/images/030_0066.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.484192,1.371290
+for_unseen_data/images/030_0067.png,30,Bicycle lane,-1,36,Go straight or right,0.515320,1.441254
+for_unseen_data/images/030_0068.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.401791,2.065591
+for_unseen_data/images/030_0069.png,30,Bicycle lane,-1,5,Speed limit (80km/h),0.546686,1.864277
+for_unseen_data/images/030_0070.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.387800,2.332173
+for_unseen_data/images/030_0071.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.511530,2.010463
+for_unseen_data/images/030_0072.png,30,Bicycle lane,-1,40,Roundabout mandatory,0.727677,1.254912
+for_unseen_data/images/030_0073.png,30,Bicycle lane,-1,33,Turn right ahead,0.146576,2.728105
+for_unseen_data/images/030_0074.png,30,Bicycle lane,-1,33,Turn right ahead,0.150352,2.636091
+for_unseen_data/images/031_0001.png,31,U-turn,-1,33,Turn right ahead,0.242701,2.487655
+for_unseen_data/images/031_0001_j.png,31,U-turn,-1,33,Turn right ahead,0.396043,2.166079
+for_unseen_data/images/031_0002.png,31,U-turn,-1,33,Turn right ahead,0.401592,2.265611
+for_unseen_data/images/031_0002_j.png,31,U-turn,-1,1,Speed limit (30km/h),0.252890,2.686116
+for_unseen_data/images/031_0003.png,31,U-turn,-1,33,Turn right ahead,0.384273,2.335084
+for_unseen_data/images/031_0003_j.png,31,U-turn,-1,33,Turn right ahead,0.367879,1.999601
+for_unseen_data/images/031_0004.png,31,U-turn,-1,1,Speed limit (30km/h),0.225371,2.534360
+for_unseen_data/images/031_0004_j.png,31,U-turn,-1,37,Go straight or left,0.148987,2.873211
+for_unseen_data/images/031_0005.png,31,U-turn,-1,33,Turn right ahead,0.291428,2.392123
+for_unseen_data/images/031_0005_j.png,31,U-turn,-1,38,Keep right,0.730494,1.316909
+for_unseen_data/images/031_0006.png,31,U-turn,-1,33,Turn right ahead,0.414489,2.119466
+for_unseen_data/images/031_0006_j.png,31,U-turn,-1,38,Keep right,0.433739,2.084946
+for_unseen_data/images/031_0007.png,31,U-turn,-1,33,Turn right ahead,0.499283,1.884106
+for_unseen_data/images/031_0007_j.png,31,U-turn,-1,38,Keep right,0.432629,2.293370
+for_unseen_data/images/031_0008.png,31,U-turn,-1,2,Speed limit (50km/h),0.444618,1.972893
+for_unseen_data/images/031_0008_j.png,31,U-turn,-1,38,Keep right,0.358947,2.470328
+for_unseen_data/images/031_0009.png,31,U-turn,-1,33,Turn right ahead,0.380412,2.346851
+for_unseen_data/images/031_0009_j.png,31,U-turn,-1,2,Speed limit (50km/h),0.346154,2.426383
+for_unseen_data/images/031_0010.png,31,U-turn,-1,33,Turn right ahead,0.419507,2.175557
+for_unseen_data/images/031_0010_j.png,31,U-turn,-1,38,Keep right,0.295153,2.401170
+for_unseen_data/images/031_0011.png,31,U-turn,-1,33,Turn right ahead,0.380672,2.342098
+for_unseen_data/images/031_0012.png,31,U-turn,-1,33,Turn right ahead,0.187666,2.685148
+for_unseen_data/images/031_0013.png,31,U-turn,-1,33,Turn right ahead,0.222852,2.724153
+for_unseen_data/images/031_0014.png,31,U-turn,-1,1,Speed limit (30km/h),0.235176,2.647190
+for_unseen_data/images/031_0015.png,31,U-turn,-1,33,Turn right ahead,0.200992,2.625488
+for_unseen_data/images/031_0016.png,31,U-turn,-1,33,Turn right ahead,0.248100,2.664981
+for_unseen_data/images/031_0017.png,31,U-turn,-1,33,Turn right ahead,0.173165,2.813622
+for_unseen_data/images/031_0018.png,31,U-turn,-1,2,Speed limit (50km/h),0.213465,2.679486
+for_unseen_data/images/031_0019.png,31,U-turn,-1,38,Keep right,0.251043,2.633547
+for_unseen_data/images/031_0020.png,31,U-turn,-1,33,Turn right ahead,0.183643,2.683244
+for_unseen_data/images/032_0001.png,32,Detour left or right (warning),-1,28,Children crossing,0.373334,1.998269
+for_unseen_data/images/032_0001_j.png,32,Detour left or right (warning),-1,28,Children crossing,0.814224,0.929431
+for_unseen_data/images/032_0002.png,32,Detour left or right (warning),-1,28,Children crossing,0.625183,1.330127
+for_unseen_data/images/032_0002_j.png,32,Detour left or right (warning),-1,28,Children crossing,0.940291,0.313321
+for_unseen_data/images/032_0003.png,32,Detour left or right (warning),-1,28,Children crossing,0.558432,1.575722
+for_unseen_data/images/032_0003_j.png,32,Detour left or right (warning),-1,28,Children crossing,0.663479,0.984075
+for_unseen_data/images/032_0004.png,32,Detour left or right (warning),-1,28,Children crossing,0.401716,1.783702
+for_unseen_data/images/032_0004_j.png,32,Detour left or right (warning),-1,28,Children crossing,0.487944,1.298131
+for_unseen_data/images/040_0001.png,40,Steep descent,-1,12,Priority road,0.863739,0.637213
+for_unseen_data/images/040_0001_j.png,40,Steep descent,-1,12,Priority road,0.715094,1.067353
+for_unseen_data/images/040_0002.png,40,Steep descent,-1,12,Priority road,0.971546,0.203953
+for_unseen_data/images/040_0002_j.png,40,Steep descent,-1,12,Priority road,0.813052,0.770941
+for_unseen_data/images/040_0003.png,40,Steep descent,-1,12,Priority road,0.703344,1.069385
+for_unseen_data/images/040_0003_j.png,40,Steep descent,-1,26,Traffic signals,0.462878,1.458903
+for_unseen_data/images/040_0004.png,40,Steep descent,-1,26,Traffic signals,0.922024,0.441605
+for_unseen_data/images/040_0004_j.png,40,Steep descent,-1,26,Traffic signals,0.627304,1.278447
+for_unseen_data/images/040_0005.png,40,Steep descent,-1,26,Traffic signals,0.755912,0.971350
+for_unseen_data/images/040_0005_j.png,40,Steep descent,-1,25,Road work,0.889786,0.506633
+for_unseen_data/images/040_0006.png,40,Steep descent,-1,26,Traffic signals,0.632903,1.239912
+for_unseen_data/images/040_0006_j.png,40,Steep descent,-1,25,Road work,0.614186,1.291886
+for_unseen_data/images/040_0007.png,40,Steep descent,-1,26,Traffic signals,0.320382,2.135417
+for_unseen_data/images/040_0008.png,40,Steep descent,-1,12,Priority road,0.645769,1.136809
+for_unseen_data/images/040_0009.png,40,Steep descent,-1,26,Traffic signals,0.854212,0.705059
+for_unseen_data/images/040_0010.png,40,Steep descent,-1,26,Traffic signals,0.636481,1.164508
+for_unseen_data/images/040_0011.png,40,Steep descent,-1,12,Priority road,0.653796,1.183226
+for_unseen_data/images/040_0012.png,40,Steep descent,-1,26,Traffic signals,0.708171,1.110578
+for_unseen_data/images/040_0013.png,40,Steep descent,-1,12,Priority road,0.608805,1.481253
+for_unseen_data/images/040_0014.png,40,Steep descent,-1,12,Priority road,0.970346,0.207593
+for_unseen_data/images/041_0001.png,41,Steep ascent,-1,23,Slippery road,0.487524,1.420088
+for_unseen_data/images/041_0001_j.png,41,Steep ascent,-1,23,Slippery road,0.646825,1.475769
+for_unseen_data/images/041_0002.png,41,Steep ascent,-1,23,Slippery road,0.363104,1.781563
+for_unseen_data/images/041_0002_j.png,41,Steep ascent,-1,12,Priority road,0.377137,1.994416
+for_unseen_data/images/041_0003.png,41,Steep ascent,-1,22,Bumpy road,0.267271,1.984746
+for_unseen_data/images/041_0003_j.png,41,Steep ascent,-1,23,Slippery road,0.231362,2.004301
+for_unseen_data/images/041_0004.png,41,Steep ascent,-1,23,Slippery road,0.277799,2.136090
+for_unseen_data/images/041_0004_j.png,41,Steep ascent,-1,12,Priority road,0.373978,1.918496
+for_unseen_data/images/041_0005.png,41,Steep ascent,-1,29,Bicycles crossing,0.381126,2.067763
+for_unseen_data/images/041_0005_j.png,41,Steep ascent,-1,23,Slippery road,0.591148,1.028248
+for_unseen_data/images/041_0006.png,41,Steep ascent,-1,23,Slippery road,0.620524,1.364063
+for_unseen_data/images/041_0007.png,41,Steep ascent,-1,23,Slippery road,0.682012,1.204407
+for_unseen_data/images/041_0008.png,41,Steep ascent,-1,22,Bumpy road,0.428818,1.538187
+for_unseen_data/images/042_0001.png,42,Slow down,-1,30,Beware of ice/snow,0.979470,0.134932
+for_unseen_data/images/042_0001_j.png,42,Slow down,-1,30,Beware of ice/snow,0.856421,0.766013
+for_unseen_data/images/042_0002.png,42,Slow down,-1,30,Beware of ice/snow,0.544589,1.735572
+for_unseen_data/images/042_0002_j.png,42,Slow down,-1,30,Beware of ice/snow,0.890048,0.640207
+for_unseen_data/images/042_0003.png,42,Slow down,-1,30,Beware of ice/snow,0.410123,1.860497
+for_unseen_data/images/042_0003_j.png,42,Slow down,-1,30,Beware of ice/snow,0.956522,0.303679
+for_unseen_data/images/042_0004.png,42,Slow down,-1,30,Beware of ice/snow,0.958732,0.293936
+for_unseen_data/images/042_0004_j.png,42,Slow down,-1,30,Beware of ice/snow,0.958241,0.293880
+for_unseen_data/images/042_0005.png,42,Slow down,-1,30,Beware of ice/snow,0.983150,0.135746
+for_unseen_data/images/042_0005_j.png,42,Slow down,-1,30,Beware of ice/snow,0.939792,0.393009
+for_unseen_data/images/042_0006.png,42,Slow down,-1,30,Beware of ice/snow,0.978138,0.170870
+for_unseen_data/images/042_0006_j.png,42,Slow down,-1,30,Beware of ice/snow,0.997346,0.023228
+for_unseen_data/images/042_0007.png,42,Slow down,-1,30,Beware of ice/snow,0.985661,0.117395
+for_unseen_data/images/042_0007_j.png,42,Slow down,-1,30,Beware of ice/snow,0.999708,0.003434
+for_unseen_data/images/042_0008.png,42,Slow down,-1,30,Beware of ice/snow,0.983722,0.131808
+for_unseen_data/images/042_0008_j.png,42,Slow down,-1,30,Beware of ice/snow,0.995770,0.039591
+for_unseen_data/images/042_0009.png,42,Slow down,-1,30,Beware of ice/snow,0.959661,0.289549
+for_unseen_data/images/042_0009_j.png,42,Slow down,-1,30,Beware of ice/snow,0.295678,2.257402
+for_unseen_data/images/042_0010_j.png,42,Slow down,-1,30,Beware of ice/snow,0.508080,1.944204
+for_unseen_data/images/042_0011_j.png,42,Slow down,-1,30,Beware of ice/snow,0.989010,0.090143
+for_unseen_data/images/042_0012_j.png,42,Slow down,-1,30,Beware of ice/snow,0.852016,0.792671
+for_unseen_data/images/042_0013_j.png,42,Slow down,-1,30,Beware of ice/snow,0.993877,0.051866
+for_unseen_data/images/042_0014_j.png,42,Slow down,-1,30,Beware of ice/snow,0.903219,0.549062
+for_unseen_data/images/042_0015_j.png,42,Slow down,-1,30,Beware of ice/snow,0.839797,0.754128
+for_unseen_data/images/042_0016_j.png,42,Slow down,-1,30,Beware of ice/snow,0.996188,0.033919
+for_unseen_data/images/043_0001.png,43,Side road on the right,-1,26,Traffic signals,0.722900,0.929891
+for_unseen_data/images/043_0001_j.png,43,Side road on the right,-1,20,Dangerous curve right,0.608554,1.293786
+for_unseen_data/images/043_0002.png,43,Side road on the right,-1,26,Traffic signals,0.496772,1.659377
+for_unseen_data/images/043_0003.png,43,Side road on the right,-1,26,Traffic signals,0.587730,1.433252
+for_unseen_data/images/043_0004.png,43,Side road on the right,-1,26,Traffic signals,0.652071,1.148289
+for_unseen_data/images/043_0004_j.png,43,Side road on the right,-1,26,Traffic signals,0.352648,1.771352
+for_unseen_data/images/043_0005.png,43,Side road on the right,-1,26,Traffic signals,0.757738,0.986197
+for_unseen_data/images/043_0005_j.png,43,Side road on the right,-1,18,General caution,0.672550,1.144202
+for_unseen_data/images/043_0006.png,43,Side road on the right,-1,26,Traffic signals,0.871035,0.639711
+for_unseen_data/images/043_0006_j.png,43,Side road on the right,-1,18,General caution,0.915391,0.465210
+for_unseen_data/images/043_0007.png,43,Side road on the right,-1,18,General caution,0.792007,0.653889
+for_unseen_data/images/043_0007_j.png,43,Side road on the right,-1,26,Traffic signals,0.992672,0.060430
+for_unseen_data/images/043_0008.png,43,Side road on the right,-1,18,General caution,0.742471,0.873467
+for_unseen_data/images/043_0008_j.png,43,Side road on the right,-1,18,General caution,0.792511,0.716372
+for_unseen_data/images/043_0009.png,43,Side road on the right,-1,18,General caution,0.797318,0.969334
+for_unseen_data/images/043_0009_j.png,43,Side road on the right,-1,26,Traffic signals,0.976690,0.160437
+for_unseen_data/images/043_0010.png,43,Side road on the right,-1,18,General caution,0.810609,0.771189
+for_unseen_data/images/043_0010_j.png,43,Side road on the right,-1,26,Traffic signals,0.660898,1.118573
+for_unseen_data/images/043_0011.png,43,Side road on the right,-1,18,General caution,0.726879,1.026723
+for_unseen_data/images/043_0011_j.png,43,Side road on the right,-1,26,Traffic signals,0.579890,1.241394
+for_unseen_data/images/043_0012.png,43,Side road on the right,-1,30,Beware of ice/snow,0.911230,0.474351
+for_unseen_data/images/043_0012_j.png,43,Side road on the right,-1,20,Dangerous curve right,0.420248,1.605528
+for_unseen_data/images/043_0013.png,43,Side road on the right,-1,30,Beware of ice/snow,0.805878,0.738270
+for_unseen_data/images/043_0013_j.png,43,Side road on the right,-1,18,General caution,0.743374,1.078742
+for_unseen_data/images/043_0014.png,43,Side road on the right,-1,30,Beware of ice/snow,0.853870,0.662406
+for_unseen_data/images/043_0014_j.png,43,Side road on the right,-1,30,Beware of ice/snow,0.569031,1.521414
+for_unseen_data/images/043_0015.png,43,Side road on the right,-1,30,Beware of ice/snow,0.865630,0.583150
+for_unseen_data/images/043_0015_j.png,43,Side road on the right,-1,30,Beware of ice/snow,0.882100,0.633360
+for_unseen_data/images/043_0016.png,43,Side road on the right,-1,18,General caution,0.297574,2.103968
+for_unseen_data/images/043_0016_j.png,43,Side road on the right,-1,18,General caution,0.819972,0.773529
+for_unseen_data/images/043_0017.png,43,Side road on the right,-1,30,Beware of ice/snow,0.706241,0.992781
+for_unseen_data/images/043_0017_j.png,43,Side road on the right,-1,18,General caution,0.968104,0.207163
+for_unseen_data/images/043_0018.png,43,Side road on the right,-1,30,Beware of ice/snow,0.674267,1.090049
+for_unseen_data/images/043_0018_j.png,43,Side road on the right,-1,26,Traffic signals,0.451990,1.326385
+for_unseen_data/images/043_0019.png,43,Side road on the right,-1,18,General caution,0.463972,1.985186
+for_unseen_data/images/043_0019_j.png,43,Side road on the right,-1,18,General caution,0.907306,0.441140
+for_unseen_data/images/043_0020.png,43,Side road on the right,-1,18,General caution,0.343660,2.223647
+for_unseen_data/images/043_0020_j.png,43,Side road on the right,-1,18,General caution,0.799409,0.852566
+for_unseen_data/images/043_0021.png,43,Side road on the right,-1,18,General caution,0.764554,1.029786
+for_unseen_data/images/043_0021_j.png,43,Side road on the right,-1,18,General caution,0.235017,2.283298
+for_unseen_data/images/043_0022.png,43,Side road on the right,-1,18,General caution,0.491217,1.913540
+for_unseen_data/images/043_0022_j.png,43,Side road on the right,-1,18,General caution,0.542966,1.201107
+for_unseen_data/images/043_0023.png,43,Side road on the right,-1,18,General caution,0.261075,2.160873
+for_unseen_data/images/043_0023_j.png,43,Side road on the right,-1,18,General caution,0.878162,0.506332
+for_unseen_data/images/043_0024_j.png,43,Side road on the right,-1,18,General caution,0.777555,0.914173
+for_unseen_data/images/043_0025.png,43,Side road on the right,-1,18,General caution,0.414081,1.675677
+for_unseen_data/images/043_0025_j.png,43,Side road on the right,-1,18,General caution,0.821979,0.853009
+for_unseen_data/images/043_0026.png,43,Side road on the right,-1,31,Wild animals crossing,0.716551,1.169342
+for_unseen_data/images/043_0026_j.png,43,Side road on the right,-1,18,General caution,0.902443,0.504293
+for_unseen_data/images/043_0027.png,43,Side road on the right,-1,30,Beware of ice/snow,0.740431,0.986444
+for_unseen_data/images/043_0027_j.png,43,Side road on the right,-1,18,General caution,0.685573,1.191201
+for_unseen_data/images/043_0028.png,43,Side road on the right,-1,30,Beware of ice/snow,0.733329,0.939912
+for_unseen_data/images/043_0028_j.png,43,Side road on the right,-1,18,General caution,0.435262,1.508992
+for_unseen_data/images/043_0029.png,43,Side road on the right,-1,30,Beware of ice/snow,0.495006,1.375776
+for_unseen_data/images/043_0029_j.png,43,Side road on the right,-1,21,Double curve,0.337185,1.669451
+for_unseen_data/images/043_0030_j.png,43,Side road on the right,-1,11,Right-of-way at next intersection,0.418187,1.709400
+for_unseen_data/images/043_0031.png,43,Side road on the right,-1,18,General caution,0.478445,1.228270
+for_unseen_data/images/043_0031_j.png,43,Side road on the right,-1,11,Right-of-way at next intersection,0.480389,1.611405
+for_unseen_data/images/043_0032.png,43,Side road on the right,-1,26,Traffic signals,0.600855,1.171572
+for_unseen_data/images/043_0032_j.png,43,Side road on the right,-1,26,Traffic signals,0.977057,0.151583
+for_unseen_data/images/043_0033.png,43,Side road on the right,-1,26,Traffic signals,0.816854,0.756308
+for_unseen_data/images/043_0033_j.png,43,Side road on the right,-1,30,Beware of ice/snow,0.478239,1.664185
+for_unseen_data/images/043_0034.png,43,Side road on the right,-1,26,Traffic signals,0.560391,1.108638
+for_unseen_data/images/043_0034_j.png,43,Side road on the right,-1,18,General caution,0.674177,1.282908
+for_unseen_data/images/043_0035.png,43,Side road on the right,-1,31,Wild animals crossing,0.448374,1.800784
+for_unseen_data/images/043_0035_j.png,43,Side road on the right,-1,18,General caution,0.450773,1.817887
+for_unseen_data/images/043_0036.png,43,Side road on the right,-1,26,Traffic signals,0.479689,1.489855
+for_unseen_data/images/043_0037.png,43,Side road on the right,-1,11,Right-of-way at next intersection,0.391572,1.770913
+for_unseen_data/images/043_0039.png,43,Side road on the right,-1,26,Traffic signals,0.509377,1.531780
+for_unseen_data/images/043_0040.png,43,Side road on the right,-1,26,Traffic signals,0.366938,1.887459
+for_unseen_data/images/043_0041.png,43,Side road on the right,-1,26,Traffic signals,0.548654,1.357801
+for_unseen_data/images/043_0042.png,43,Side road on the right,-1,26,Traffic signals,0.507706,1.614467
+for_unseen_data/images/043_0044.png,43,Side road on the right,-1,20,Dangerous curve right,0.237505,2.114328
+for_unseen_data/images/043_0045.png,43,Side road on the right,-1,30,Beware of ice/snow,0.263102,2.201063
+for_unseen_data/images/043_0046.png,43,Side road on the right,-1,30,Beware of ice/snow,0.350462,2.123954
+for_unseen_data/images/043_0047.png,43,Side road on the right,-1,26,Traffic signals,0.569511,1.466360
+for_unseen_data/images/043_0048.png,43,Side road on the right,-1,26,Traffic signals,0.580184,1.467697
+for_unseen_data/images/043_0049.png,43,Side road on the right,-1,26,Traffic signals,0.569742,1.486065
+for_unseen_data/images/043_0050.png,43,Side road on the right,-1,26,Traffic signals,0.518881,1.568433
+for_unseen_data/images/043_0051.png,43,Side road on the right,-1,26,Traffic signals,0.959183,0.266573
+for_unseen_data/images/043_0052.png,43,Side road on the right,-1,26,Traffic signals,0.960127,0.260733
+for_unseen_data/images/043_0053.png,43,Side road on the right,-1,26,Traffic signals,0.716219,0.903748
+for_unseen_data/images/043_0055.png,43,Side road on the right,-1,26,Traffic signals,0.546412,1.646738
+for_unseen_data/images/043_0056.png,43,Side road on the right,-1,26,Traffic signals,0.696302,1.098138
+for_unseen_data/images/043_0057.png,43,Side road on the right,-1,26,Traffic signals,0.373981,1.854283
+for_unseen_data/images/043_0058.png,43,Side road on the right,-1,26,Traffic signals,0.413811,1.637973
+for_unseen_data/images/043_0059.png,43,Side road on the right,-1,18,General caution,0.229420,2.048119
+for_unseen_data/images/044_0001.png,44,Side road on the left,-1,26,Traffic signals,0.697347,1.300193
+for_unseen_data/images/044_0001_j.png,44,Side road on the left,-1,26,Traffic signals,0.482157,1.564780
+for_unseen_data/images/044_0002.png,44,Side road on the left,-1,26,Traffic signals,0.843097,0.766286
+for_unseen_data/images/044_0002_j.png,44,Side road on the left,-1,26,Traffic signals,0.324854,1.870822
+for_unseen_data/images/044_0003.png,44,Side road on the left,-1,26,Traffic signals,0.943932,0.348496
+for_unseen_data/images/044_0003_j.png,44,Side road on the left,-1,26,Traffic signals,0.615527,1.520886
+for_unseen_data/images/044_0004.png,44,Side road on the left,-1,28,Children crossing,0.327701,1.584237
+for_unseen_data/images/044_0004_j.png,44,Side road on the left,-1,26,Traffic signals,0.428933,1.873590
+for_unseen_data/images/044_0005.png,44,Side road on the left,-1,26,Traffic signals,0.675642,1.412916
+for_unseen_data/images/044_0005_j.png,44,Side road on the left,-1,26,Traffic signals,0.455460,1.891215
+for_unseen_data/images/044_0006.png,44,Side road on the left,-1,26,Traffic signals,0.830416,0.803053
+for_unseen_data/images/044_0006_j.png,44,Side road on the left,-1,26,Traffic signals,0.592248,1.400329
+for_unseen_data/images/044_0007.png,44,Side road on the left,-1,26,Traffic signals,0.774047,1.094721
+for_unseen_data/images/044_0007_j.png,44,Side road on the left,-1,23,Slippery road,0.533022,1.562308
+for_unseen_data/images/044_0008.png,44,Side road on the left,-1,26,Traffic signals,0.772404,1.185341
+for_unseen_data/images/044_0008_j.png,44,Side road on the left,-1,26,Traffic signals,0.799981,0.954162
+for_unseen_data/images/044_0009.png,44,Side road on the left,-1,26,Traffic signals,0.791598,1.084682
+for_unseen_data/images/044_0009_j.png,44,Side road on the left,-1,26,Traffic signals,0.422987,1.882735
+for_unseen_data/images/044_0010.png,44,Side road on the left,-1,26,Traffic signals,0.541926,1.287662
+for_unseen_data/images/044_0010_j.png,44,Side road on the left,-1,26,Traffic signals,0.780792,1.051252
+for_unseen_data/images/044_0011.png,44,Side road on the left,-1,26,Traffic signals,0.663003,1.092115
+for_unseen_data/images/044_0011_j.png,44,Side road on the left,-1,21,Double curve,0.530013,1.336903
+for_unseen_data/images/044_0012.png,44,Side road on the left,-1,26,Traffic signals,0.501316,1.508992
+for_unseen_data/images/044_0012_j.png,44,Side road on the left,-1,21,Double curve,0.743907,0.921735
+for_unseen_data/images/044_0013.png,44,Side road on the left,-1,26,Traffic signals,0.920400,0.489592
+for_unseen_data/images/044_0013_j.png,44,Side road on the left,-1,28,Children crossing,0.420551,1.441273
+for_unseen_data/images/044_0014.png,44,Side road on the left,-1,26,Traffic signals,0.914742,0.510426
+for_unseen_data/images/045_0001.png,45,Village,-1,28,Children crossing,0.475068,1.205725
+for_unseen_data/images/045_0002.png,45,Village,-1,30,Beware of ice/snow,0.847536,0.546465
+for_unseen_data/images/045_0003.png,45,Village,-1,30,Beware of ice/snow,0.593271,0.947202
+for_unseen_data/images/045_0004.png,45,Village,-1,30,Beware of ice/snow,0.876018,0.502574
+for_unseen_data/images/045_0005.png,45,Village,-1,30,Beware of ice/snow,0.908561,0.420286
+for_unseen_data/images/045_0006.png,45,Village,-1,30,Beware of ice/snow,0.875872,0.470547
+for_unseen_data/images/045_0007.png,45,Village,-1,28,Children crossing,0.490118,1.027967
+for_unseen_data/images/045_0008.png,45,Village,-1,28,Children crossing,0.888478,0.540386
+for_unseen_data/images/045_0009.png,45,Village,-1,30,Beware of ice/snow,0.482020,1.213020
+for_unseen_data/images/045_0010.png,45,Village,-1,30,Beware of ice/snow,0.993219,0.056496
+for_unseen_data/images/045_0011.png,45,Village,-1,30,Beware of ice/snow,0.822495,0.533030
+for_unseen_data/images/045_0012.png,45,Village,-1,30,Beware of ice/snow,0.650917,1.151528
+for_unseen_data/images/045_0013.png,45,Village,-1,30,Beware of ice/snow,0.671121,1.134265
+for_unseen_data/images/047_0001.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.695913,0.747831
+for_unseen_data/images/047_0001_j.png,47,Railway crossing without barrier,-1,23,Slippery road,0.929687,0.294758
+for_unseen_data/images/047_0002.png,47,Railway crossing without barrier,-1,23,Slippery road,0.589233,0.923343
+for_unseen_data/images/047_0002_j.png,47,Railway crossing without barrier,-1,23,Slippery road,0.724873,0.680464
+for_unseen_data/images/047_0003.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.501238,0.887087
+for_unseen_data/images/047_0003_j.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.869200,0.508577
+for_unseen_data/images/047_0004.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.525959,0.821814
+for_unseen_data/images/047_0004_j.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.862867,0.527389
+for_unseen_data/images/047_0005.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.509931,1.021937
+for_unseen_data/images/047_0005_j.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.710756,0.964485
+for_unseen_data/images/047_0006_j.png,47,Railway crossing without barrier,-1,30,Beware of ice/snow,0.649853,1.202680
+for_unseen_data/images/050_0001.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.359903,2.084454
+for_unseen_data/images/050_0001_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.343715,2.327807
+for_unseen_data/images/050_0002.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.413756,2.019414
+for_unseen_data/images/050_0002_j.png,50,Railway crossing with barrier,-1,23,Slippery road,0.447564,1.928444
+for_unseen_data/images/050_0003.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.482495,1.833400
+for_unseen_data/images/050_0003_j.png,50,Railway crossing with barrier,-1,30,Beware of ice/snow,0.318585,2.199471
+for_unseen_data/images/050_0004.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.405681,2.075470
+for_unseen_data/images/050_0004_j.png,50,Railway crossing with barrier,-1,30,Beware of ice/snow,0.321960,1.974693
+for_unseen_data/images/050_0005.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.424563,2.052497
+for_unseen_data/images/050_0005_j.png,50,Railway crossing with barrier,-1,23,Slippery road,0.380783,2.305647
+for_unseen_data/images/050_0006.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.339755,2.309641
+for_unseen_data/images/050_0006_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.798633,0.873686
+for_unseen_data/images/050_0007.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.320932,2.151284
+for_unseen_data/images/050_0007_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.579655,1.719184
+for_unseen_data/images/050_0008.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.326503,2.098374
+for_unseen_data/images/050_0008_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.574088,1.736017
+for_unseen_data/images/050_0009.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.289452,2.285258
+for_unseen_data/images/050_0009_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.396934,2.229581
+for_unseen_data/images/050_0010.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.324378,2.175683
+for_unseen_data/images/050_0010_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.383579,2.244034
+for_unseen_data/images/050_0011.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.256057,2.398739
+for_unseen_data/images/050_0011_j.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.533854,1.885934
+for_unseen_data/images/050_0012.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.296698,2.229776
+for_unseen_data/images/050_0013.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.276638,2.227853
+for_unseen_data/images/050_0014.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.321655,2.182090
+for_unseen_data/images/050_0015.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.363956,2.084821
+for_unseen_data/images/050_0016.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.257257,2.385817
+for_unseen_data/images/050_0017.png,50,Railway crossing with barrier,-1,30,Beware of ice/snow,0.275675,2.216094
+for_unseen_data/images/050_0018.png,50,Railway crossing with barrier,-1,30,Beware of ice/snow,0.328717,2.085086
+for_unseen_data/images/050_0019.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.503448,1.856231
+for_unseen_data/images/050_0020.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.521947,1.801098
+for_unseen_data/images/050_0021.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.498270,1.740924
+for_unseen_data/images/050_0022.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.591468,1.576449
+for_unseen_data/images/050_0023.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.543772,1.651015
+for_unseen_data/images/050_0024.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.323988,2.053271
+for_unseen_data/images/050_0025.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.276448,2.136362
+for_unseen_data/images/050_0026.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.395127,2.014827
+for_unseen_data/images/050_0027.png,50,Railway crossing with barrier,-1,29,Bicycles crossing,0.478461,1.917334
+for_unseen_data/images/051_0001.png,51,Accident-prone area,-1,12,Priority road,0.375151,1.932119
+for_unseen_data/images/051_0001_j.png,51,Accident-prone area,-1,23,Slippery road,0.311736,2.161818
+for_unseen_data/images/051_0002_j.png,51,Accident-prone area,-1,30,Beware of ice/snow,0.618308,1.258310
+for_unseen_data/images/051_0003_j.png,51,Accident-prone area,-1,23,Slippery road,0.476762,1.554154
+for_unseen_data/images/051_0004_j.png,51,Accident-prone area,-1,23,Slippery road,0.327730,1.811072
+for_unseen_data/images/051_0005_j.png,51,Accident-prone area,-1,23,Slippery road,0.982360,0.132798
+for_unseen_data/images/054_0001.png,54,No parking,-1,1,Speed limit (30km/h),0.226106,2.999034
+for_unseen_data/images/054_0001_j.png,54,No parking,-1,38,Keep right,0.399786,2.214838
+for_unseen_data/images/054_0002.png,54,No parking,-1,1,Speed limit (30km/h),0.183087,3.005635
+for_unseen_data/images/054_0002_j.png,54,No parking,-1,40,Roundabout mandatory,0.285319,2.336960
+for_unseen_data/images/054_0003.png,54,No parking,-1,8,Speed limit (120km/h),0.173992,3.094469
+for_unseen_data/images/054_0003_j.png,54,No parking,-1,36,Go straight or right,0.182155,2.704873
+for_unseen_data/images/054_0004.png,54,No parking,-1,8,Speed limit (120km/h),0.239516,2.917688
+for_unseen_data/images/054_0004_j.png,54,No parking,-1,38,Keep right,0.923537,0.500204
+for_unseen_data/images/054_0005.png,54,No parking,-1,8,Speed limit (120km/h),0.159812,3.112764
+for_unseen_data/images/054_0005_j.png,54,No parking,-1,36,Go straight or right,0.571050,1.582815
+for_unseen_data/images/054_0006.png,54,No parking,-1,1,Speed limit (30km/h),0.142836,3.134049
+for_unseen_data/images/054_0006_j.png,54,No parking,-1,38,Keep right,0.310622,2.587804
+for_unseen_data/images/054_0007.png,54,No parking,-1,8,Speed limit (120km/h),0.171992,2.953172
+for_unseen_data/images/054_0007_j.png,54,No parking,-1,36,Go straight or right,0.476737,2.160164
+for_unseen_data/images/054_0008.png,54,No parking,-1,38,Keep right,0.259753,2.655578
+for_unseen_data/images/054_0009.png,54,No parking,-1,38,Keep right,0.341221,2.588628
+for_unseen_data/images/054_0009_j.png,54,No parking,-1,40,Roundabout mandatory,0.466069,1.983166
+for_unseen_data/images/054_0010.png,54,No parking,-1,38,Keep right,0.207086,2.957207
+for_unseen_data/images/054_0010_j.png,54,No parking,-1,5,Speed limit (80km/h),0.564143,1.871604
+for_unseen_data/images/054_0011.png,54,No parking,-1,12,Priority road,0.287292,2.511014
+for_unseen_data/images/054_0011_j.png,54,No parking,-1,38,Keep right,0.422490,2.291664
+for_unseen_data/images/054_0012.png,54,No parking,-1,38,Keep right,0.195531,2.838186
+for_unseen_data/images/054_0012_j.png,54,No parking,-1,8,Speed limit (120km/h),0.320315,2.556924
+for_unseen_data/images/054_0013.png,54,No parking,-1,38,Keep right,0.184596,2.987383
+for_unseen_data/images/054_0013_j.png,54,No parking,-1,38,Keep right,0.797248,0.948183
+for_unseen_data/images/054_0014.png,54,No parking,-1,38,Keep right,0.185556,3.009976
+for_unseen_data/images/054_0014_j.png,54,No parking,-1,8,Speed limit (120km/h),0.553503,1.889543
+for_unseen_data/images/054_0015.png,54,No parking,-1,1,Speed limit (30km/h),0.345797,2.521729
+for_unseen_data/images/054_0015_j.png,54,No parking,-1,38,Keep right,0.468167,2.273406
+for_unseen_data/images/054_0016.png,54,No parking,-1,1,Speed limit (30km/h),0.219193,2.711709
+for_unseen_data/images/054_0016_j.png,54,No parking,-1,8,Speed limit (120km/h),0.940886,0.373913
+for_unseen_data/images/054_0017.png,54,No parking,-1,5,Speed limit (80km/h),0.192691,2.932234
+for_unseen_data/images/054_0017_j.png,54,No parking,-1,40,Roundabout mandatory,0.343467,2.082899
+for_unseen_data/images/054_0018.png,54,No parking,-1,8,Speed limit (120km/h),0.194546,3.022951
+for_unseen_data/images/054_0018_j.png,54,No parking,-1,40,Roundabout mandatory,0.478535,2.110427
+for_unseen_data/images/054_0019.png,54,No parking,-1,12,Priority road,0.204202,2.945210
+for_unseen_data/images/054_0019_j.png,54,No parking,-1,40,Roundabout mandatory,0.430104,1.669846
+for_unseen_data/images/054_0020.png,54,No parking,-1,12,Priority road,0.205309,2.924531
+for_unseen_data/images/054_0020_j.png,54,No parking,-1,38,Keep right,0.474428,2.082699
+for_unseen_data/images/054_0021.png,54,No parking,-1,12,Priority road,0.423472,2.364039
+for_unseen_data/images/054_0021_j.png,54,No parking,-1,3,Speed limit (60km/h),0.231517,2.375465
+for_unseen_data/images/054_0022.png,54,No parking,-1,5,Speed limit (80km/h),0.374957,2.289701
+for_unseen_data/images/054_0022_j.png,54,No parking,-1,38,Keep right,0.548363,2.004604
+for_unseen_data/images/054_0023.png,54,No parking,-1,8,Speed limit (120km/h),0.181068,2.837614
+for_unseen_data/images/054_0023_j.png,54,No parking,-1,40,Roundabout mandatory,0.882545,0.692654
+for_unseen_data/images/054_0024.png,54,No parking,-1,8,Speed limit (120km/h),0.239063,2.759307
+for_unseen_data/images/054_0024_j.png,54,No parking,-1,36,Go straight or right,0.379168,2.305605
+for_unseen_data/images/054_0025.png,54,No parking,-1,8,Speed limit (120km/h),0.268323,2.714906
+for_unseen_data/images/054_0025_j.png,54,No parking,-1,40,Roundabout mandatory,0.630500,1.172451
+for_unseen_data/images/054_0026.png,54,No parking,-1,5,Speed limit (80km/h),0.323091,2.367170
+for_unseen_data/images/054_0026_j.png,54,No parking,-1,40,Roundabout mandatory,0.493045,1.070908
+for_unseen_data/images/054_0027.png,54,No parking,-1,8,Speed limit (120km/h),0.186421,3.030776
+for_unseen_data/images/054_0027_j.png,54,No parking,-1,40,Roundabout mandatory,0.640344,1.453912
+for_unseen_data/images/054_0028.png,54,No parking,-1,8,Speed limit (120km/h),0.197152,2.875108
+for_unseen_data/images/054_0028_j.png,54,No parking,-1,38,Keep right,0.759952,1.165271
+for_unseen_data/images/054_0029.png,54,No parking,-1,5,Speed limit (80km/h),0.462281,1.876360
+for_unseen_data/images/054_0029_j.png,54,No parking,-1,38,Keep right,0.249817,2.590144
+for_unseen_data/images/054_0030.png,54,No parking,-1,1,Speed limit (30km/h),0.323741,2.568422
+for_unseen_data/images/054_0030_j.png,54,No parking,-1,38,Keep right,0.978391,0.165948
+for_unseen_data/images/054_0031.png,54,No parking,-1,1,Speed limit (30km/h),0.310828,2.647745
+for_unseen_data/images/054_0031_j.png,54,No parking,-1,38,Keep right,0.605965,1.728029
+for_unseen_data/images/054_0032.png,54,No parking,-1,8,Speed limit (120km/h),0.204549,2.918070
+for_unseen_data/images/054_0032_j.png,54,No parking,-1,38,Keep right,0.825169,0.862366
+for_unseen_data/images/054_0033.png,54,No parking,-1,8,Speed limit (120km/h),0.216232,2.742885
+for_unseen_data/images/054_0033_j.png,54,No parking,-1,38,Keep right,0.656302,1.510857
+for_unseen_data/images/054_0034.png,54,No parking,-1,38,Keep right,0.271984,2.458312
+for_unseen_data/images/054_0034_j.png,54,No parking,-1,36,Go straight or right,0.356588,1.971851
+for_unseen_data/images/054_0035.png,54,No parking,-1,38,Keep right,0.232258,2.701326
+for_unseen_data/images/054_0035_j.png,54,No parking,-1,36,Go straight or right,0.175383,2.666052
+for_unseen_data/images/054_0036.png,54,No parking,-1,8,Speed limit (120km/h),0.253452,2.804444
+for_unseen_data/images/054_0036_j.png,54,No parking,-1,40,Roundabout mandatory,0.631983,1.710300
+for_unseen_data/images/054_0037.png,54,No parking,-1,8,Speed limit (120km/h),0.252651,2.655456
+for_unseen_data/images/054_0037_j.png,54,No parking,-1,8,Speed limit (120km/h),0.232020,2.717994
+for_unseen_data/images/054_0038.png,54,No parking,-1,8,Speed limit (120km/h),0.225348,2.811660
+for_unseen_data/images/054_0038_j.png,54,No parking,-1,5,Speed limit (80km/h),0.341153,2.542191
+for_unseen_data/images/054_0039.png,54,No parking,-1,1,Speed limit (30km/h),0.261472,2.520574
+for_unseen_data/images/054_0039_j.png,54,No parking,-1,38,Keep right,0.795127,1.148672
+for_unseen_data/images/054_0040.png,54,No parking,-1,1,Speed limit (30km/h),0.206591,2.731447
+for_unseen_data/images/054_0040_j.png,54,No parking,-1,38,Keep right,0.973738,0.205159
+for_unseen_data/images/054_0041.png,54,No parking,-1,38,Keep right,0.305471,2.485514
+for_unseen_data/images/054_0041_j.png,54,No parking,-1,36,Go straight or right,0.190614,2.617098
+for_unseen_data/images/054_0042.png,54,No parking,-1,5,Speed limit (80km/h),0.192859,2.903185
+for_unseen_data/images/054_0042_j.png,54,No parking,-1,38,Keep right,0.732703,1.225937
+for_unseen_data/images/054_0043.png,54,No parking,-1,5,Speed limit (80km/h),0.249920,2.743684
+for_unseen_data/images/054_0043_j.png,54,No parking,-1,40,Roundabout mandatory,0.800825,0.961860
+for_unseen_data/images/054_0044.png,54,No parking,-1,36,Go straight or right,0.149710,2.993120
+for_unseen_data/images/054_0044_j.png,54,No parking,-1,40,Roundabout mandatory,0.842256,0.823995
+for_unseen_data/images/054_0045.png,54,No parking,-1,8,Speed limit (120km/h),0.363433,2.507979
+for_unseen_data/images/054_0045_j.png,54,No parking,-1,40,Roundabout mandatory,0.988047,0.078521
+for_unseen_data/images/054_0046.png,54,No parking,-1,38,Keep right,0.414656,2.425714
+for_unseen_data/images/054_0046_j.png,54,No parking,-1,40,Roundabout mandatory,0.558830,1.727893
+for_unseen_data/images/054_0047.png,54,No parking,-1,38,Keep right,0.402356,2.477926
+for_unseen_data/images/054_0047_j.png,54,No parking,-1,38,Keep right,0.586644,1.987253
+for_unseen_data/images/054_0048.png,54,No parking,-1,38,Keep right,0.441162,2.389328
+for_unseen_data/images/054_0048_j.png,54,No parking,-1,40,Roundabout mandatory,0.483074,1.637679
+for_unseen_data/images/054_0049.png,54,No parking,-1,38,Keep right,0.307327,2.606307
+for_unseen_data/images/054_0049_j.png,54,No parking,-1,38,Keep right,0.277624,2.186745
+for_unseen_data/images/054_0050.png,54,No parking,-1,38,Keep right,0.331689,2.468189
+for_unseen_data/images/054_0050_j.png,54,No parking,-1,38,Keep right,0.447448,2.195395
+for_unseen_data/images/054_0051.png,54,No parking,-1,38,Keep right,0.397355,2.331662
+for_unseen_data/images/054_0051_j.png,54,No parking,-1,38,Keep right,0.440119,2.249699
+for_unseen_data/images/054_0052.png,54,No parking,-1,38,Keep right,0.223965,2.794987
+for_unseen_data/images/054_0052_j.png,54,No parking,-1,40,Roundabout mandatory,0.525054,1.979703
+for_unseen_data/images/054_0053.png,54,No parking,-1,8,Speed limit (120km/h),0.172311,2.697464
+for_unseen_data/images/054_0053_j.png,54,No parking,-1,40,Roundabout mandatory,0.924705,0.460084
+for_unseen_data/images/054_0054.png,54,No parking,-1,5,Speed limit (80km/h),0.209240,2.733747
+for_unseen_data/images/054_0054_j.png,54,No parking,-1,38,Keep right,0.645484,1.718603
+for_unseen_data/images/054_0055.png,54,No parking,-1,38,Keep right,0.228918,2.653484
+for_unseen_data/images/054_0055_j.png,54,No parking,-1,38,Keep right,0.242875,2.712979
+for_unseen_data/images/054_0056.png,54,No parking,-1,5,Speed limit (80km/h),0.162202,2.755967
+for_unseen_data/images/054_0056_j.png,54,No parking,-1,38,Keep right,0.498163,2.151592
+for_unseen_data/images/054_0057.png,54,No parking,-1,5,Speed limit (80km/h),0.288184,2.579206
+for_unseen_data/images/054_0057_j.png,54,No parking,-1,38,Keep right,0.936529,0.430094
+for_unseen_data/images/054_0058.png,54,No parking,-1,5,Speed limit (80km/h),0.346212,2.483031
+for_unseen_data/images/054_0058_j.png,54,No parking,-1,40,Roundabout mandatory,0.947923,0.345411
+for_unseen_data/images/054_0059.png,54,No parking,-1,38,Keep right,0.266925,2.817173
+for_unseen_data/images/054_0059_j.png,54,No parking,-1,38,Keep right,0.523319,1.845519
+for_unseen_data/images/054_0060.png,54,No parking,-1,38,Keep right,0.323713,2.712288
+for_unseen_data/images/054_0060_j.png,54,No parking,-1,38,Keep right,0.455403,1.784806
+for_unseen_data/images/054_0061.png,54,No parking,-1,38,Keep right,0.176993,2.869841
+for_unseen_data/images/054_0061_j.png,54,No parking,-1,8,Speed limit (120km/h),0.418457,2.458313
+for_unseen_data/images/054_0062.png,54,No parking,-1,8,Speed limit (120km/h),0.223616,2.919253
+for_unseen_data/images/054_0062_j.png,54,No parking,-1,40,Roundabout mandatory,0.996361,0.029626
+for_unseen_data/images/054_0063.png,54,No parking,-1,8,Speed limit (120km/h),0.172075,3.053608
+for_unseen_data/images/054_0063_j.png,54,No parking,-1,5,Speed limit (80km/h),0.424373,2.210848
+for_unseen_data/images/054_0064.png,54,No parking,-1,8,Speed limit (120km/h),0.201744,3.022992
+for_unseen_data/images/054_0064_j.png,54,No parking,-1,38,Keep right,0.393307,2.002635
+for_unseen_data/images/054_0065.png,54,No parking,-1,8,Speed limit (120km/h),0.177702,3.113853
+for_unseen_data/images/054_0065_j.png,54,No parking,-1,36,Go straight or right,0.322939,2.533464
+for_unseen_data/images/054_0066.png,54,No parking,-1,36,Go straight or right,0.240879,2.811469
+for_unseen_data/images/054_0066_j.png,54,No parking,-1,38,Keep right,0.815146,0.970369
+for_unseen_data/images/054_0067.png,54,No parking,-1,38,Keep right,0.187209,3.021003
+for_unseen_data/images/054_0067_j.png,54,No parking,-1,2,Speed limit (50km/h),0.569642,1.624850
+for_unseen_data/images/054_0068.png,54,No parking,-1,12,Priority road,0.368691,2.640903
+for_unseen_data/images/054_0068_j.png,54,No parking,-1,38,Keep right,0.506524,1.039268
+for_unseen_data/images/054_0069.png,54,No parking,-1,12,Priority road,0.572282,2.009780
+for_unseen_data/images/054_0069_j.png,54,No parking,-1,38,Keep right,0.666299,1.445135
+for_unseen_data/images/054_0070.png,54,No parking,-1,12,Priority road,0.369953,2.660083
+for_unseen_data/images/054_0070_j.png,54,No parking,-1,40,Roundabout mandatory,0.715866,1.407632
+for_unseen_data/images/054_0071.png,54,No parking,-1,12,Priority road,0.151030,3.098314
+for_unseen_data/images/054_0071_j.png,54,No parking,-1,1,Speed limit (30km/h),0.254348,2.583576
+for_unseen_data/images/054_0072.png,54,No parking,-1,12,Priority road,0.255909,2.805800
+for_unseen_data/images/054_0072_j.png,54,No parking,-1,38,Keep right,0.536368,2.031446
+for_unseen_data/images/054_0073.png,54,No parking,-1,38,Keep right,0.265237,2.641083
+for_unseen_data/images/054_0073_j.png,54,No parking,-1,38,Keep right,0.784291,1.189035
+for_unseen_data/images/054_0074.png,54,No parking,-1,8,Speed limit (120km/h),0.239101,2.563750
+for_unseen_data/images/054_0074_j.png,54,No parking,-1,38,Keep right,0.845248,0.895994
+for_unseen_data/images/054_0075.png,54,No parking,-1,8,Speed limit (120km/h),0.378374,2.430826
+for_unseen_data/images/054_0075_j.png,54,No parking,-1,38,Keep right,0.693431,1.554418
+for_unseen_data/images/054_0076.png,54,No parking,-1,38,Keep right,0.253660,2.453093
+for_unseen_data/images/054_0077.png,54,No parking,-1,5,Speed limit (80km/h),0.205425,2.670369
+for_unseen_data/images/054_0077_j.png,54,No parking,-1,8,Speed limit (120km/h),0.282493,2.509169
+for_unseen_data/images/054_0078.png,54,No parking,-1,5,Speed limit (80km/h),0.236808,2.685617
+for_unseen_data/images/054_0078_j.png,54,No parking,-1,40,Roundabout mandatory,0.214902,2.571455
+for_unseen_data/images/054_0079.png,54,No parking,-1,38,Keep right,0.224769,2.576768
+for_unseen_data/images/054_0079_j.png,54,No parking,-1,38,Keep right,0.551230,1.922127
+for_unseen_data/images/054_0080.png,54,No parking,-1,38,Keep right,0.191502,2.836902
+for_unseen_data/images/054_0080_j.png,54,No parking,-1,38,Keep right,0.413118,2.245052
+for_unseen_data/images/054_0081.png,54,No parking,-1,1,Speed limit (30km/h),0.168607,2.864471
+for_unseen_data/images/054_0081_j.png,54,No parking,-1,40,Roundabout mandatory,0.644861,1.407731
+for_unseen_data/images/054_0082.png,54,No parking,-1,1,Speed limit (30km/h),0.265207,2.609622
+for_unseen_data/images/054_0082_j.png,54,No parking,-1,38,Keep right,0.663983,1.550595
+for_unseen_data/images/054_0083.png,54,No parking,-1,5,Speed limit (80km/h),0.583012,1.803678
+for_unseen_data/images/054_0083_j.png,54,No parking,-1,8,Speed limit (120km/h),0.341280,2.498758
+for_unseen_data/images/054_0084.png,54,No parking,-1,8,Speed limit (120km/h),0.292526,2.505370
+for_unseen_data/images/054_0084_j.png,54,No parking,-1,38,Keep right,0.307534,2.237180
+for_unseen_data/images/054_0085.png,54,No parking,-1,8,Speed limit (120km/h),0.222224,2.801104
+for_unseen_data/images/054_0085_j.png,54,No parking,-1,40,Roundabout mandatory,0.436249,2.247396
+for_unseen_data/images/054_0086.png,54,No parking,-1,1,Speed limit (30km/h),0.178290,2.896060
+for_unseen_data/images/054_0086_j.png,54,No parking,-1,38,Keep right,0.494261,2.089583
+for_unseen_data/images/054_0087.png,54,No parking,-1,1,Speed limit (30km/h),0.176052,2.942239
+for_unseen_data/images/054_0087_j.png,54,No parking,-1,36,Go straight or right,0.483434,2.085946
+for_unseen_data/images/054_0088.png,54,No parking,-1,1,Speed limit (30km/h),0.156388,2.944234
+for_unseen_data/images/054_0088_j.png,54,No parking,-1,8,Speed limit (120km/h),0.407764,2.383059
+for_unseen_data/images/054_0089.png,54,No parking,-1,38,Keep right,0.753459,1.271953
+for_unseen_data/images/054_0089_j.png,54,No parking,-1,38,Keep right,0.374376,2.015994
+for_unseen_data/images/054_0090.png,54,No parking,-1,38,Keep right,0.858179,0.841343
+for_unseen_data/images/054_0091.png,54,No parking,-1,38,Keep right,0.629853,1.545955
+for_unseen_data/images/054_0092.png,54,No parking,-1,38,Keep right,0.731417,1.310375
+for_unseen_data/images/054_0093.png,54,No parking,-1,36,Go straight or right,0.285871,2.449664
+for_unseen_data/images/054_0097.png,54,No parking,-1,38,Keep right,0.510435,1.936102
+for_unseen_data/images/054_0098.png,54,No parking,-1,36,Go straight or right,0.439186,2.093711
+for_unseen_data/images/054_0099.png,54,No parking,-1,36,Go straight or right,0.264560,2.130709
+for_unseen_data/images/054_0100.png,54,No parking,-1,38,Keep right,0.568625,1.803351
+for_unseen_data/images/054_0101.png,54,No parking,-1,5,Speed limit (80km/h),0.484177,2.070253
+for_unseen_data/images/054_0102.png,54,No parking,-1,38,Keep right,0.439453,2.305152
+for_unseen_data/images/054_0103.png,54,No parking,-1,38,Keep right,0.556870,1.892923
+for_unseen_data/images/054_0104.png,54,No parking,-1,38,Keep right,0.691290,1.454147
+for_unseen_data/images/054_0105.png,54,No parking,-1,38,Keep right,0.922295,0.499521
+for_unseen_data/images/054_0106.png,54,No parking,-1,38,Keep right,0.659000,1.430408
+for_unseen_data/images/054_0107.png,54,No parking,-1,36,Go straight or right,0.678498,1.327446
+for_unseen_data/images/054_0108.png,54,No parking,-1,38,Keep right,0.312540,2.631691
+for_unseen_data/images/054_0109.png,54,No parking,-1,38,Keep right,0.385726,2.414101
+for_unseen_data/images/054_0110.png,54,No parking,-1,38,Keep right,0.261219,2.300531
+for_unseen_data/images/054_0112.png,54,No parking,-1,38,Keep right,0.886384,0.696149
+for_unseen_data/images/054_0113.png,54,No parking,-1,8,Speed limit (120km/h),0.192043,2.936680
+for_unseen_data/images/054_0114.png,54,No parking,-1,8,Speed limit (120km/h),0.169557,2.928265
+for_unseen_data/images/054_0115.png,54,No parking,-1,8,Speed limit (120km/h),0.169603,2.933865
+for_unseen_data/images/054_0117.png,54,No parking,-1,8,Speed limit (120km/h),0.183499,2.872702
+for_unseen_data/images/054_0118.png,54,No parking,-1,8,Speed limit (120km/h),0.183612,2.944946
+for_unseen_data/images/054_0119.png,54,No parking,-1,38,Keep right,0.146206,3.011033
+for_unseen_data/images/054_0120.png,54,No parking,-1,38,Keep right,0.144659,2.957393
+for_unseen_data/images/054_0121.png,54,No parking,-1,8,Speed limit (120km/h),0.132166,2.994789
+for_unseen_data/images/054_0122.png,54,No parking,-1,8,Speed limit (120km/h),0.160716,2.893239
+for_unseen_data/images/054_0123.png,54,No parking,-1,1,Speed limit (30km/h),0.166043,2.986059
+for_unseen_data/images/054_0124.png,54,No parking,-1,1,Speed limit (30km/h),0.162531,2.957298
+for_unseen_data/images/054_0125.png,54,No parking,-1,1,Speed limit (30km/h),0.176793,2.983149
+for_unseen_data/images/054_0126.png,54,No parking,-1,1,Speed limit (30km/h),0.167227,2.926590
+for_unseen_data/images/054_0127.png,54,No parking,-1,38,Keep right,0.847272,0.861353
+for_unseen_data/images/054_0128.png,54,No parking,-1,38,Keep right,0.867533,0.792253
+for_unseen_data/images/054_0129.png,54,No parking,-1,38,Keep right,0.551946,1.740047
+for_unseen_data/images/054_0130.png,54,No parking,-1,38,Keep right,0.589947,1.810828
+for_unseen_data/images/054_0133.png,54,No parking,-1,36,Go straight or right,0.392395,2.260876
+for_unseen_data/images/054_0135.png,54,No parking,-1,38,Keep right,0.585550,1.875611
+for_unseen_data/images/054_0136.png,54,No parking,-1,38,Keep right,0.307566,2.248370
+for_unseen_data/images/054_0137.png,54,No parking,-1,40,Roundabout mandatory,0.308092,2.297957
+for_unseen_data/images/054_0138.png,54,No parking,-1,38,Keep right,0.584974,1.780400
+for_unseen_data/images/054_0139.png,54,No parking,-1,38,Keep right,0.622123,1.729223
+for_unseen_data/images/054_0140.png,54,No parking,-1,38,Keep right,0.295078,2.582750
+for_unseen_data/images/054_0141.png,54,No parking,-1,38,Keep right,0.726878,1.370119
+for_unseen_data/images/054_0142.png,54,No parking,-1,38,Keep right,0.520696,1.982355
+for_unseen_data/images/054_0143.png,54,No parking,-1,38,Keep right,0.945545,0.364994
+for_unseen_data/images/054_0144.png,54,No parking,-1,38,Keep right,0.681899,1.329717
+for_unseen_data/images/054_0145.png,54,No parking,-1,36,Go straight or right,0.394922,1.738581
+for_unseen_data/images/054_0146.png,54,No parking,-1,38,Keep right,0.377092,2.454831
+for_unseen_data/images/054_0147.png,54,No parking,-1,38,Keep right,0.227203,2.702140
+for_unseen_data/images/054_0148.png,54,No parking,-1,38,Keep right,0.276222,2.367164
+for_unseen_data/images/054_0149.png,54,No parking,-1,36,Go straight or right,0.435218,2.264136
+for_unseen_data/images/054_0150.png,54,No parking,-1,38,Keep right,0.820194,0.999983
+for_unseen_data/images/054_0152.png,54,No parking,-1,8,Speed limit (120km/h),0.193752,2.944779
+for_unseen_data/images/054_0153.png,54,No parking,-1,8,Speed limit (120km/h),0.171903,2.908979
+for_unseen_data/images/054_0154.png,54,No parking,-1,8,Speed limit (120km/h),0.173956,2.850322
+for_unseen_data/images/054_0155.png,54,No parking,-1,8,Speed limit (120km/h),0.146468,3.032122
+for_unseen_data/images/054_0156.png,54,No parking,-1,8,Speed limit (120km/h),0.179131,2.870546
+for_unseen_data/images/054_0157.png,54,No parking,-1,38,Keep right,0.177863,2.926130
+for_unseen_data/images/054_0158.png,54,No parking,-1,38,Keep right,0.205168,2.897474
+for_unseen_data/images/054_0159.png,54,No parking,-1,8,Speed limit (120km/h),0.172806,2.887023
+for_unseen_data/images/054_0160.png,54,No parking,-1,8,Speed limit (120km/h),0.180444,2.843312
+for_unseen_data/images/054_0161.png,54,No parking,-1,38,Keep right,0.170163,2.935391
+for_unseen_data/images/057_0001.png,57,Stop for inspection,-1,9,No passing,0.994630,0.047425
+for_unseen_data/images/057_0002.png,57,Stop for inspection,-1,9,No passing,0.993018,0.059613
+for_unseen_data/images/057_0003_j.png,57,Stop for inspection,-1,9,No passing,0.994834,0.045745

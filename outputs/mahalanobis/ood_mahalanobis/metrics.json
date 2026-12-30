@@ -1,0 +1,22 @@
+{
+  "score": "mahalanobis",
+  "source": "outputs/mahalanobis",
+  "n_test_seen": 12630,
+  "n_test_unseen": 1338,
+  "auroc": 0.7381384867926627,
+  "aupr_unseen": 0.1754805624213521,
+  "fpr_at_95_tpr": 0.8774289985052317,
+  "at_val_threshold": {
+    "threshold": 21.0341789,
+    "seen_accepted (TPR)": 0.9462391132224861,
+    "unseen_rejected (TNR)": 0.12929745889387145,
+    "accuracy": 0.8679839633447881,
+    "balanced_accuracy": 0.5377682860581787,
+    "counts": {
+      "seen_as_seen": 11951,
+      "seen_as_unseen": 679,
+      "unseen_as_seen": 1165,
+      "unseen_as_unseen": 173
+    }
+  }
+}

@@ -1,0 +1,1339 @@
+path,dataset,class_id,class_name,label,recon_error,mahalanobis,mahalanobis_class,combined
+for_unseen_data/images/008_0001.png,tsrd,8,No straight or left turn,-1,0.018418,20.028765,20.728648,7.161386
+for_unseen_data/images/008_0001_j.png,tsrd,8,No straight or left turn,-1,0.018211,19.717947,20.571466,7.033719
+for_unseen_data/images/008_0002_j.png,tsrd,8,No straight or left turn,-1,0.018239,19.614783,20.328992,7.023845
+for_unseen_data/images/008_0004_j.png,tsrd,8,No straight or left turn,-1,0.019675,21.354776,21.832800,7.831693
+for_unseen_data/images/008_0005_j.png,tsrd,8,No straight or left turn,-1,0.018803,21.493435,21.971646,7.564560
+for_unseen_data/images/008_0006_j.png,tsrd,8,No straight or left turn,-1,0.018010,19.430801,20.114020,6.912494
+for_unseen_data/images/008_0007_j.png,tsrd,8,No straight or left turn,-1,0.032460,25.863233,26.434969,12.971095
+for_unseen_data/images/008_0008_j.png,tsrd,8,No straight or left turn,-1,0.032627,26.027079,26.547515,13.057846
+for_unseen_data/images/008_0009.png,tsrd,8,No straight or left turn,-1,0.023415,19.284065,19.465241,8.701520
+for_unseen_data/images/009_0001.png,tsrd,9,No straight or right turn,-1,0.000749,5.941834,6.588192,-1.409859
+for_unseen_data/images/010_0001.png,tsrd,10,No straight ahead,-1,0.003706,8.505592,9.478764,0.063135
+for_unseen_data/images/010_0001_j.png,tsrd,10,No straight ahead,-1,0.012329,18.194349,19.644658,4.772157
+for_unseen_data/images/010_0002.png,tsrd,10,No straight ahead,-1,0.009503,12.044127,13.338551,2.672779
+for_unseen_data/images/010_0002_j.png,tsrd,10,No straight ahead,-1,0.018694,22.014096,24.421142,7.625254
+for_unseen_data/images/010_0003.png,tsrd,10,No straight ahead,-1,0.012439,13.920314,15.413247,4.010189
+for_unseen_data/images/010_0003_j.png,tsrd,10,No straight ahead,-1,0.019317,22.516470,24.541097,7.928533
+for_unseen_data/images/010_0004.png,tsrd,10,No straight ahead,-1,0.003876,8.563998,9.373334,0.131184
+for_unseen_data/images/010_0004_j.png,tsrd,10,No straight ahead,-1,0.017578,19.867263,21.641043,6.848899
+for_unseen_data/images/010_0005.png,tsrd,10,No straight ahead,-1,0.003888,8.623409,9.649058,0.146323
+for_unseen_data/images/010_0005_j.png,tsrd,10,No straight ahead,-1,0.019329,20.088779,22.274022,7.478763
+for_unseen_data/images/010_0006.png,tsrd,10,No straight ahead,-1,0.016742,16.061378,17.519393,5.856520
+for_unseen_data/images/010_0006_j.png,tsrd,10,No straight ahead,-1,0.018449,20.489145,22.560124,7.257862
+for_unseen_data/images/010_0007.png,tsrd,10,No straight ahead,-1,0.012410,16.098371,17.531786,4.407582
+for_unseen_data/images/010_0007_j.png,tsrd,10,No straight ahead,-1,0.012443,13.541313,14.871867,3.940688
+for_unseen_data/images/010_0008.png,tsrd,10,No straight ahead,-1,0.020151,22.383977,24.595966,8.184049
+for_unseen_data/images/010_0008_j.png,tsrd,10,No straight ahead,-1,0.013199,13.948759,15.186076,4.270919
+for_unseen_data/images/010_0009.png,tsrd,10,No straight ahead,-1,0.018088,22.404696,24.333137,7.494610
+for_unseen_data/images/010_0009_j.png,tsrd,10,No straight ahead,-1,0.011642,15.862099,17.195675,4.105315
+for_unseen_data/images/010_0010.png,tsrd,10,No straight ahead,-1,0.016564,20.471764,22.073249,6.621122
+for_unseen_data/images/010_0011.png,tsrd,10,No straight ahead,-1,0.016697,19.069499,21.002109,6.403697
+for_unseen_data/images/010_0011_j.png,tsrd,10,No straight ahead,-1,0.013921,16.360226,17.696790,4.964331
+for_unseen_data/images/010_0012.png,tsrd,10,No straight ahead,-1,0.017767,19.818717,22.026143,6.903341
+for_unseen_data/images/010_0012_j.png,tsrd,10,No straight ahead,-1,0.018613,22.124470,24.207426,7.618665
+for_unseen_data/images/010_0013.png,tsrd,10,No straight ahead,-1,0.018380,19.689029,21.961259,7.085109
+for_unseen_data/images/010_0013_j.png,tsrd,10,No straight ahead,-1,0.016916,20.070652,21.726673,6.664440
+for_unseen_data/images/010_0014.png,tsrd,10,No straight ahead,-1,0.012177,13.458411,14.830668,3.835797
+for_unseen_data/images/010_0014_j.png,tsrd,10,No straight ahead,-1,0.012215,13.380068,14.806086,3.833923
+for_unseen_data/images/010_0015.png,tsrd,10,No straight ahead,-1,0.011859,13.227302,14.742721,3.685726
+for_unseen_data/images/010_0015_j.png,tsrd,10,No straight ahead,-1,0.023300,20.031182,21.410013,8.802528
+for_unseen_data/images/010_0016.png,tsrd,10,No straight ahead,-1,0.011725,15.989088,17.458297,4.156947
+for_unseen_data/images/010_0016_j.png,tsrd,10,No straight ahead,-1,0.016541,16.180778,17.525214,5.811289
+for_unseen_data/images/010_0017.png,tsrd,10,No straight ahead,-1,0.013903,16.525037,17.892882,4.989089
+for_unseen_data/images/010_0017_j.png,tsrd,10,No straight ahead,-1,0.016628,16.584082,18.281735,5.915916
+for_unseen_data/images/010_0018.png,tsrd,10,No straight ahead,-1,0.013134,15.780552,17.278394,4.591487
+for_unseen_data/images/010_0018_j.png,tsrd,10,No straight ahead,-1,0.013925,15.812265,17.135789,4.863246
+for_unseen_data/images/010_0019.png,tsrd,10,No straight ahead,-1,0.012916,15.546541,16.953814,4.474481
+for_unseen_data/images/010_0019_j.png,tsrd,10,No straight ahead,-1,0.009188,12.227969,13.444991,2.601282
+for_unseen_data/images/010_0020.png,tsrd,10,No straight ahead,-1,0.012354,13.508825,14.905564,3.904705
+for_unseen_data/images/010_0020_j.png,tsrd,10,No straight ahead,-1,0.018583,20.616805,22.545882,7.326758
+for_unseen_data/images/010_0021.png,tsrd,10,No straight ahead,-1,0.012763,18.418535,19.727913,4.959918
+for_unseen_data/images/010_0021_j.png,tsrd,10,No straight ahead,-1,0.020975,21.520516,23.560117,8.299565
+for_unseen_data/images/010_0022.png,tsrd,10,No straight ahead,-1,0.018173,21.925972,23.988082,7.433689
+for_unseen_data/images/010_0022_j.png,tsrd,10,No straight ahead,-1,0.009085,13.260962,14.645706,2.759762
+for_unseen_data/images/010_0023.png,tsrd,10,No straight ahead,-1,0.016102,18.949462,20.851941,6.181298
+for_unseen_data/images/010_0023_j.png,tsrd,10,No straight ahead,-1,0.007020,10.506122,11.707278,1.550823
+for_unseen_data/images/010_0024.png,tsrd,10,No straight ahead,-1,0.018741,23.325287,25.114933,7.886148
+for_unseen_data/images/010_0024_j.png,tsrd,10,No straight ahead,-1,0.024650,24.209498,25.817819,10.037265
+for_unseen_data/images/010_0025_j.png,tsrd,10,No straight ahead,-1,0.011543,17.862632,19.203316,4.445999
+for_unseen_data/images/010_0026.png,tsrd,10,No straight ahead,-1,0.016988,20.053124,21.743175,6.685360
+for_unseen_data/images/010_0026_j.png,tsrd,10,No straight ahead,-1,0.012376,16.347033,18.018806,4.442638
+for_unseen_data/images/010_0027.png,tsrd,10,No straight ahead,-1,0.013147,13.739163,15.043317,4.214264
+for_unseen_data/images/010_0027_j.png,tsrd,10,No straight ahead,-1,0.014343,18.028373,20.032583,5.417975
+for_unseen_data/images/010_0028.png,tsrd,10,No straight ahead,-1,0.012802,16.143060,17.431465,4.547675
+for_unseen_data/images/010_0028_j.png,tsrd,10,No straight ahead,-1,0.015311,18.363634,20.347300,5.805960
+for_unseen_data/images/010_0029.png,tsrd,10,No straight ahead,-1,0.017906,19.622973,21.844575,6.913465
+for_unseen_data/images/010_0029_j.png,tsrd,10,No straight ahead,-1,0.012672,21.993776,23.539201,5.597646
+for_unseen_data/images/010_0030_j.png,tsrd,10,No straight ahead,-1,0.011641,16.876659,19.173790,4.294628
+for_unseen_data/images/010_0031.png,tsrd,10,No straight ahead,-1,0.012934,13.720641,14.882831,4.139219
+for_unseen_data/images/010_0031_j.png,tsrd,10,No straight ahead,-1,0.012133,17.490074,19.658790,4.574639
+for_unseen_data/images/010_0032.png,tsrd,10,No straight ahead,-1,0.012036,16.138787,17.368305,4.289447
+for_unseen_data/images/010_0033.png,tsrd,10,No straight ahead,-1,0.013382,16.353122,17.657070,4.781862
+for_unseen_data/images/010_0034.png,tsrd,10,No straight ahead,-1,0.012676,14.723279,16.108478,4.239934
+for_unseen_data/images/011_0001.png,tsrd,11,No left turn,-1,0.010983,15.246055,17.095372,3.768690
+for_unseen_data/images/011_0001_j.png,tsrd,11,No left turn,-1,0.006527,13.783322,14.714424,1.997740
+for_unseen_data/images/011_0002_j.png,tsrd,11,No left turn,-1,0.019421,23.147763,25.594485,8.081491
+for_unseen_data/images/011_0003.png,tsrd,11,No left turn,-1,0.016438,18.058866,20.355511,6.127740
+for_unseen_data/images/011_0003_j.png,tsrd,11,No left turn,-1,0.022814,25.994976,28.499944,9.753996
+for_unseen_data/images/011_0004.png,tsrd,11,No left turn,-1,0.016203,18.145439,20.198767,6.064947
+for_unseen_data/images/011_0004_j.png,tsrd,11,No left turn,-1,0.016545,22.810632,24.880720,7.051936
+for_unseen_data/images/011_0005.png,tsrd,11,No left turn,-1,0.004373,10.823135,12.259654,0.720506
+for_unseen_data/images/011_0005_j.png,tsrd,11,No left turn,-1,0.015624,21.807346,24.103185,6.554874
+for_unseen_data/images/011_0006.png,tsrd,11,No left turn,-1,0.005264,12.163582,13.531107,1.270510
+for_unseen_data/images/011_0006_j.png,tsrd,11,No left turn,-1,0.013977,23.170975,25.051077,6.256268
+for_unseen_data/images/011_0007.png,tsrd,11,No left turn,-1,0.006252,12.014225,13.194477,1.574628
+for_unseen_data/images/011_0007_j.png,tsrd,11,No left turn,-1,0.008352,18.597398,20.480551,3.510950
+for_unseen_data/images/011_0008.png,tsrd,11,No left turn,-1,0.006098,10.638008,11.746887,1.265620
+for_unseen_data/images/011_0008_j.png,tsrd,11,No left turn,-1,0.008337,15.383576,16.021941,2.905157
+for_unseen_data/images/011_0009_j.png,tsrd,11,No left turn,-1,0.010788,15.897065,17.309949,3.824848
+for_unseen_data/images/011_0010.png,tsrd,11,No left turn,-1,0.003013,8.048106,8.833296,-0.255278
+for_unseen_data/images/011_0010_j.png,tsrd,11,No left turn,-1,0.018347,21.039205,23.660478,7.326404
+for_unseen_data/images/011_0011.png,tsrd,11,No left turn,-1,0.002624,10.011076,10.861126,-0.019076
+for_unseen_data/images/011_0011_j.png,tsrd,11,No left turn,-1,0.013889,14.646871,16.144185,4.633303
+for_unseen_data/images/011_0012.png,tsrd,11,No left turn,-1,0.002637,9.589658,10.497321,-0.093482
+for_unseen_data/images/011_0012_j.png,tsrd,11,No left turn,-1,0.010855,15.160151,16.502969,3.709615
+for_unseen_data/images/011_0013.png,tsrd,11,No left turn,-1,0.000657,4.591728,5.187552,-1.693150
+for_unseen_data/images/011_0013_j.png,tsrd,11,No left turn,-1,0.007278,15.710905,16.609412,2.610446
+for_unseen_data/images/011_0014.png,tsrd,11,No left turn,-1,0.012644,15.703934,17.578668,4.412491
+for_unseen_data/images/011_0014_j.png,tsrd,11,No left turn,-1,0.021547,24.000710,26.583975,8.955413
+for_unseen_data/images/011_0015.png,tsrd,11,No left turn,-1,0.012321,15.638586,17.564201,4.291726
+for_unseen_data/images/011_0015_j.png,tsrd,11,No left turn,-1,0.023731,26.842168,28.962578,10.220536
+for_unseen_data/images/011_0016.png,tsrd,11,No left turn,-1,0.012315,15.706298,17.688434,4.302366
+for_unseen_data/images/011_0016_j.png,tsrd,11,No left turn,-1,0.015088,24.024024,26.032236,6.789099
+for_unseen_data/images/011_0017.png,tsrd,11,No left turn,-1,0.021453,26.053248,28.487278,9.307499
+for_unseen_data/images/011_0017_j.png,tsrd,11,No left turn,-1,0.014112,22.222342,24.262406,6.124312
+for_unseen_data/images/011_0018_j.png,tsrd,11,No left turn,-1,0.008707,18.589665,20.707903,3.628809
+for_unseen_data/images/011_0019.png,tsrd,11,No left turn,-1,0.020645,25.635051,27.938509,8.957782
+for_unseen_data/images/011_0019_j.png,tsrd,11,No left turn,-1,0.014193,14.584275,15.892704,4.723768
+for_unseen_data/images/011_0020.png,tsrd,11,No left turn,-1,0.020370,25.212927,27.446639,8.786456
+for_unseen_data/images/011_0020_j.png,tsrd,11,No left turn,-1,0.010589,14.487013,15.829904,3.494393
+for_unseen_data/images/011_0021.png,tsrd,11,No left turn,-1,0.022374,26.625358,29.013335,9.723962
+for_unseen_data/images/011_0021_j.png,tsrd,11,No left turn,-1,0.011717,14.940267,16.086789,3.958205
+for_unseen_data/images/011_0022.png,tsrd,11,No left turn,-1,0.022228,27.110626,29.378146,9.765606
+for_unseen_data/images/011_0022_j.png,tsrd,11,No left turn,-1,0.022211,22.486249,25.052546,8.895469
+for_unseen_data/images/011_0023.png,tsrd,11,No left turn,-1,0.021271,26.187804,28.528618,9.271486
+for_unseen_data/images/011_0023_j.png,tsrd,11,No left turn,-1,0.022810,21.109168,23.034338,8.839360
+for_unseen_data/images/011_0024_j.png,tsrd,11,No left turn,-1,0.021985,22.649952,24.407063,8.850118
+for_unseen_data/images/011_0025.png,tsrd,11,No left turn,-1,0.020755,25.580122,27.969038,8.984482
+for_unseen_data/images/011_0025_j.png,tsrd,11,No left turn,-1,0.020202,23.380230,25.957729,8.387415
+for_unseen_data/images/011_0026_j.png,tsrd,11,No left turn,-1,0.019715,23.010053,24.671516,8.154553
+for_unseen_data/images/011_0027.png,tsrd,11,No left turn,-1,0.020960,26.026021,28.293317,9.136727
+for_unseen_data/images/011_0027_j.png,tsrd,11,No left turn,-1,0.018413,20.253419,22.683689,7.201700
+for_unseen_data/images/011_0028.png,tsrd,11,No left turn,-1,0.006388,14.664079,15.647992,2.115664
+for_unseen_data/images/011_0028_j.png,tsrd,11,No left turn,-1,0.015441,21.750552,23.849407,6.482757
+for_unseen_data/images/011_0029.png,tsrd,11,No left turn,-1,0.020108,22.756598,25.142551,8.239251
+for_unseen_data/images/011_0029_j.png,tsrd,11,No left turn,-1,0.007262,15.635354,16.709878,2.590947
+for_unseen_data/images/011_0030.png,tsrd,11,No left turn,-1,0.022633,25.463317,28.084071,9.593786
+for_unseen_data/images/011_0030_j.png,tsrd,11,No left turn,-1,0.008823,15.188974,16.298245,3.032110
+for_unseen_data/images/011_0031.png,tsrd,11,No left turn,-1,0.021432,24.861012,27.669919,9.077580
+for_unseen_data/images/011_0031_j.png,tsrd,11,No left turn,-1,0.016301,19.703743,21.729110,6.389172
+for_unseen_data/images/011_0032_j.png,tsrd,11,No left turn,-1,0.011506,20.241390,21.514483,4.878220
+for_unseen_data/images/011_0033.png,tsrd,11,No left turn,-1,0.021643,24.242002,27.100416,9.032780
+for_unseen_data/images/011_0033_j.png,tsrd,11,No left turn,-1,0.013416,19.518744,21.359844,5.385030
+for_unseen_data/images/011_0034.png,tsrd,11,No left turn,-1,0.016396,22.465195,24.634619,6.937290
+for_unseen_data/images/011_0034_j.png,tsrd,11,No left turn,-1,0.015031,21.098489,23.207476,6.223080
+for_unseen_data/images/011_0035.png,tsrd,11,No left turn,-1,0.015302,21.482110,23.921589,6.385864
+for_unseen_data/images/011_0035_j.png,tsrd,11,No left turn,-1,0.009397,14.361560,15.343924,3.070348
+for_unseen_data/images/011_0036.png,tsrd,11,No left turn,-1,0.013253,21.817153,23.771126,5.759887
+for_unseen_data/images/011_0036_j.png,tsrd,11,No left turn,-1,0.022933,22.948216,24.590812,9.224465
+for_unseen_data/images/011_0037.png,tsrd,11,No left turn,-1,0.007805,17.604176,19.821054,3.141460
+for_unseen_data/images/011_0037_j.png,tsrd,11,No left turn,-1,0.011075,19.904669,21.992139,4.670432
+for_unseen_data/images/011_0038.png,tsrd,11,No left turn,-1,0.008604,15.748358,16.415995,3.063075
+for_unseen_data/images/011_0038_j.png,tsrd,11,No left turn,-1,0.004071,13.343741,14.822186,1.090184
+for_unseen_data/images/011_0039.png,tsrd,11,No left turn,-1,0.010692,14.975375,16.177337,3.620296
+for_unseen_data/images/011_0039_j.png,tsrd,11,No left turn,-1,0.011889,17.322706,19.349149,4.461352
+for_unseen_data/images/011_0040.png,tsrd,11,No left turn,-1,0.018276,20.817059,23.368339,7.261018
+for_unseen_data/images/011_0040_j.png,tsrd,11,No left turn,-1,0.014981,20.479847,22.325178,6.090635
+for_unseen_data/images/011_0041.png,tsrd,11,No left turn,-1,0.014305,15.190561,16.441937,4.874739
+for_unseen_data/images/011_0041_j.png,tsrd,11,No left turn,-1,0.014868,21.131407,22.671912,6.174454
+for_unseen_data/images/011_0042.png,tsrd,11,No left turn,-1,0.013329,14.175948,15.456305,4.357076
+for_unseen_data/images/011_0042_j.png,tsrd,11,No left turn,-1,0.004552,11.738699,12.520501,0.951806
+for_unseen_data/images/011_0043.png,tsrd,11,No left turn,-1,0.013684,13.783436,15.090275,4.403009
+for_unseen_data/images/011_0043_j.png,tsrd,11,No left turn,-1,0.018245,23.622647,26.419554,7.775042
+for_unseen_data/images/011_0044.png,tsrd,11,No left turn,-1,0.014627,14.411132,15.773258,4.837257
+for_unseen_data/images/011_0044_j.png,tsrd,11,No left turn,-1,0.007782,13.980837,14.726002,2.456428
+for_unseen_data/images/011_0045.png,tsrd,11,No left turn,-1,0.010467,14.205642,15.574882,3.400796
+for_unseen_data/images/011_0045_j.png,tsrd,11,No left turn,-1,0.015054,21.061504,23.272601,6.223896
+for_unseen_data/images/011_0046_j.png,tsrd,11,No left turn,-1,0.022024,26.418648,28.284603,9.567698
+for_unseen_data/images/011_0047.png,tsrd,11,No left turn,-1,0.006833,16.590007,17.541691,2.625224
+for_unseen_data/images/011_0047_j.png,tsrd,11,No left turn,-1,0.025395,26.902205,28.692148,10.790978
+for_unseen_data/images/011_0048_j.png,tsrd,11,No left turn,-1,0.003923,9.590786,10.542955,0.338914
+for_unseen_data/images/011_0049.png,tsrd,11,No left turn,-1,0.020940,23.926493,26.240809,8.737546
+for_unseen_data/images/011_0049_j.png,tsrd,11,No left turn,-1,0.004039,9.947517,10.958838,0.444581
+for_unseen_data/images/011_0050.png,tsrd,11,No left turn,-1,0.019997,23.640838,25.905733,8.367236
+for_unseen_data/images/011_0050_j.png,tsrd,11,No left turn,-1,0.007879,14.656135,16.016745,2.615258
+for_unseen_data/images/011_0051.png,tsrd,11,No left turn,-1,0.020761,22.799984,25.487222,8.466814
+for_unseen_data/images/011_0051_j.png,tsrd,11,No left turn,-1,0.008681,14.665532,15.970093,2.886543
+for_unseen_data/images/011_0052.png,tsrd,11,No left turn,-1,0.020528,24.778261,27.364678,8.758304
+for_unseen_data/images/011_0052_j.png,tsrd,11,No left turn,-1,0.013433,15.114026,15.608835,4.567380
+for_unseen_data/images/011_0053.png,tsrd,11,No left turn,-1,0.023590,24.551367,27.327843,9.744936
+for_unseen_data/images/011_0053_j.png,tsrd,11,No left turn,-1,0.005715,13.942221,15.286832,1.754554
+for_unseen_data/images/011_0054_j.png,tsrd,11,No left turn,-1,0.006153,13.409020,15.147547,1.802083
+for_unseen_data/images/011_0055.png,tsrd,11,No left turn,-1,0.018070,22.215682,24.389732,7.453229
+for_unseen_data/images/011_0055_j.png,tsrd,11,No left turn,-1,0.018194,20.014278,22.468569,7.083398
+for_unseen_data/images/011_0056.png,tsrd,11,No left turn,-1,0.015352,22.478706,24.586128,6.588959
+for_unseen_data/images/011_0057.png,tsrd,11,No left turn,-1,0.015537,22.199254,24.714570,6.598895
+for_unseen_data/images/011_0058.png,tsrd,11,No left turn,-1,0.013815,19.432529,21.784703,5.503006
+for_unseen_data/images/011_0059.png,tsrd,11,No left turn,-1,0.013459,20.045882,21.819654,5.498018
+for_unseen_data/images/011_0060.png,tsrd,11,No left turn,-1,0.018648,19.093273,21.462481,7.063813
+for_unseen_data/images/011_0061.png,tsrd,11,No left turn,-1,0.019280,19.930729,22.341841,7.432752
+for_unseen_data/images/011_0062.png,tsrd,11,No left turn,-1,0.003439,9.293312,10.322683,0.120651
+for_unseen_data/images/011_0063.png,tsrd,11,No left turn,-1,0.003407,9.555294,10.477018,0.158868
+for_unseen_data/images/011_0064.png,tsrd,11,No left turn,-1,0.011142,15.836368,16.779811,3.932471
+for_unseen_data/images/011_0065.png,tsrd,11,No left turn,-1,0.011256,16.003925,16.912149,4.002104
+for_unseen_data/images/011_0066.png,tsrd,11,No left turn,-1,0.028369,22.733407,24.849743,11.011184
+for_unseen_data/images/011_0067.png,tsrd,11,No left turn,-1,0.021109,25.523057,28.033844,9.092784
+for_unseen_data/images/011_0068.png,tsrd,11,No left turn,-1,0.020955,26.167841,28.520992,9.161557
+for_unseen_data/images/012_0001.png,tsrd,12,No left or right turn,-1,0.006913,12.788231,13.722749,1.941453
+for_unseen_data/images/012_0001_j.png,tsrd,12,No left or right turn,-1,0.002869,10.127844,11.373389,0.085088
+for_unseen_data/images/012_0002.png,tsrd,12,No left or right turn,-1,0.006881,12.685878,13.598626,1.911566
+for_unseen_data/images/012_0002_j.png,tsrd,12,No left or right turn,-1,0.002750,10.052456,11.403290,0.031004
+for_unseen_data/images/012_0003.png,tsrd,12,No left or right turn,-1,0.007722,13.477240,14.436591,2.342128
+for_unseen_data/images/012_0003_j.png,tsrd,12,No left or right turn,-1,0.002662,9.821182,11.147757,-0.041802
+for_unseen_data/images/012_0004.png,tsrd,12,No left or right turn,-1,0.024863,22.371190,24.422662,9.765217
+for_unseen_data/images/012_0004_j.png,tsrd,12,No left or right turn,-1,0.002852,10.029852,11.285102,0.061058
+for_unseen_data/images/012_0005.png,tsrd,12,No left or right turn,-1,0.002639,9.774759,10.913738,-0.058209
+for_unseen_data/images/012_0005_j.png,tsrd,12,No left or right turn,-1,0.019426,19.507122,21.240513,7.402635
+for_unseen_data/images/012_0006.png,tsrd,12,No left or right turn,-1,0.019480,19.764453,21.449175,7.468885
+for_unseen_data/images/012_0006_j.png,tsrd,12,No left or right turn,-1,0.028126,24.404242,26.277273,11.241845
+for_unseen_data/images/012_0007.png,tsrd,12,No left or right turn,-1,0.022778,25.527865,28.157707,9.654582
+for_unseen_data/images/012_0007_j.png,tsrd,12,No left or right turn,-1,0.025676,22.573823,24.896645,10.076319
+for_unseen_data/images/012_0008.png,tsrd,12,No left or right turn,-1,0.007433,12.777873,13.724866,2.114272
+for_unseen_data/images/012_0008_j.png,tsrd,12,No left or right turn,-1,0.021124,24.497272,27.600400,8.906077
+for_unseen_data/images/012_0009.png,tsrd,12,No left or right turn,-1,0.007284,12.760128,13.703219,2.060881
+for_unseen_data/images/012_0009_j.png,tsrd,12,No left or right turn,-1,0.026265,22.345469,24.726571,10.231578
+for_unseen_data/images/012_0010.png,tsrd,12,No left or right turn,-1,0.002602,9.671478,10.992171,-0.089949
+for_unseen_data/images/012_0010_j.png,tsrd,12,No left or right turn,-1,0.019690,24.860994,27.380377,8.492143
+for_unseen_data/images/012_0011.png,tsrd,12,No left or right turn,-1,0.002647,10.085866,11.322866,0.002634
+for_unseen_data/images/012_0011_j.png,tsrd,12,No left or right turn,-1,0.016674,17.871524,19.357574,6.172033
+for_unseen_data/images/012_0012.png,tsrd,12,No left or right turn,-1,0.018534,19.936785,21.659876,7.183176
+for_unseen_data/images/012_0012_j.png,tsrd,12,No left or right turn,-1,0.015529,21.408444,23.151947,6.448382
+for_unseen_data/images/012_0013.png,tsrd,12,No left or right turn,-1,0.018249,19.036717,20.865280,6.919149
+for_unseen_data/images/012_0014.png,tsrd,12,No left or right turn,-1,0.024618,22.327665,24.700833,9.674744
+for_unseen_data/images/012_0015.png,tsrd,12,No left or right turn,-1,0.025941,22.878766,25.271531,10.222380
+for_unseen_data/images/012_0016.png,tsrd,12,No left or right turn,-1,0.025915,23.123147,25.405023,10.259323
+for_unseen_data/images/012_0017.png,tsrd,12,No left or right turn,-1,0.021599,24.776494,27.642249,9.117904
+for_unseen_data/images/012_0018.png,tsrd,12,No left or right turn,-1,0.021599,25.179267,28.040288,9.193194
+for_unseen_data/images/012_0019.png,tsrd,12,No left or right turn,-1,0.018301,23.715920,26.375147,7.811297
+for_unseen_data/images/012_0020.png,tsrd,12,No left or right turn,-1,0.018472,24.228172,26.695131,7.964519
+for_unseen_data/images/012_0021.png,tsrd,12,No left or right turn,-1,0.002682,9.918290,11.202459,-0.016928
+for_unseen_data/images/012_0022.png,tsrd,12,No left or right turn,-1,0.002755,9.909730,11.166960,0.006005
+for_unseen_data/images/012_0023.png,tsrd,12,No left or right turn,-1,0.002722,9.847328,11.193215,-0.016750
+for_unseen_data/images/012_0024.png,tsrd,12,No left or right turn,-1,0.018868,18.835692,20.676356,7.089599
+for_unseen_data/images/012_0026.png,tsrd,12,No left or right turn,-1,0.026219,23.114021,25.130112,10.359783
+for_unseen_data/images/012_0027.png,tsrd,12,No left or right turn,-1,0.025421,22.556969,24.883765,9.987471
+for_unseen_data/images/012_0028.png,tsrd,12,No left or right turn,-1,0.024779,21.869803,24.401887,9.643264
+for_unseen_data/images/012_0029.png,tsrd,12,No left or right turn,-1,0.024278,22.184316,24.642457,9.533685
+for_unseen_data/images/012_0030.png,tsrd,12,No left or right turn,-1,0.025382,22.877034,25.178787,10.034193
+for_unseen_data/images/012_0032.png,tsrd,12,No left or right turn,-1,0.020745,24.714176,27.760231,8.819252
+for_unseen_data/images/012_0033.png,tsrd,12,No left or right turn,-1,0.018216,23.946651,26.667467,7.825861
+for_unseen_data/images/012_0034.png,tsrd,12,No left or right turn,-1,0.018584,23.981213,26.666741,7.955995
+for_unseen_data/images/012_0035.png,tsrd,12,No left or right turn,-1,0.002636,9.657849,10.905809,-0.081071
+for_unseen_data/images/012_0036.png,tsrd,12,No left or right turn,-1,0.007527,13.161615,14.130294,2.217595
+for_unseen_data/images/012_0038.png,tsrd,12,No left or right turn,-1,0.007483,12.936831,13.867318,2.160790
+for_unseen_data/images/012_0039.png,tsrd,12,No left or right turn,-1,0.002562,9.653519,10.768292,-0.106749
+for_unseen_data/images/012_0040.png,tsrd,12,No left or right turn,-1,0.021000,24.631773,27.543044,8.889546
+for_unseen_data/images/012_0041.png,tsrd,12,No left or right turn,-1,0.018785,19.966616,21.672473,7.273106
+for_unseen_data/images/012_0043.png,tsrd,12,No left or right turn,-1,0.021752,24.862992,27.636344,9.185492
+for_unseen_data/images/012_0044.png,tsrd,12,No left or right turn,-1,0.018771,20.045555,21.699885,7.283157
+for_unseen_data/images/012_0047.png,tsrd,12,No left or right turn,-1,0.007367,12.763052,13.733523,2.089321
+for_unseen_data/images/013_0001.png,tsrd,13,No right turn,-1,0.007622,12.441016,13.891732,2.114822
+for_unseen_data/images/013_0001_j.png,tsrd,13,No right turn,-1,0.021460,23.739037,25.124718,8.877261
+for_unseen_data/images/013_0002.png,tsrd,13,No right turn,-1,0.006121,11.471235,12.770732,1.429103
+for_unseen_data/images/013_0002_j.png,tsrd,13,No right turn,-1,0.022067,24.134419,26.178772,9.155163
+for_unseen_data/images/013_0003.png,tsrd,13,No right turn,-1,0.005423,11.160009,12.401759,1.136350
+for_unseen_data/images/013_0003_j.png,tsrd,13,No right turn,-1,0.006227,14.309269,15.189359,1.995233
+for_unseen_data/images/013_0004.png,tsrd,13,No right turn,-1,0.003453,11.704564,12.360118,0.576085
+for_unseen_data/images/013_0005.png,tsrd,13,No right turn,-1,0.003597,10.979016,11.703398,0.488854
+for_unseen_data/images/013_0005_j.png,tsrd,13,No right turn,-1,0.010792,17.666183,18.532822,4.156890
+for_unseen_data/images/013_0006.png,tsrd,13,No right turn,-1,0.003101,9.724269,10.460306,0.087617
+for_unseen_data/images/013_0006_j.png,tsrd,13,No right turn,-1,0.023464,22.835769,24.546178,9.381899
+for_unseen_data/images/013_0007.png,tsrd,13,No right turn,-1,0.003741,9.886324,10.750949,0.332994
+for_unseen_data/images/013_0007_j.png,tsrd,13,No right turn,-1,0.005927,13.649111,14.576665,1.771011
+for_unseen_data/images/013_0008.png,tsrd,13,No right turn,-1,0.002674,8.872829,9.668250,-0.215042
+for_unseen_data/images/013_0008_j.png,tsrd,13,No right turn,-1,0.010767,17.283617,18.158866,4.076976
+for_unseen_data/images/013_0009.png,tsrd,13,No right turn,-1,0.002783,9.136241,9.860236,-0.129172
+for_unseen_data/images/013_0009_j.png,tsrd,13,No right turn,-1,0.007802,14.120409,14.742530,2.489239
+for_unseen_data/images/013_0010.png,tsrd,13,No right turn,-1,0.016999,15.537841,17.289145,5.845026
+for_unseen_data/images/013_0010_j.png,tsrd,13,No right turn,-1,0.021987,23.381508,26.119797,8.987538
+for_unseen_data/images/013_0011.png,tsrd,13,No right turn,-1,0.015445,15.658523,17.312587,5.345333
+for_unseen_data/images/013_0011_j.png,tsrd,13,No right turn,-1,0.019272,19.470301,20.882573,7.343997
+for_unseen_data/images/013_0012.png,tsrd,13,No right turn,-1,0.018376,17.133682,19.078916,6.606100
+for_unseen_data/images/013_0012_j.png,tsrd,13,No right turn,-1,0.006410,12.433240,13.509978,1.706052
+for_unseen_data/images/013_0013.png,tsrd,13,No right turn,-1,0.016134,16.418812,18.236487,5.719004
+for_unseen_data/images/013_0013_j.png,tsrd,13,No right turn,-1,0.008528,15.208160,16.374755,2.936556
+for_unseen_data/images/013_0014.png,tsrd,13,No right turn,-1,0.004083,8.590077,9.232505,0.205625
+for_unseen_data/images/013_0014_j.png,tsrd,13,No right turn,-1,0.010314,15.186779,16.313543,3.532779
+for_unseen_data/images/013_0015.png,tsrd,13,No right turn,-1,0.002877,7.920313,8.451709,-0.324872
+for_unseen_data/images/013_0015_j.png,tsrd,13,No right turn,-1,0.010236,15.428968,16.632944,3.551838
+for_unseen_data/images/013_0016.png,tsrd,13,No right turn,-1,0.007668,12.286987,13.733845,2.101489
+for_unseen_data/images/013_0016_j.png,tsrd,13,No right turn,-1,0.002472,10.396275,11.376095,0.001846
+for_unseen_data/images/013_0017_j.png,tsrd,13,No right turn,-1,0.002296,10.112823,11.205376,-0.110287
+for_unseen_data/images/013_0018_j.png,tsrd,13,No right turn,-1,0.002263,9.925969,11.006763,-0.156306
+for_unseen_data/images/013_0019_j.png,tsrd,13,No right turn,-1,0.003242,11.337477,12.415333,0.436556
+for_unseen_data/images/013_0020_j.png,tsrd,13,No right turn,-1,0.003136,10.786189,11.951819,0.297882
+for_unseen_data/images/013_0021_j.png,tsrd,13,No right turn,-1,0.002675,10.861934,12.026442,0.157113
+for_unseen_data/images/013_0022_j.png,tsrd,13,No right turn,-1,0.021247,24.956996,26.905144,9.033349
+for_unseen_data/images/013_0023_j.png,tsrd,13,No right turn,-1,0.029041,27.087417,30.013679,12.050908
+for_unseen_data/images/013_0024_j.png,tsrd,13,No right turn,-1,0.017910,20.421183,21.906147,7.064017
+for_unseen_data/images/013_0025_j.png,tsrd,13,No right turn,-1,0.016932,20.512283,21.570708,6.752370
+for_unseen_data/images/013_0026_j.png,tsrd,13,No right turn,-1,0.009473,15.176716,16.082230,3.248264
+for_unseen_data/images/013_0027_j.png,tsrd,13,No right turn,-1,0.013569,16.080876,17.834319,4.793816
+for_unseen_data/images/013_0028_j.png,tsrd,13,No right turn,-1,0.010108,15.257743,16.592380,3.476814
+for_unseen_data/images/013_0029_j.png,tsrd,13,No right turn,-1,0.006243,14.387358,15.273350,2.015207
+for_unseen_data/images/013_0030_j.png,tsrd,13,No right turn,-1,0.009514,14.863431,15.500101,3.203481
+for_unseen_data/images/013_0031_j.png,tsrd,13,No right turn,-1,0.007329,12.445847,13.635796,2.017256
+for_unseen_data/images/013_0032.png,tsrd,13,No right turn,-1,0.022750,24.306632,26.921079,9.416890
+for_unseen_data/images/013_0033.png,tsrd,13,No right turn,-1,0.021768,24.111235,26.674278,9.050345
+for_unseen_data/images/013_0034.png,tsrd,13,No right turn,-1,0.021495,23.161857,25.968651,8.781133
+for_unseen_data/images/013_0035.png,tsrd,13,No right turn,-1,0.022378,22.897482,25.452648,9.028463
+for_unseen_data/images/013_0036.png,tsrd,13,No right turn,-1,0.015893,17.130742,18.440054,5.771091
+for_unseen_data/images/013_0037.png,tsrd,13,No right turn,-1,0.016147,17.447622,18.650926,5.915686
+for_unseen_data/images/013_0038.png,tsrd,13,No right turn,-1,0.009265,12.726369,14.184333,2.720324
+for_unseen_data/images/013_0039.png,tsrd,13,No right turn,-1,0.008895,12.311645,13.771976,2.518455
+for_unseen_data/images/013_0040.png,tsrd,13,No right turn,-1,0.021621,18.457469,20.703162,7.944098
+for_unseen_data/images/013_0042.png,tsrd,13,No right turn,-1,0.008108,12.992921,13.993463,2.381318
+for_unseen_data/images/013_0043.png,tsrd,13,No right turn,-1,0.008159,12.965402,13.994015,2.393313
+for_unseen_data/images/013_0044.png,tsrd,13,No right turn,-1,0.004717,10.931274,12.185605,0.856328
+for_unseen_data/images/013_0045.png,tsrd,13,No right turn,-1,0.005432,11.531424,12.710968,1.208802
+for_unseen_data/images/013_0046.png,tsrd,13,No right turn,-1,0.024317,19.181608,21.881097,8.985502
+for_unseen_data/images/013_0047.png,tsrd,13,No right turn,-1,0.023792,18.930549,21.560314,8.762136
+for_unseen_data/images/013_0048.png,tsrd,13,No right turn,-1,0.030044,20.476595,22.206559,11.152240
+for_unseen_data/images/015_0001.png,tsrd,15,No U-turn,-1,0.012977,17.197270,18.093871,4.803548
+for_unseen_data/images/015_0001_j.png,tsrd,15,No U-turn,-1,0.018582,18.640308,19.359794,6.956960
+for_unseen_data/images/015_0002.png,tsrd,15,No U-turn,-1,0.013588,17.086875,17.924466,4.988251
+for_unseen_data/images/015_0002_j.png,tsrd,15,No U-turn,-1,0.019237,18.939346,19.888375,7.232984
+for_unseen_data/images/015_0003.png,tsrd,15,No U-turn,-1,0.013946,16.013159,16.602390,4.907856
+for_unseen_data/images/015_0003_j.png,tsrd,15,No U-turn,-1,0.019313,18.949917,20.020347,7.260502
+for_unseen_data/images/015_0004.png,tsrd,15,No U-turn,-1,0.014037,16.317613,16.932591,4.995349
+for_unseen_data/images/015_0004_j.png,tsrd,15,No U-turn,-1,0.008742,13.241562,14.213232,2.640863
+for_unseen_data/images/015_0005.png,tsrd,15,No U-turn,-1,0.013464,15.620039,16.268085,4.672386
+for_unseen_data/images/015_0005_j.png,tsrd,15,No U-turn,-1,0.011756,16.705996,17.736101,4.301375
+for_unseen_data/images/015_0006.png,tsrd,15,No U-turn,-1,0.016429,17.665321,18.224294,6.051151
+for_unseen_data/images/015_0006_j.png,tsrd,15,No U-turn,-1,0.005762,12.307200,13.146693,1.464719
+for_unseen_data/images/015_0007.png,tsrd,15,No U-turn,-1,0.017764,18.342155,18.984972,6.626323
+for_unseen_data/images/015_0007_j.png,tsrd,15,No U-turn,-1,0.008490,16.760268,17.500237,3.213917
+for_unseen_data/images/015_0008.png,tsrd,15,No U-turn,-1,0.019522,19.041488,19.623528,7.347857
+for_unseen_data/images/015_0008_j.png,tsrd,15,No U-turn,-1,0.005331,12.855400,13.647470,1.422347
+for_unseen_data/images/015_0009.png,tsrd,15,No U-turn,-1,0.014116,16.112648,16.678063,4.983585
+for_unseen_data/images/015_0009_j.png,tsrd,15,No U-turn,-1,0.011443,22.052555,23.184705,5.195605
+for_unseen_data/images/015_0010.png,tsrd,15,No U-turn,-1,0.012745,15.829824,16.428951,4.469967
+for_unseen_data/images/015_0010_j.png,tsrd,15,No U-turn,-1,0.021767,24.074345,25.298928,9.043113
+for_unseen_data/images/015_0011_j.png,tsrd,15,No U-turn,-1,0.002833,9.873869,10.427896,0.025515
+for_unseen_data/images/015_0012.png,tsrd,15,No U-turn,-1,0.017283,16.634286,17.023917,6.145426
+for_unseen_data/images/015_0013.png,tsrd,15,No U-turn,-1,0.017586,17.355394,17.877960,6.382049
+for_unseen_data/images/015_0014.png,tsrd,15,No U-turn,-1,0.020775,18.623264,19.590993,7.690775
+for_unseen_data/images/015_0015.png,tsrd,15,No U-turn,-1,0.020811,18.763990,19.581287,7.729179
+for_unseen_data/images/015_0016.png,tsrd,15,No U-turn,-1,0.031122,29.031521,30.162116,13.113675
+for_unseen_data/images/015_0017.png,tsrd,15,No U-turn,-1,0.031722,28.370379,29.526234,13.191731
+for_unseen_data/images/015_0018.png,tsrd,15,No U-turn,-1,0.021381,18.643935,19.200843,7.898297
+for_unseen_data/images/015_0019.png,tsrd,15,No U-turn,-1,0.020951,16.739171,17.270188,7.397734
+for_unseen_data/images/016_0001.png,tsrd,16,No motor vehicles,-1,0.014435,14.708198,15.153881,4.828261
+for_unseen_data/images/016_0001_j.png,tsrd,16,No motor vehicles,-1,0.008958,16.504413,17.339568,3.323371
+for_unseen_data/images/016_0002.png,tsrd,16,No motor vehicles,-1,0.012102,15.271688,15.821956,4.149543
+for_unseen_data/images/016_0002_j.png,tsrd,16,No motor vehicles,-1,0.010594,15.139370,15.839058,3.618017
+for_unseen_data/images/016_0003.png,tsrd,16,No motor vehicles,-1,0.013382,15.303175,15.824008,4.585598
+for_unseen_data/images/016_0003_j.png,tsrd,16,No motor vehicles,-1,0.004162,10.539714,10.857348,0.596616
+for_unseen_data/images/016_0004.png,tsrd,16,No motor vehicles,-1,0.010257,17.098475,17.411756,3.870972
+for_unseen_data/images/016_0004_j.png,tsrd,16,No motor vehicles,-1,0.017571,16.281944,17.095213,6.176351
+for_unseen_data/images/016_0005.png,tsrd,16,No motor vehicles,-1,0.014090,15.066879,15.645975,4.779364
+for_unseen_data/images/016_0005_j.png,tsrd,16,No motor vehicles,-1,0.027719,22.688188,23.550741,10.784287
+for_unseen_data/images/016_0006.png,tsrd,16,No motor vehicles,-1,0.016707,17.410906,17.899518,6.097021
+for_unseen_data/images/016_0006_j.png,tsrd,16,No motor vehicles,-1,0.021572,21.329006,21.762295,8.464400
+for_unseen_data/images/016_0007.png,tsrd,16,No motor vehicles,-1,0.012191,16.260615,16.882201,4.364311
+for_unseen_data/images/016_0007_j.png,tsrd,16,No motor vehicles,-1,0.023737,21.110145,22.390477,9.151079
+for_unseen_data/images/016_0008.png,tsrd,16,No motor vehicles,-1,0.009294,15.509157,16.042273,3.250250
+for_unseen_data/images/016_0008_j.png,tsrd,16,No motor vehicles,-1,0.010676,13.424348,13.935064,3.324989
+for_unseen_data/images/016_0009.png,tsrd,16,No motor vehicles,-1,0.010117,15.021457,15.489128,3.435670
+for_unseen_data/images/016_0009_j.png,tsrd,16,No motor vehicles,-1,0.028148,20.719901,21.497663,10.560533
+for_unseen_data/images/016_0010.png,tsrd,16,No motor vehicles,-1,0.010060,14.806828,15.252730,3.376394
+for_unseen_data/images/016_0010_j.png,tsrd,16,No motor vehicles,-1,0.026145,23.762670,24.498629,10.456164
+for_unseen_data/images/016_0011.png,tsrd,16,No motor vehicles,-1,0.012961,15.171757,15.668642,4.419547
+for_unseen_data/images/016_0011_j.png,tsrd,16,No motor vehicles,-1,0.028216,22.408973,23.311364,10.899120
+for_unseen_data/images/016_0012.png,tsrd,16,No motor vehicles,-1,0.011893,15.437485,15.917691,4.110297
+for_unseen_data/images/016_0012_j.png,tsrd,16,No motor vehicles,-1,0.009810,14.353479,14.855266,3.207633
+for_unseen_data/images/016_0013.png,tsrd,16,No motor vehicles,-1,0.009697,14.551765,15.047979,3.206723
+for_unseen_data/images/016_0013_j.png,tsrd,16,No motor vehicles,-1,0.004704,10.948361,11.235342,0.855153
+for_unseen_data/images/016_0014.png,tsrd,16,No motor vehicles,-1,0.007400,11.056430,11.613690,1.781397
+for_unseen_data/images/016_0014_j.png,tsrd,16,No motor vehicles,-1,0.025756,21.276731,21.886187,9.860742
+for_unseen_data/images/016_0015.png,tsrd,16,No motor vehicles,-1,0.007872,11.711300,12.465760,2.062435
+for_unseen_data/images/016_0015_j.png,tsrd,16,No motor vehicles,-1,0.015487,18.302178,19.153301,5.853620
+for_unseen_data/images/016_0016.png,tsrd,16,No motor vehicles,-1,0.011719,14.756250,15.362318,3.924479
+for_unseen_data/images/016_0016_j.png,tsrd,16,No motor vehicles,-1,0.018499,19.037060,20.100970,7.003231
+for_unseen_data/images/016_0017.png,tsrd,16,No motor vehicles,-1,0.010427,13.291329,13.800711,3.216443
+for_unseen_data/images/016_0017_j.png,tsrd,16,No motor vehicles,-1,0.009973,14.501187,14.984956,3.290024
+for_unseen_data/images/016_0018.png,tsrd,16,No motor vehicles,-1,0.018233,18.305624,19.287515,6.777111
+for_unseen_data/images/016_0018_j.png,tsrd,16,No motor vehicles,-1,0.009558,14.464866,14.931476,3.143765
+for_unseen_data/images/016_0019.png,tsrd,16,No motor vehicles,-1,0.018824,17.972023,18.774330,6.913368
+for_unseen_data/images/016_0019_j.png,tsrd,16,No motor vehicles,-1,0.024744,25.589971,26.456758,10.326904
+for_unseen_data/images/016_0020.png,tsrd,16,No motor vehicles,-1,0.005429,12.049694,12.585353,1.304673
+for_unseen_data/images/016_0020_j.png,tsrd,16,No motor vehicles,-1,0.006674,12.297518,12.882743,1.769404
+for_unseen_data/images/016_0021.png,tsrd,16,No motor vehicles,-1,0.010603,17.480042,17.961278,4.058578
+for_unseen_data/images/016_0021_j.png,tsrd,16,No motor vehicles,-1,0.014790,16.930609,17.787596,5.362996
+for_unseen_data/images/016_0022.png,tsrd,16,No motor vehicles,-1,0.009041,13.099607,13.534193,2.714813
+for_unseen_data/images/016_0022_j.png,tsrd,16,No motor vehicles,-1,0.005953,10.897394,11.306569,1.265376
+for_unseen_data/images/016_0023.png,tsrd,16,No motor vehicles,-1,0.007975,12.442012,12.833124,2.233640
+for_unseen_data/images/016_0023_j.png,tsrd,16,No motor vehicles,-1,0.010790,18.608503,19.567226,4.332363
+for_unseen_data/images/016_0024.png,tsrd,16,No motor vehicles,-1,0.008930,16.221295,16.927143,3.261039
+for_unseen_data/images/016_0024_j.png,tsrd,16,No motor vehicles,-1,0.019510,22.771954,23.816706,8.041152
+for_unseen_data/images/016_0025.png,tsrd,16,No motor vehicles,-1,0.009852,14.012746,14.636430,3.158056
+for_unseen_data/images/016_0025_j.png,tsrd,16,No motor vehicles,-1,0.019829,16.605819,17.275590,6.995737
+for_unseen_data/images/016_0026.png,tsrd,16,No motor vehicles,-1,0.004770,11.009016,11.324592,0.888672
+for_unseen_data/images/016_0026_j.png,tsrd,16,No motor vehicles,-1,0.022451,17.940753,18.781825,8.126447
+for_unseen_data/images/016_0027.png,tsrd,16,No motor vehicles,-1,0.018236,17.191681,18.016470,6.569892
+for_unseen_data/images/016_0027_j.png,tsrd,16,No motor vehicles,-1,0.007215,13.401372,13.930820,2.157558
+for_unseen_data/images/016_0028.png,tsrd,16,No motor vehicles,-1,0.026654,21.793215,22.764024,10.259078
+for_unseen_data/images/016_0028_j.png,tsrd,16,No motor vehicles,-1,0.009862,14.193487,14.868438,3.195202
+for_unseen_data/images/016_0029.png,tsrd,16,No motor vehicles,-1,0.018856,19.070151,19.708535,7.129393
+for_unseen_data/images/016_0029_j.png,tsrd,16,No motor vehicles,-1,0.006824,11.271851,11.701258,1.628089
+for_unseen_data/images/016_0030.png,tsrd,16,No motor vehicles,-1,0.020598,20.923545,22.344136,8.061276
+for_unseen_data/images/016_0030_j.png,tsrd,16,No motor vehicles,-1,0.004830,10.065114,10.601047,0.732394
+for_unseen_data/images/016_0031.png,tsrd,16,No motor vehicles,-1,0.010626,13.515872,14.091049,3.325294
+for_unseen_data/images/016_0031_j.png,tsrd,16,No motor vehicles,-1,0.016864,16.278710,17.294394,5.938146
+for_unseen_data/images/016_0032.png,tsrd,16,No motor vehicles,-1,0.027376,20.536774,21.332423,10.266856
+for_unseen_data/images/016_0032_j.png,tsrd,16,No motor vehicles,-1,0.004207,10.431166,10.809877,0.591448
+for_unseen_data/images/016_0033.png,tsrd,16,No motor vehicles,-1,0.027169,23.186766,24.082335,10.692646
+for_unseen_data/images/016_0033_j.png,tsrd,16,No motor vehicles,-1,0.003155,9.227369,9.908798,0.012881
+for_unseen_data/images/016_0034.png,tsrd,16,No motor vehicles,-1,0.026420,22.829838,23.648815,10.374211
+for_unseen_data/images/016_0034_j.png,tsrd,16,No motor vehicles,-1,0.004402,11.657405,12.135558,0.886200
+for_unseen_data/images/016_0035.png,tsrd,16,No motor vehicles,-1,0.012305,15.080408,15.755522,4.182010
+for_unseen_data/images/016_0035_j.png,tsrd,16,No motor vehicles,-1,0.014861,24.963332,25.997410,6.888394
+for_unseen_data/images/016_0036.png,tsrd,16,No motor vehicles,-1,0.007470,11.892420,12.309507,1.961191
+for_unseen_data/images/016_0036_j.png,tsrd,16,No motor vehicles,-1,0.012626,16.301362,17.025044,4.518118
+for_unseen_data/images/016_0037.png,tsrd,16,No motor vehicles,-1,0.006819,11.596379,12.005829,1.687072
+for_unseen_data/images/016_0037_j.png,tsrd,16,No motor vehicles,-1,0.021376,18.405014,19.058774,7.851955
+for_unseen_data/images/016_0038.png,tsrd,16,No motor vehicles,-1,0.005232,10.504556,11.032492,0.949638
+for_unseen_data/images/016_0038_j.png,tsrd,16,No motor vehicles,-1,0.025595,24.730464,25.686882,10.452233
+for_unseen_data/images/016_0039.png,tsrd,16,No motor vehicles,-1,0.005453,10.885216,11.369057,1.095065
+for_unseen_data/images/016_0039_j.png,tsrd,16,No motor vehicles,-1,0.032053,25.897876,26.954746,12.840790
+for_unseen_data/images/016_0040.png,tsrd,16,No motor vehicles,-1,0.007283,11.936968,12.363884,1.906674
+for_unseen_data/images/016_0041.png,tsrd,16,No motor vehicles,-1,0.005756,10.801872,11.299059,1.181315
+for_unseen_data/images/016_0042.png,tsrd,16,No motor vehicles,-1,0.004244,10.046932,10.306357,0.532059
+for_unseen_data/images/016_0043.png,tsrd,16,No motor vehicles,-1,0.004144,9.683719,9.968565,0.430557
+for_unseen_data/images/016_0044.png,tsrd,16,No motor vehicles,-1,0.008661,17.971583,18.421968,3.497813
+for_unseen_data/images/016_0045.png,tsrd,16,No motor vehicles,-1,0.010604,13.821130,14.343964,3.374962
+for_unseen_data/images/016_0047.png,tsrd,16,No motor vehicles,-1,0.018492,16.730843,17.225713,6.569783
+for_unseen_data/images/016_0048.png,tsrd,16,No motor vehicles,-1,0.026989,22.453934,23.374650,10.495167
+for_unseen_data/images/016_0049.png,tsrd,16,No motor vehicles,-1,0.018648,17.735576,18.547333,6.810022
+for_unseen_data/images/016_0050.png,tsrd,16,No motor vehicles,-1,0.021261,22.906471,24.126609,8.654754
+for_unseen_data/images/016_0051.png,tsrd,16,No motor vehicles,-1,0.010879,13.433940,14.011796,3.395004
+for_unseen_data/images/016_0052.png,tsrd,16,No motor vehicles,-1,0.028688,21.668528,22.339841,10.919335
+for_unseen_data/images/016_0054.png,tsrd,16,No motor vehicles,-1,0.026912,22.504526,23.413413,10.478747
+for_unseen_data/images/016_0055.png,tsrd,16,No motor vehicles,-1,0.012013,14.762405,15.459594,4.024434
+for_unseen_data/images/016_0056.png,tsrd,16,No motor vehicles,-1,0.006699,11.771249,12.180642,1.679432
+for_unseen_data/images/016_0057.png,tsrd,16,No motor vehicles,-1,0.007282,12.060573,12.459957,1.929443
+for_unseen_data/images/016_0058.png,tsrd,16,No motor vehicles,-1,0.006746,11.620724,12.021206,1.667090
+for_unseen_data/images/016_0059.png,tsrd,16,No motor vehicles,-1,0.005931,11.706853,12.144478,1.409293
+for_unseen_data/images/016_0060.png,tsrd,16,No motor vehicles,-1,0.006343,11.382431,11.809786,1.487110
+for_unseen_data/images/016_0062.png,tsrd,16,No motor vehicles,-1,0.004016,9.991564,10.259012,0.445085
+for_unseen_data/images/016_0064.png,tsrd,16,No motor vehicles,-1,0.010059,14.433703,15.078119,3.306311
+for_unseen_data/images/016_0065.png,tsrd,16,No motor vehicles,-1,0.009850,14.339186,14.963822,3.218405
+for_unseen_data/images/016_0066.png,tsrd,16,No motor vehicles,-1,0.011129,12.928636,13.614637,3.384566
+for_unseen_data/images/016_0067.png,tsrd,16,No motor vehicles,-1,0.009529,12.463458,13.070726,2.759901
+for_unseen_data/images/016_0068.png,tsrd,16,No motor vehicles,-1,0.006272,12.240283,12.930213,1.623606
+for_unseen_data/images/016_0069.png,tsrd,16,No motor vehicles,-1,0.014699,16.426707,17.049563,5.238220
+for_unseen_data/images/016_0070.png,tsrd,16,No motor vehicles,-1,0.018549,17.240955,17.894597,6.684293
+for_unseen_data/images/017_0001.png,tsrd,17,No honking,-1,0.021254,23.354701,23.992123,8.736188
+for_unseen_data/images/017_0001_j.png,tsrd,17,No honking,-1,0.019481,22.561659,23.162430,7.992096
+for_unseen_data/images/017_0002.png,tsrd,17,No honking,-1,0.020139,21.937435,22.672572,8.096545
+for_unseen_data/images/017_0002_j.png,tsrd,17,No honking,-1,0.009259,11.142774,11.590127,2.422290
+for_unseen_data/images/017_0003.png,tsrd,17,No honking,-1,0.018503,21.175638,21.836313,7.404334
+for_unseen_data/images/017_0003_j.png,tsrd,17,No honking,-1,0.021802,19.492425,20.235121,8.198388
+for_unseen_data/images/017_0004.png,tsrd,17,No honking,-1,0.019935,21.413476,22.102777,7.930044
+for_unseen_data/images/017_0004_j.png,tsrd,17,No honking,-1,0.013322,19.037974,19.791934,5.263571
+for_unseen_data/images/017_0005.png,tsrd,17,No honking,-1,0.019337,22.516409,23.226016,7.935243
+for_unseen_data/images/017_0005_j.png,tsrd,17,No honking,-1,0.024717,22.684203,23.526868,9.774661
+for_unseen_data/images/017_0006.png,tsrd,17,No honking,-1,0.019641,23.087530,23.846424,8.144167
+for_unseen_data/images/017_0006_j.png,tsrd,17,No honking,-1,0.025265,22.304919,23.199241,9.887929
+for_unseen_data/images/017_0007.png,tsrd,17,No honking,-1,0.026125,22.469821,22.955945,10.207773
+for_unseen_data/images/017_0007_j.png,tsrd,17,No honking,-1,0.013797,17.682634,18.464269,5.169853
+for_unseen_data/images/017_0008.png,tsrd,17,No honking,-1,0.026301,22.560363,23.026151,10.283846
+for_unseen_data/images/017_0008_j.png,tsrd,17,No honking,-1,0.024177,20.116304,20.804593,9.113173
+for_unseen_data/images/017_0009.png,tsrd,17,No honking,-1,0.021140,19.444069,19.868986,7.966871
+for_unseen_data/images/017_0009_j.png,tsrd,17,No honking,-1,0.023279,20.187231,20.796987,8.824641
+for_unseen_data/images/017_0010.png,tsrd,17,No honking,-1,0.023468,22.071472,23.280631,9.240375
+for_unseen_data/images/017_0010_j.png,tsrd,17,No honking,-1,0.027733,22.153629,22.855920,10.689068
+for_unseen_data/images/017_0011.png,tsrd,17,No honking,-1,0.022909,22.446421,23.711206,9.122600
+for_unseen_data/images/017_0011_j.png,tsrd,17,No honking,-1,0.025703,20.841543,21.522210,9.761582
+for_unseen_data/images/017_0012.png,tsrd,17,No honking,-1,0.023293,21.838572,23.090419,9.138027
+for_unseen_data/images/017_0012_j.png,tsrd,17,No honking,-1,0.026800,22.005728,22.563141,10.347868
+for_unseen_data/images/017_0013.png,tsrd,17,No honking,-1,0.014506,16.100635,16.347509,5.112407
+for_unseen_data/images/017_0013_j.png,tsrd,17,No honking,-1,0.006578,10.654951,11.279315,1.430100
+for_unseen_data/images/017_0014.png,tsrd,17,No honking,-1,0.012983,14.610962,14.879063,4.322112
+for_unseen_data/images/017_0014_j.png,tsrd,17,No honking,-1,0.008552,10.483811,11.029190,2.061510
+for_unseen_data/images/017_0015.png,tsrd,17,No honking,-1,0.013643,15.762866,16.019258,4.759241
+for_unseen_data/images/017_0015_j.png,tsrd,17,No honking,-1,0.015736,20.991007,21.871949,6.439918
+for_unseen_data/images/017_0016.png,tsrd,17,No honking,-1,0.014574,17.353311,17.663098,5.369419
+for_unseen_data/images/017_0016_j.png,tsrd,17,No honking,-1,0.021893,22.357353,23.377065,8.764504
+for_unseen_data/images/017_0017.png,tsrd,17,No honking,-1,0.020896,20.399946,21.087885,8.063550
+for_unseen_data/images/017_0017_j.png,tsrd,17,No honking,-1,0.018344,20.798409,21.693161,7.280385
+for_unseen_data/images/017_0018.png,tsrd,17,No honking,-1,0.018419,18.744898,19.381019,6.921732
+for_unseen_data/images/017_0018_j.png,tsrd,17,No honking,-1,0.018310,20.557922,21.156587,7.224005
+for_unseen_data/images/017_0019.png,tsrd,17,No honking,-1,0.016586,21.640794,22.953186,6.847040
+for_unseen_data/images/017_0019_j.png,tsrd,17,No honking,-1,0.016125,17.644562,18.228586,5.945106
+for_unseen_data/images/017_0020.png,tsrd,17,No honking,-1,0.017775,20.382925,21.373771,7.011496
+for_unseen_data/images/017_0020_j.png,tsrd,17,No honking,-1,0.010508,14.813985,15.317164,3.528291
+for_unseen_data/images/017_0021.png,tsrd,17,No honking,-1,0.013156,16.628045,17.313842,4.757301
+for_unseen_data/images/017_0021_j.png,tsrd,17,No honking,-1,0.013243,17.154434,18.190063,4.884935
+for_unseen_data/images/017_0022.png,tsrd,17,No honking,-1,0.018572,22.546378,23.940248,7.683752
+for_unseen_data/images/017_0022_j.png,tsrd,17,No honking,-1,0.016116,24.533134,25.701427,7.229745
+for_unseen_data/images/017_0023.png,tsrd,17,No honking,-1,0.009969,12.902961,13.529270,2.989927
+for_unseen_data/images/017_0023_j.png,tsrd,17,No honking,-1,0.012549,15.760690,16.489077,4.391174
+for_unseen_data/images/017_0024.png,tsrd,17,No honking,-1,0.009585,13.722252,14.328792,3.014024
+for_unseen_data/images/017_0024_j.png,tsrd,17,No honking,-1,0.007209,12.920116,13.089339,2.065582
+for_unseen_data/images/017_0025.png,tsrd,17,No honking,-1,0.012145,14.221411,14.868604,3.967668
+for_unseen_data/images/017_0025_j.png,tsrd,17,No honking,-1,0.006775,12.491885,12.744571,1.839680
+for_unseen_data/images/017_0026.png,tsrd,17,No honking,-1,0.009124,13.807404,14.461307,2.875013
+for_unseen_data/images/017_0026_j.png,tsrd,17,No honking,-1,0.018132,14.146013,14.689133,5.965621
+for_unseen_data/images/017_0027.png,tsrd,17,No honking,-1,0.015506,16.520677,17.419114,5.526994
+for_unseen_data/images/017_0027_j.png,tsrd,17,No honking,-1,0.026910,17.176172,17.689257,9.482058
+for_unseen_data/images/017_0028.png,tsrd,17,No honking,-1,0.016801,17.611557,18.443363,6.166119
+for_unseen_data/images/017_0028_j.png,tsrd,17,No honking,-1,0.010664,15.590726,16.596879,3.725912
+for_unseen_data/images/017_0029.png,tsrd,17,No honking,-1,0.018766,17.655877,18.272995,6.834780
+for_unseen_data/images/017_0029_j.png,tsrd,17,No honking,-1,0.011640,16.512995,17.180138,4.226314
+for_unseen_data/images/017_0030.png,tsrd,17,No honking,-1,0.004338,9.425611,9.820435,0.447508
+for_unseen_data/images/017_0030_j.png,tsrd,17,No honking,-1,0.017858,19.112084,19.419998,6.801834
+for_unseen_data/images/017_0031.png,tsrd,17,No honking,-1,0.006024,11.230751,11.591998,1.351551
+for_unseen_data/images/017_0031_j.png,tsrd,17,No honking,-1,0.002893,11.270514,11.287510,0.306751
+for_unseen_data/images/017_0032.png,tsrd,17,No honking,-1,0.006942,11.206988,11.679700,1.655621
+for_unseen_data/images/017_0032_j.png,tsrd,17,No honking,-1,0.016136,16.282676,16.907720,5.694228
+for_unseen_data/images/017_0033.png,tsrd,17,No honking,-1,0.014338,14.866842,15.193945,4.825317
+for_unseen_data/images/017_0035.png,tsrd,17,No honking,-1,0.020924,21.994059,22.590739,8.370944
+for_unseen_data/images/017_0036.png,tsrd,17,No honking,-1,0.021430,23.335434,23.964663,8.791735
+for_unseen_data/images/017_0037.png,tsrd,17,No honking,-1,0.016547,20.843321,21.369132,6.684863
+for_unseen_data/images/017_0038.png,tsrd,17,No honking,-1,0.016891,20.827760,21.558914,6.797563
+for_unseen_data/images/017_0039.png,tsrd,17,No honking,-1,0.018914,18.058908,18.560938,6.959856
+for_unseen_data/images/017_0040.png,tsrd,17,No honking,-1,0.008160,14.556773,14.958717,2.691120
+for_unseen_data/images/017_0041.png,tsrd,17,No honking,-1,0.016610,15.481564,15.708610,5.703775
+for_unseen_data/images/017_0042.png,tsrd,17,No honking,-1,0.012462,13.241888,13.549098,3.891102
+for_unseen_data/images/017_0043.png,tsrd,17,No honking,-1,0.025223,20.905368,21.635841,9.612199
+for_unseen_data/images/017_0044.png,tsrd,17,No honking,-1,0.004452,9.149548,9.409614,0.434215
+for_unseen_data/images/017_0045.png,tsrd,17,No honking,-1,0.002586,6.879104,7.312015,-0.617299
+for_unseen_data/images/017_0046.png,tsrd,17,No honking,-1,0.008444,11.769964,12.095014,2.265632
+for_unseen_data/images/017_0047.png,tsrd,17,No honking,-1,0.010272,13.778160,14.069276,3.255355
+for_unseen_data/images/017_0048.png,tsrd,17,No honking,-1,0.010625,13.162129,13.438011,3.258834
+for_unseen_data/images/017_0049.png,tsrd,17,No honking,-1,0.010304,14.876071,15.334933,3.471339
+for_unseen_data/images/017_0050.png,tsrd,17,No honking,-1,0.011260,14.181659,14.583734,3.662816
+for_unseen_data/images/017_0051.png,tsrd,17,No honking,-1,0.008742,12.429955,12.854536,2.489152
+for_unseen_data/images/017_0052.png,tsrd,17,No honking,-1,0.011334,13.334650,13.920127,3.529356
+for_unseen_data/images/017_0053.png,tsrd,17,No honking,-1,0.012250,15.786447,16.503442,4.295504
+for_unseen_data/images/017_0054.png,tsrd,17,No honking,-1,0.012667,13.572935,14.147015,4.021878
+for_unseen_data/images/017_0055.png,tsrd,17,No honking,-1,0.006603,11.551143,12.183359,1.606025
+for_unseen_data/images/017_0056.png,tsrd,17,No honking,-1,0.008304,12.505087,13.065237,2.355998
+for_unseen_data/images/017_0057.png,tsrd,17,No honking,-1,0.010320,13.713327,14.285706,3.259367
+for_unseen_data/images/017_0058.png,tsrd,17,No honking,-1,0.003568,8.352129,8.967273,-0.011929
+for_unseen_data/images/017_0059.png,tsrd,17,No honking,-1,0.009372,13.386680,13.745097,2.879714
+for_unseen_data/images/017_0060.png,tsrd,17,No honking,-1,0.014208,16.808611,17.441450,5.144598
+for_unseen_data/images/017_0061.png,tsrd,17,No honking,-1,0.014395,17.519094,18.132349,5.340252
+for_unseen_data/images/017_0062.png,tsrd,17,No honking,-1,0.011982,17.330618,18.162914,4.494086
+for_unseen_data/images/017_0063.png,tsrd,17,No honking,-1,0.012979,16.373270,17.185355,4.650192
+for_unseen_data/images/017_0064.png,tsrd,17,No honking,-1,0.001144,5.984592,6.411398,-1.269119
+for_unseen_data/images/023_0001.png,tsrd,23,Turn left or right,-1,0.002568,7.429099,8.703538,-0.520538
+for_unseen_data/images/023_0001_j.png,tsrd,23,Turn left or right,-1,0.005748,12.378743,13.380789,1.473387
+for_unseen_data/images/023_0002.png,tsrd,23,Turn left or right,-1,0.002919,8.161464,8.865184,-0.265679
+for_unseen_data/images/023_0002_j.png,tsrd,23,Turn left or right,-1,0.005252,12.335255,13.313369,1.298568
+for_unseen_data/images/023_0003.png,tsrd,23,Turn left or right,-1,0.016391,24.428505,25.974396,7.302606
+for_unseen_data/images/023_0005.png,tsrd,23,Turn left or right,-1,0.008204,13.027295,13.505148,2.420006
+for_unseen_data/images/023_0006.png,tsrd,23,Turn left or right,-1,0.008037,13.033594,13.485475,2.365060
+for_unseen_data/images/028_0001.png,tsrd,28,Motor vehicles only,-1,0.005764,9.610741,10.711478,0.961348
+for_unseen_data/images/028_0001_j.png,tsrd,28,Motor vehicles only,-1,0.013573,18.540451,20.235752,5.254923
+for_unseen_data/images/028_0002.png,tsrd,28,Motor vehicles only,-1,0.004693,9.327255,10.242038,0.548427
+for_unseen_data/images/028_0002_j.png,tsrd,28,Motor vehicles only,-1,0.012576,17.820467,19.141379,4.785277
+for_unseen_data/images/028_0003.png,tsrd,28,Motor vehicles only,-1,0.007452,10.468956,11.461532,1.689057
+for_unseen_data/images/028_0003_j.png,tsrd,28,Motor vehicles only,-1,0.012474,17.644395,19.108488,4.718085
+for_unseen_data/images/028_0004.png,tsrd,28,Motor vehicles only,-1,0.006491,10.372074,11.313612,1.347985
+for_unseen_data/images/028_0004_j.png,tsrd,28,Motor vehicles only,-1,0.013609,17.797909,19.424120,5.128220
+for_unseen_data/images/028_0005.png,tsrd,28,Motor vehicles only,-1,0.007546,10.498441,11.563972,1.726159
+for_unseen_data/images/028_0005_j.png,tsrd,28,Motor vehicles only,-1,0.010951,16.010533,17.500107,3.900838
+for_unseen_data/images/028_0006.png,tsrd,28,Motor vehicles only,-1,0.006243,10.111250,11.199964,1.215884
+for_unseen_data/images/028_0006_j.png,tsrd,28,Motor vehicles only,-1,0.012580,17.112781,18.450144,4.654335
+for_unseen_data/images/028_0007.png,tsrd,28,Motor vehicles only,-1,0.017798,19.715213,20.186702,6.894412
+for_unseen_data/images/028_0007_j.png,tsrd,28,Motor vehicles only,-1,0.017649,15.736815,17.037042,6.100665
+for_unseen_data/images/028_0008.png,tsrd,28,Motor vehicles only,-1,0.010180,11.768832,11.807791,2.848837
+for_unseen_data/images/028_0008_j.png,tsrd,28,Motor vehicles only,-1,0.004508,10.472788,11.338911,0.700386
+for_unseen_data/images/028_0009.png,tsrd,28,Motor vehicles only,-1,0.005705,9.388509,10.520215,0.899979
+for_unseen_data/images/028_0009_j.png,tsrd,28,Motor vehicles only,-1,0.015818,17.568340,18.905057,5.827684
+for_unseen_data/images/028_0010.png,tsrd,28,Motor vehicles only,-1,0.004307,9.111345,9.963357,0.378344
+for_unseen_data/images/028_0010_j.png,tsrd,28,Motor vehicles only,-1,0.011371,16.647752,17.501077,4.161101
+for_unseen_data/images/028_0011.png,tsrd,28,Motor vehicles only,-1,0.004879,8.997377,9.565861,0.549272
+for_unseen_data/images/028_0011_j.png,tsrd,28,Motor vehicles only,-1,0.002066,8.077259,9.122374,-0.568086
+for_unseen_data/images/028_0012.png,tsrd,28,Motor vehicles only,-1,0.003918,8.909013,9.969183,0.209792
+for_unseen_data/images/028_0012_j.png,tsrd,28,Motor vehicles only,-1,0.002140,8.453002,9.505060,-0.472980
+for_unseen_data/images/028_0013.png,tsrd,28,Motor vehicles only,-1,0.003781,9.032253,10.284312,0.186787
+for_unseen_data/images/028_0013_j.png,tsrd,28,Motor vehicles only,-1,0.004302,11.796595,12.757496,0.878611
+for_unseen_data/images/028_0014.png,tsrd,28,Motor vehicles only,-1,0.003822,9.173974,10.235803,0.227058
+for_unseen_data/images/028_0014_j.png,tsrd,28,Motor vehicles only,-1,0.006332,11.934786,12.962554,1.586664
+for_unseen_data/images/028_0015.png,tsrd,28,Motor vehicles only,-1,0.005284,9.469207,10.515121,0.773578
+for_unseen_data/images/028_0015_j.png,tsrd,28,Motor vehicles only,-1,0.006532,12.167903,13.334833,1.697454
+for_unseen_data/images/028_0016_j.png,tsrd,28,Motor vehicles only,-1,0.008332,12.450433,13.450232,2.355191
+for_unseen_data/images/028_0017.png,tsrd,28,Motor vehicles only,-1,0.007982,10.387647,10.906810,1.851975
+for_unseen_data/images/028_0017_j.png,tsrd,28,Motor vehicles only,-1,0.004238,11.069009,11.983416,0.721097
+for_unseen_data/images/028_0018_j.png,tsrd,28,Motor vehicles only,-1,0.002764,11.422578,12.153735,0.291823
+for_unseen_data/images/028_0019.png,tsrd,28,Motor vehicles only,-1,0.006557,11.298998,12.774588,1.543433
+for_unseen_data/images/028_0019_j.png,tsrd,28,Motor vehicles only,-1,0.003271,11.393974,11.693620,0.456863
+for_unseen_data/images/028_0020.png,tsrd,28,Motor vehicles only,-1,0.004535,9.423839,10.264143,0.513382
+for_unseen_data/images/028_0020_j.png,tsrd,28,Motor vehicles only,-1,0.003564,10.831038,11.066771,0.450103
+for_unseen_data/images/028_0021_j.png,tsrd,28,Motor vehicles only,-1,0.006793,12.437545,12.856466,1.835571
+for_unseen_data/images/028_0022.png,tsrd,28,Motor vehicles only,-1,0.007256,9.565586,10.296955,1.454323
+for_unseen_data/images/028_0022_j.png,tsrd,28,Motor vehicles only,-1,0.008178,12.840737,13.184814,2.376395
+for_unseen_data/images/028_0023.png,tsrd,28,Motor vehicles only,-1,0.006834,9.926942,10.680600,1.380049
+for_unseen_data/images/028_0023_j.png,tsrd,28,Motor vehicles only,-1,0.002085,8.861542,9.683182,-0.415097
+for_unseen_data/images/028_0024.png,tsrd,28,Motor vehicles only,-1,0.006896,9.820893,10.533930,1.381062
+for_unseen_data/images/028_0024_j.png,tsrd,28,Motor vehicles only,-1,0.012346,15.149478,16.560685,4.208700
+for_unseen_data/images/028_0025.png,tsrd,28,Motor vehicles only,-1,0.006363,10.189250,11.001715,1.270793
+for_unseen_data/images/028_0025_j.png,tsrd,28,Motor vehicles only,-1,0.018600,15.788919,17.320557,6.430006
+for_unseen_data/images/028_0026.png,tsrd,28,Motor vehicles only,-1,0.006844,9.446615,10.212878,1.293624
+for_unseen_data/images/028_0026_j.png,tsrd,28,Motor vehicles only,-1,0.005349,13.316893,14.331114,1.514662
+for_unseen_data/images/028_0027.png,tsrd,28,Motor vehicles only,-1,0.007216,10.086530,10.797204,1.538259
+for_unseen_data/images/028_0027_j.png,tsrd,28,Motor vehicles only,-1,0.006873,12.252845,13.882475,1.827931
+for_unseen_data/images/028_0028.png,tsrd,28,Motor vehicles only,-1,0.005394,9.294234,10.353361,0.777839
+for_unseen_data/images/028_0028_j.png,tsrd,28,Motor vehicles only,-1,0.006439,10.874175,12.616628,1.424366
+for_unseen_data/images/028_0029.png,tsrd,28,Motor vehicles only,-1,0.005487,9.627747,10.430791,0.871436
+for_unseen_data/images/028_0029_j.png,tsrd,28,Motor vehicles only,-1,0.033263,19.275506,20.957947,12.009531
+for_unseen_data/images/028_0030.png,tsrd,28,Motor vehicles only,-1,0.005286,9.206162,10.084471,0.725080
+for_unseen_data/images/028_0030_j.png,tsrd,28,Motor vehicles only,-1,0.011567,13.561692,15.250803,3.650100
+for_unseen_data/images/028_0031.png,tsrd,28,Motor vehicles only,-1,0.008062,10.846307,12.265350,1.964597
+for_unseen_data/images/028_0031_j.png,tsrd,28,Motor vehicles only,-1,0.013039,13.584579,14.483219,4.149073
+for_unseen_data/images/028_0032_j.png,tsrd,28,Motor vehicles only,-1,0.006228,10.566817,11.768627,1.296001
+for_unseen_data/images/028_0033_j.png,tsrd,28,Motor vehicles only,-1,0.008353,11.085259,12.308402,2.107060
+for_unseen_data/images/028_0034_j.png,tsrd,28,Motor vehicles only,-1,0.007447,11.632174,12.580246,1.904815
+for_unseen_data/images/028_0035.png,tsrd,28,Motor vehicles only,-1,0.007519,10.312855,11.134820,1.682394
+for_unseen_data/images/028_0035_j.png,tsrd,28,Motor vehicles only,-1,0.016061,17.911302,18.258730,5.973458
+for_unseen_data/images/028_0036.png,tsrd,28,Motor vehicles only,-1,0.007654,10.116668,10.946326,1.691091
+for_unseen_data/images/028_0038.png,tsrd,28,Motor vehicles only,-1,0.006285,9.294336,10.046394,1.077296
+for_unseen_data/images/028_0042.png,tsrd,28,Motor vehicles only,-1,0.006950,10.164922,11.377580,1.463518
+for_unseen_data/images/028_0045.png,tsrd,28,Motor vehicles only,-1,0.012465,16.190237,17.284843,4.443238
+for_unseen_data/images/028_0046.png,tsrd,28,Motor vehicles only,-1,0.012385,17.810807,19.029621,4.719282
+for_unseen_data/images/028_0048.png,tsrd,28,Motor vehicles only,-1,0.012565,18.188278,19.393342,4.850334
+for_unseen_data/images/028_0050.png,tsrd,28,Motor vehicles only,-1,0.006824,9.487086,10.342876,1.294467
+for_unseen_data/images/028_0052.png,tsrd,28,Motor vehicles only,-1,0.007157,9.862988,10.623323,1.476645
+for_unseen_data/images/028_0053.png,tsrd,28,Motor vehicles only,-1,0.006856,9.272116,10.139760,1.265038
+for_unseen_data/images/028_0054.png,tsrd,28,Motor vehicles only,-1,0.007218,9.657348,10.523248,1.458705
+for_unseen_data/images/028_0055.png,tsrd,28,Motor vehicles only,-1,0.006945,9.495878,10.195645,1.336775
+for_unseen_data/images/028_0056.png,tsrd,28,Motor vehicles only,-1,0.007031,9.359277,10.087832,1.340143
+for_unseen_data/images/028_0058.png,tsrd,28,Motor vehicles only,-1,0.006924,9.698897,10.488999,1.367667
+for_unseen_data/images/028_0060.png,tsrd,28,Motor vehicles only,-1,0.005002,9.466685,10.279641,0.678335
+for_unseen_data/images/028_0061.png,tsrd,28,Motor vehicles only,-1,0.004976,8.573331,9.844748,0.502605
+for_unseen_data/images/028_0063.png,tsrd,28,Motor vehicles only,-1,0.005897,9.379208,10.149460,0.962765
+for_unseen_data/images/028_0064.png,tsrd,28,Motor vehicles only,-1,0.005336,9.060087,10.190433,0.714578
+for_unseen_data/images/028_0066.png,tsrd,28,Motor vehicles only,-1,0.005002,9.060388,9.778410,0.602387
+for_unseen_data/images/028_0067.png,tsrd,28,Motor vehicles only,-1,0.004537,8.830408,9.802637,0.403125
+for_unseen_data/images/028_0068.png,tsrd,28,Motor vehicles only,-1,0.005215,9.048175,9.821646,0.671687
+for_unseen_data/images/028_0071.png,tsrd,28,Motor vehicles only,-1,0.008609,10.540230,11.670300,2.091213
+for_unseen_data/images/028_0074.png,tsrd,28,Motor vehicles only,-1,0.007425,10.329485,11.023998,1.653912
+for_unseen_data/images/028_0076.png,tsrd,28,Motor vehicles only,-1,0.007166,10.384615,11.351942,1.577176
+for_unseen_data/images/028_0079.png,tsrd,28,Motor vehicles only,-1,0.007117,9.955859,10.477654,1.480562
+for_unseen_data/images/028_0080.png,tsrd,28,Motor vehicles only,-1,0.007263,10.355654,11.107841,1.604361
+for_unseen_data/images/028_0081.png,tsrd,28,Motor vehicles only,-1,0.007164,9.908880,11.181773,1.487576
+for_unseen_data/images/028_0083.png,tsrd,28,Motor vehicles only,-1,0.007554,10.148720,11.141139,1.663475
+for_unseen_data/images/028_0085.png,tsrd,28,Motor vehicles only,-1,0.007432,10.316926,11.151309,1.653917
+for_unseen_data/images/028_0087.png,tsrd,28,Motor vehicles only,-1,0.006289,10.145896,11.120881,1.237820
+for_unseen_data/images/028_0088.png,tsrd,28,Motor vehicles only,-1,0.006569,10.036857,11.139352,1.311537
+for_unseen_data/images/028_0089.png,tsrd,28,Motor vehicles only,-1,0.007608,10.665163,11.143037,1.778161
+for_unseen_data/images/028_0090.png,tsrd,28,Motor vehicles only,-1,0.007572,10.854129,11.648966,1.801385
+for_unseen_data/images/028_0091.png,tsrd,28,Motor vehicles only,-1,0.007602,10.437321,11.082067,1.733554
+for_unseen_data/images/028_0092.png,tsrd,28,Motor vehicles only,-1,0.007607,10.220085,11.472825,1.694627
+for_unseen_data/images/028_0095.png,tsrd,28,Motor vehicles only,-1,0.004998,9.238287,10.008334,0.634297
+for_unseen_data/images/028_0096.png,tsrd,28,Motor vehicles only,-1,0.005133,9.467122,10.389643,0.722442
+for_unseen_data/images/028_0097.png,tsrd,28,Motor vehicles only,-1,0.006994,11.346813,12.201736,1.699233
+for_unseen_data/images/028_0098.png,tsrd,28,Motor vehicles only,-1,0.007549,11.631047,12.880991,1.938883
+for_unseen_data/images/028_0099.png,tsrd,28,Motor vehicles only,-1,0.012422,14.182404,15.149373,4.053468
+for_unseen_data/images/028_0100.png,tsrd,28,Motor vehicles only,-1,0.012879,13.896133,15.102418,4.153540
+for_unseen_data/images/028_0101.png,tsrd,28,Motor vehicles only,-1,0.013244,14.511796,15.213727,4.391289
+for_unseen_data/images/028_0102.png,tsrd,28,Motor vehicles only,-1,0.008249,13.196609,14.419879,2.466778
+for_unseen_data/images/028_0103.png,tsrd,28,Motor vehicles only,-1,0.008224,12.333856,13.488754,2.297104
+for_unseen_data/images/028_0104.png,tsrd,28,Motor vehicles only,-1,0.008783,13.100681,13.982330,2.628308
+for_unseen_data/images/028_0105.png,tsrd,28,Motor vehicles only,-1,0.008728,12.633028,13.721992,2.522407
+for_unseen_data/images/028_0106.png,tsrd,28,Motor vehicles only,-1,0.006884,11.235792,11.966074,1.641513
+for_unseen_data/images/028_0107.png,tsrd,28,Motor vehicles only,-1,0.007304,11.515517,12.530362,1.834950
+for_unseen_data/images/028_0108.png,tsrd,28,Motor vehicles only,-1,0.006777,11.262210,11.781181,1.610492
+for_unseen_data/images/028_0109.png,tsrd,28,Motor vehicles only,-1,0.007618,11.660209,12.889936,1.967523
+for_unseen_data/images/028_0110.png,tsrd,28,Motor vehicles only,-1,0.006366,11.146963,12.319586,1.450824
+for_unseen_data/images/028_0111.png,tsrd,28,Motor vehicles only,-1,0.006554,11.370316,12.736123,1.555756
+for_unseen_data/images/028_0112.png,tsrd,28,Motor vehicles only,-1,0.004601,9.603007,10.494464,0.569054
+for_unseen_data/images/028_0114.png,tsrd,28,Motor vehicles only,-1,0.017529,14.884457,16.247883,5.901007
+for_unseen_data/images/028_0115.png,tsrd,28,Motor vehicles only,-1,0.018204,15.965145,17.144540,6.329864
+for_unseen_data/images/028_0116.png,tsrd,28,Motor vehicles only,-1,0.016813,14.007523,15.440433,5.496458
+for_unseen_data/images/028_0117.png,tsrd,28,Motor vehicles only,-1,0.018327,15.651510,16.810644,6.312574
+for_unseen_data/images/028_0118.png,tsrd,28,Motor vehicles only,-1,0.019022,15.854971,17.006206,6.584175
+for_unseen_data/images/028_0119.png,tsrd,28,Motor vehicles only,-1,0.007096,9.555281,10.551338,1.398626
+for_unseen_data/images/028_0121.png,tsrd,28,Motor vehicles only,-1,0.007103,9.537468,10.397408,1.397648
+for_unseen_data/images/028_0122.png,tsrd,28,Motor vehicles only,-1,0.007036,9.598093,10.401225,1.386464
+for_unseen_data/images/028_0125.png,tsrd,28,Motor vehicles only,-1,0.006415,9.021006,9.874214,1.069892
+for_unseen_data/images/028_0126.png,tsrd,28,Motor vehicles only,-1,0.006739,9.779565,10.418949,1.320574
+for_unseen_data/images/028_0127.png,tsrd,28,Motor vehicles only,-1,0.006805,8.985606,9.975197,1.194341
+for_unseen_data/images/028_0128.png,tsrd,28,Motor vehicles only,-1,0.006486,8.587763,9.615895,1.012767
+for_unseen_data/images/028_0129.png,tsrd,28,Motor vehicles only,-1,0.006990,9.594295,10.133057,1.370295
+for_unseen_data/images/028_0130.png,tsrd,28,Motor vehicles only,-1,0.006898,9.374186,9.993989,1.298232
+for_unseen_data/images/028_0131.png,tsrd,28,Motor vehicles only,-1,0.007039,9.526577,10.209654,1.374104
+for_unseen_data/images/028_0132.png,tsrd,28,Motor vehicles only,-1,0.006254,8.761454,9.657220,0.967267
+for_unseen_data/images/028_0134.png,tsrd,28,Motor vehicles only,-1,0.006352,9.552399,10.120034,1.148051
+for_unseen_data/images/028_0135.png,tsrd,28,Motor vehicles only,-1,0.006413,9.641576,10.146756,1.185221
+for_unseen_data/images/028_0138.png,tsrd,28,Motor vehicles only,-1,0.006451,9.448923,9.982983,1.161980
+for_unseen_data/images/028_0141.png,tsrd,28,Motor vehicles only,-1,0.005102,8.974469,9.928280,0.619934
+for_unseen_data/images/028_0147.png,tsrd,28,Motor vehicles only,-1,0.004626,9.118621,9.807238,0.486911
+for_unseen_data/images/028_0148.png,tsrd,28,Motor vehicles only,-1,0.004738,9.062969,10.129412,0.514147
+for_unseen_data/images/028_0149.png,tsrd,28,Motor vehicles only,-1,0.005557,9.537850,10.246325,0.878157
+for_unseen_data/images/028_0150.png,tsrd,28,Motor vehicles only,-1,0.005224,9.123415,9.938658,0.688776
+for_unseen_data/images/028_0155.png,tsrd,28,Motor vehicles only,-1,0.008442,10.414956,11.401922,2.011672
+for_unseen_data/images/028_0158.png,tsrd,28,Motor vehicles only,-1,0.007566,10.832195,11.596318,1.795269
+for_unseen_data/images/028_0161.png,tsrd,28,Motor vehicles only,-1,0.007004,10.102750,10.969158,1.470044
+for_unseen_data/images/028_0165.png,tsrd,28,Motor vehicles only,-1,0.007157,10.234892,11.364509,1.546164
+for_unseen_data/images/028_0168.png,tsrd,28,Motor vehicles only,-1,0.007267,10.093235,11.191880,1.556652
+for_unseen_data/images/028_0176.png,tsrd,28,Motor vehicles only,-1,0.006855,10.189201,11.252642,1.436130
+for_unseen_data/images/028_0178.png,tsrd,28,Motor vehicles only,-1,0.007131,10.289759,11.158480,1.547682
+for_unseen_data/images/028_0179.png,tsrd,28,Motor vehicles only,-1,0.007615,10.203857,11.285893,1.694282
+for_unseen_data/images/028_0180.png,tsrd,28,Motor vehicles only,-1,0.006571,10.494266,11.741309,1.397711
+for_unseen_data/images/028_0181.png,tsrd,28,Motor vehicles only,-1,0.007517,10.620089,11.698260,1.739153
+for_unseen_data/images/028_0182.png,tsrd,28,Motor vehicles only,-1,0.007966,12.091775,13.023875,2.165147
+for_unseen_data/images/028_0183.png,tsrd,28,Motor vehicles only,-1,0.007678,10.249686,11.273549,1.724021
+for_unseen_data/images/028_0184.png,tsrd,28,Motor vehicles only,-1,0.007803,10.531083,11.533850,1.818631
+for_unseen_data/images/028_0185.png,tsrd,28,Motor vehicles only,-1,0.006098,9.002756,10.202619,0.959946
+for_unseen_data/images/028_0186.png,tsrd,28,Motor vehicles only,-1,0.005975,9.109966,9.853082,0.938650
+for_unseen_data/images/028_0188.png,tsrd,28,Motor vehicles only,-1,0.004998,9.438025,10.206658,0.671634
+for_unseen_data/images/028_0189.png,tsrd,28,Motor vehicles only,-1,0.007520,12.226299,13.057381,2.040406
+for_unseen_data/images/028_0190.png,tsrd,28,Motor vehicles only,-1,0.007177,11.302747,12.414218,1.752497
+for_unseen_data/images/028_0191.png,tsrd,28,Motor vehicles only,-1,0.012952,15.160201,16.186349,4.414362
+for_unseen_data/images/028_0193.png,tsrd,28,Motor vehicles only,-1,0.013194,14.510141,15.320697,4.374177
+for_unseen_data/images/028_0194.png,tsrd,28,Motor vehicles only,-1,0.013322,14.939599,15.728153,4.497471
+for_unseen_data/images/028_0195.png,tsrd,28,Motor vehicles only,-1,0.008225,13.164055,13.992856,2.452627
+for_unseen_data/images/028_0196.png,tsrd,28,Motor vehicles only,-1,0.008294,11.793516,13.270495,2.219625
+for_unseen_data/images/028_0198.png,tsrd,28,Motor vehicles only,-1,0.009045,13.026995,14.072096,2.702584
+for_unseen_data/images/028_0199.png,tsrd,28,Motor vehicles only,-1,0.010304,13.884249,14.851884,3.285940
+for_unseen_data/images/028_0200.png,tsrd,28,Motor vehicles only,-1,0.010139,14.118682,14.990431,3.274310
+for_unseen_data/images/028_0201.png,tsrd,28,Motor vehicles only,-1,0.006743,11.333538,11.861893,1.612398
+for_unseen_data/images/028_0202.png,tsrd,28,Motor vehicles only,-1,0.007114,11.531974,12.555500,1.774173
+for_unseen_data/images/028_0203.png,tsrd,28,Motor vehicles only,-1,0.007219,11.416983,12.347934,1.787966
+for_unseen_data/images/028_0204.png,tsrd,28,Motor vehicles only,-1,0.017544,15.335825,16.622758,5.990421
+for_unseen_data/images/028_0205.png,tsrd,28,Motor vehicles only,-1,0.017861,16.181619,17.179338,6.255058
+for_unseen_data/images/028_0207.png,tsrd,28,Motor vehicles only,-1,0.016262,13.928684,15.255252,5.296547
+for_unseen_data/images/028_0208.png,tsrd,28,Motor vehicles only,-1,0.019845,16.284270,17.530298,6.941008
+for_unseen_data/images/028_0210.png,tsrd,28,Motor vehicles only,-1,0.006134,10.021796,11.002468,1.162531
+for_unseen_data/images/028_0211.png,tsrd,28,Motor vehicles only,-1,0.007312,11.510044,12.720516,1.836616
+for_unseen_data/images/028_0213.png,tsrd,28,Motor vehicles only,-1,0.007203,10.410296,11.681573,1.594411
+for_unseen_data/images/028_0214.png,tsrd,28,Motor vehicles only,-1,0.006547,10.333760,11.568485,1.359643
+for_unseen_data/images/028_0215.png,tsrd,28,Motor vehicles only,-1,0.010796,12.509469,12.929524,3.194301
+for_unseen_data/images/028_0216.png,tsrd,28,Motor vehicles only,-1,0.010146,13.184360,14.455381,3.102012
+for_unseen_data/images/028_0217.png,tsrd,28,Motor vehicles only,-1,0.009853,13.496024,14.264512,3.061802
+for_unseen_data/images/028_0219.png,tsrd,28,Motor vehicles only,-1,0.007310,10.039669,11.001127,1.561090
+for_unseen_data/images/028_0221.png,tsrd,28,Motor vehicles only,-1,0.006499,8.949925,9.968208,1.084834
+for_unseen_data/images/028_0222.png,tsrd,28,Motor vehicles only,-1,0.012910,14.627854,15.212018,4.300737
+for_unseen_data/images/029_0001.png,tsrd,29,Honk,-1,0.002940,7.127899,8.587049,-0.451823
+for_unseen_data/images/029_0001_j.png,tsrd,29,Honk,-1,0.003185,7.312294,8.673452,-0.335018
+for_unseen_data/images/029_0002.png,tsrd,29,Honk,-1,0.003890,7.660171,9.102823,-0.033061
+for_unseen_data/images/029_0002_j.png,tsrd,29,Honk,-1,0.003871,7.822305,9.170849,-0.009139
+for_unseen_data/images/029_0003.png,tsrd,29,Honk,-1,0.004554,8.245278,10.019695,0.299462
+for_unseen_data/images/029_0003_j.png,tsrd,29,Honk,-1,0.004759,8.718114,10.258250,0.456742
+for_unseen_data/images/029_0004.png,tsrd,29,Honk,-1,0.006430,8.782588,10.474942,1.030366
+for_unseen_data/images/029_0004_j.png,tsrd,29,Honk,-1,0.006373,9.287409,10.937599,1.105575
+for_unseen_data/images/029_0005.png,tsrd,29,Honk,-1,0.002862,7.825600,9.122914,-0.347617
+for_unseen_data/images/029_0005_j.png,tsrd,29,Honk,-1,0.003073,8.037410,9.227199,-0.237113
+for_unseen_data/images/029_0006.png,tsrd,29,Honk,-1,0.002977,7.857762,9.026305,-0.302957
+for_unseen_data/images/029_0006_j.png,tsrd,29,Honk,-1,0.002986,7.932284,9.013182,-0.286002
+for_unseen_data/images/029_0007.png,tsrd,29,Honk,-1,0.012590,14.792084,15.623114,4.223894
+for_unseen_data/images/029_0007_j.png,tsrd,29,Honk,-1,0.000803,5.067556,6.090110,-1.555139
+for_unseen_data/images/029_0008.png,tsrd,29,Honk,-1,0.005733,10.280767,11.346834,1.076176
+for_unseen_data/images/029_0008_j.png,tsrd,29,Honk,-1,0.004278,8.656631,9.734758,0.283600
+for_unseen_data/images/029_0009.png,tsrd,29,Honk,-1,0.004533,8.622682,9.822814,0.362951
+for_unseen_data/images/029_0009_j.png,tsrd,29,Honk,-1,0.002786,7.439259,8.625310,-0.445376
+for_unseen_data/images/029_0010.png,tsrd,29,Honk,-1,0.002593,7.508135,8.439777,-0.497363
+for_unseen_data/images/029_0010_j.png,tsrd,29,Honk,-1,0.011406,12.168511,13.296354,3.335569
+for_unseen_data/images/029_0011.png,tsrd,29,Honk,-1,0.012184,12.553726,13.792241,3.669039
+for_unseen_data/images/029_0011_j.png,tsrd,29,Honk,-1,0.015309,14.432031,15.708813,5.070362
+for_unseen_data/images/029_0012.png,tsrd,29,Honk,-1,0.008083,11.324153,12.399411,2.060977
+for_unseen_data/images/029_0012_j.png,tsrd,29,Honk,-1,0.001766,5.534361,6.392913,-1.144245
+for_unseen_data/images/029_0013.png,tsrd,29,Honk,-1,0.000738,5.152773,6.207725,-1.561054
+for_unseen_data/images/029_0013_j.png,tsrd,29,Honk,-1,0.002167,5.601336,6.594959,-0.996962
+for_unseen_data/images/029_0014.png,tsrd,29,Honk,-1,0.004156,8.957155,10.087999,0.298775
+for_unseen_data/images/029_0014_j.png,tsrd,29,Honk,-1,0.003139,7.415372,8.535637,-0.331209
+for_unseen_data/images/029_0015.png,tsrd,29,Honk,-1,0.002648,7.162401,8.493348,-0.543506
+for_unseen_data/images/029_0016.png,tsrd,29,Honk,-1,0.010390,12.551871,13.588750,3.065783
+for_unseen_data/images/029_0017.png,tsrd,29,Honk,-1,0.014239,13.978671,15.010965,4.626023
+for_unseen_data/images/029_0018.png,tsrd,29,Honk,-1,0.001791,5.638192,6.509459,-1.116434
+for_unseen_data/images/029_0019.png,tsrd,29,Honk,-1,0.002660,6.587609,7.301539,-0.646918
+for_unseen_data/images/029_0020.png,tsrd,29,Honk,-1,0.002347,5.664211,6.668742,-0.924716
+for_unseen_data/images/029_0021.png,tsrd,29,Honk,-1,0.002997,7.319818,8.654647,-0.396792
+for_unseen_data/images/030_0001.png,tsrd,30,Bicycle lane,-1,0.016725,15.973329,17.384106,5.834348
+for_unseen_data/images/030_0001_j.png,tsrd,30,Bicycle lane,-1,0.016586,17.390001,18.216139,6.052449
+for_unseen_data/images/030_0002.png,tsrd,30,Bicycle lane,-1,0.017278,15.747753,17.150891,5.978028
+for_unseen_data/images/030_0002_j.png,tsrd,30,Bicycle lane,-1,0.011536,12.491772,13.898298,3.439685
+for_unseen_data/images/030_0003.png,tsrd,30,Bicycle lane,-1,0.013295,15.396733,16.632004,4.573848
+for_unseen_data/images/030_0003_j.png,tsrd,30,Bicycle lane,-1,0.009105,11.373745,12.690984,2.413710
+for_unseen_data/images/030_0004.png,tsrd,30,Bicycle lane,-1,0.015867,14.570466,15.886485,5.283766
+for_unseen_data/images/030_0004_j.png,tsrd,30,Bicycle lane,-1,0.006500,11.126942,12.524082,1.492115
+for_unseen_data/images/030_0005_j.png,tsrd,30,Bicycle lane,-1,0.008250,11.456937,12.475346,2.141922
+for_unseen_data/images/030_0006.png,tsrd,30,Bicycle lane,-1,0.005644,8.838047,9.503190,0.776582
+for_unseen_data/images/030_0006_j.png,tsrd,30,Bicycle lane,-1,0.008025,13.117689,14.196741,2.376747
+for_unseen_data/images/030_0007_j.png,tsrd,30,Bicycle lane,-1,0.013285,15.765576,16.880148,4.639434
+for_unseen_data/images/030_0008.png,tsrd,30,Bicycle lane,-1,0.005557,8.722227,9.370238,0.725694
+for_unseen_data/images/030_0008_j.png,tsrd,30,Bicycle lane,-1,0.003768,10.743901,12.155151,0.502373
+for_unseen_data/images/030_0009.png,tsrd,30,Bicycle lane,-1,0.005665,8.711202,9.502111,0.759929
+for_unseen_data/images/030_0009_j.png,tsrd,30,Bicycle lane,-1,0.004011,10.231640,11.305896,0.488282
+for_unseen_data/images/030_0010.png,tsrd,30,Bicycle lane,-1,0.005532,8.647844,9.511909,0.703388
+for_unseen_data/images/030_0010_j.png,tsrd,30,Bicycle lane,-1,0.004117,10.241318,11.175119,0.525714
+for_unseen_data/images/030_0011_j.png,tsrd,30,Bicycle lane,-1,0.001335,7.259260,8.756086,-0.966660
+for_unseen_data/images/030_0012.png,tsrd,30,Bicycle lane,-1,0.003682,7.994623,9.032277,-0.040445
+for_unseen_data/images/030_0012_j.png,tsrd,30,Bicycle lane,-1,0.003921,11.863912,12.740946,0.763152
+for_unseen_data/images/030_0013_j.png,tsrd,30,Bicycle lane,-1,0.005540,12.607507,13.819103,1.446247
+for_unseen_data/images/030_0014_j.png,tsrd,30,Bicycle lane,-1,0.007162,10.570316,11.789056,1.610544
+for_unseen_data/images/030_0015_j.png,tsrd,30,Bicycle lane,-1,0.013740,11.630119,12.916042,4.019315
+for_unseen_data/images/030_0016_j.png,tsrd,30,Bicycle lane,-1,0.020710,17.595749,18.940402,7.476859
+for_unseen_data/images/030_0017_j.png,tsrd,30,Bicycle lane,-1,0.028497,17.591187,18.915006,10.092978
+for_unseen_data/images/030_0018_j.png,tsrd,30,Bicycle lane,-1,0.008180,10.890268,11.998276,2.012471
+for_unseen_data/images/030_0019.png,tsrd,30,Bicycle lane,-1,0.006534,9.267518,9.869842,1.155964
+for_unseen_data/images/030_0022.png,tsrd,30,Bicycle lane,-1,0.006079,9.232137,9.924453,0.996438
+for_unseen_data/images/030_0023.png,tsrd,30,Bicycle lane,-1,0.005999,9.641629,10.190349,1.046098
+for_unseen_data/images/030_0025.png,tsrd,30,Bicycle lane,-1,0.013539,10.664212,12.083080,3.771210
+for_unseen_data/images/030_0026.png,tsrd,30,Bicycle lane,-1,0.013546,10.637844,11.912432,3.768634
+for_unseen_data/images/030_0027.png,tsrd,30,Bicycle lane,-1,0.011297,10.240413,11.798290,2.938523
+for_unseen_data/images/030_0028.png,tsrd,30,Bicycle lane,-1,0.011512,10.638921,12.030834,3.085270
+for_unseen_data/images/030_0029.png,tsrd,30,Bicycle lane,-1,0.014510,10.801142,12.256735,4.123129
+for_unseen_data/images/030_0030.png,tsrd,30,Bicycle lane,-1,0.014783,10.884475,12.208097,4.230454
+for_unseen_data/images/030_0031.png,tsrd,30,Bicycle lane,-1,0.007009,9.321352,10.918365,1.325660
+for_unseen_data/images/030_0032.png,tsrd,30,Bicycle lane,-1,0.007359,9.738141,11.113580,1.521193
+for_unseen_data/images/030_0037.png,tsrd,30,Bicycle lane,-1,0.005713,8.653262,9.347322,0.765229
+for_unseen_data/images/030_0039.png,tsrd,30,Bicycle lane,-1,0.003756,8.176581,9.183441,0.018437
+for_unseen_data/images/030_0040.png,tsrd,30,Bicycle lane,-1,0.003791,8.060304,9.114797,0.008464
+for_unseen_data/images/030_0042.png,tsrd,30,Bicycle lane,-1,0.005760,8.902376,9.797478,0.827591
+for_unseen_data/images/030_0053.png,tsrd,30,Bicycle lane,-1,0.013054,10.578884,12.097304,3.592266
+for_unseen_data/images/030_0054.png,tsrd,30,Bicycle lane,-1,0.013399,10.831192,12.289594,3.755374
+for_unseen_data/images/030_0055.png,tsrd,30,Bicycle lane,-1,0.011875,10.935395,12.308550,3.262682
+for_unseen_data/images/030_0056.png,tsrd,30,Bicycle lane,-1,0.011964,10.781248,12.194089,3.263778
+for_unseen_data/images/030_0057.png,tsrd,30,Bicycle lane,-1,0.015143,11.071951,12.249261,4.386483
+for_unseen_data/images/030_0058.png,tsrd,30,Bicycle lane,-1,0.015173,11.127247,12.338872,4.406901
+for_unseen_data/images/030_0060.png,tsrd,30,Bicycle lane,-1,0.007266,9.340961,10.869099,1.415695
+for_unseen_data/images/030_0061.png,tsrd,30,Bicycle lane,-1,0.013810,11.844300,12.306946,4.082876
+for_unseen_data/images/030_0062.png,tsrd,30,Bicycle lane,-1,0.014538,11.996043,12.529822,4.355899
+for_unseen_data/images/030_0063.png,tsrd,30,Bicycle lane,-1,0.004347,7.416346,8.709254,0.074945
+for_unseen_data/images/030_0064.png,tsrd,30,Bicycle lane,-1,0.009323,10.954781,12.058963,2.408657
+for_unseen_data/images/030_0065.png,tsrd,30,Bicycle lane,-1,0.007848,10.941202,11.946040,1.910417
+for_unseen_data/images/030_0066.png,tsrd,30,Bicycle lane,-1,0.009386,10.835788,11.829764,2.407586
+for_unseen_data/images/030_0067.png,tsrd,30,Bicycle lane,-1,0.009538,10.967028,12.034453,2.483201
+for_unseen_data/images/030_0068.png,tsrd,30,Bicycle lane,-1,0.017083,13.712823,13.566176,5.532110
+for_unseen_data/images/030_0069.png,tsrd,30,Bicycle lane,-1,0.017689,13.335767,13.405761,5.665285
+for_unseen_data/images/030_0070.png,tsrd,30,Bicycle lane,-1,0.011034,11.503628,12.495876,3.086266
+for_unseen_data/images/030_0071.png,tsrd,30,Bicycle lane,-1,0.010099,10.594433,11.685678,2.602088
+for_unseen_data/images/030_0072.png,tsrd,30,Bicycle lane,-1,0.013173,10.920317,11.872339,3.696082
+for_unseen_data/images/030_0073.png,tsrd,30,Bicycle lane,-1,0.018999,13.616509,14.921760,6.158015
+for_unseen_data/images/030_0074.png,tsrd,30,Bicycle lane,-1,0.018040,13.450356,14.730035,5.804666
+for_unseen_data/images/031_0001.png,tsrd,31,U-turn,-1,0.010727,13.506755,14.304686,3.357533
+for_unseen_data/images/031_0001_j.png,tsrd,31,U-turn,-1,0.018028,22.936264,24.102415,7.573811
+for_unseen_data/images/031_0002.png,tsrd,31,U-turn,-1,0.008232,11.141739,12.161489,2.076953
+for_unseen_data/images/031_0002_j.png,tsrd,31,U-turn,-1,0.004593,8.793153,9.956341,0.414981
+for_unseen_data/images/031_0003.png,tsrd,31,U-turn,-1,0.007781,11.065525,12.136384,1.911139
+for_unseen_data/images/031_0003_j.png,tsrd,31,U-turn,-1,0.021150,21.249084,22.547936,8.307639
+for_unseen_data/images/031_0004.png,tsrd,31,U-turn,-1,0.009707,11.745259,13.158745,2.685470
+for_unseen_data/images/031_0004_j.png,tsrd,31,U-turn,-1,0.007910,12.648349,13.669958,2.250366
+for_unseen_data/images/031_0005.png,tsrd,31,U-turn,-1,0.010320,11.627857,12.640795,2.869535
+for_unseen_data/images/031_0005_j.png,tsrd,31,U-turn,-1,0.013639,24.170565,25.149281,6.329527
+for_unseen_data/images/031_0006.png,tsrd,31,U-turn,-1,0.009028,11.401657,12.271351,2.393050
+for_unseen_data/images/031_0006_j.png,tsrd,31,U-turn,-1,0.006685,14.228959,15.305982,2.134141
+for_unseen_data/images/031_0007.png,tsrd,31,U-turn,-1,0.010772,11.828028,12.913588,3.058856
+for_unseen_data/images/031_0007_j.png,tsrd,31,U-turn,-1,0.001724,9.495502,10.482590,-0.417913
+for_unseen_data/images/031_0008.png,tsrd,31,U-turn,-1,0.013733,14.517489,15.397488,4.556692
+for_unseen_data/images/031_0008_j.png,tsrd,31,U-turn,-1,0.011189,16.628007,17.486808,4.096245
+for_unseen_data/images/031_0009.png,tsrd,31,U-turn,-1,0.013853,13.431511,14.205299,4.394021
+for_unseen_data/images/031_0009_j.png,tsrd,31,U-turn,-1,0.002476,10.791689,11.937920,0.077104
+for_unseen_data/images/031_0010.png,tsrd,31,U-turn,-1,0.006260,11.743615,12.460641,1.526732
+for_unseen_data/images/031_0010_j.png,tsrd,31,U-turn,-1,0.003270,11.999349,13.332203,0.569688
+for_unseen_data/images/031_0011.png,tsrd,31,U-turn,-1,0.006463,12.637780,13.414358,1.762098
+for_unseen_data/images/031_0012.png,tsrd,31,U-turn,-1,0.008290,13.224250,13.850664,2.485724
+for_unseen_data/images/031_0013.png,tsrd,31,U-turn,-1,0.007963,12.636462,13.341538,2.265956
+for_unseen_data/images/031_0014.png,tsrd,31,U-turn,-1,0.007679,11.426133,12.496936,1.944268
+for_unseen_data/images/031_0015.png,tsrd,31,U-turn,-1,0.006779,11.605850,12.385364,1.675400
+for_unseen_data/images/031_0016.png,tsrd,31,U-turn,-1,0.006886,11.606442,12.628932,1.711470
+for_unseen_data/images/031_0017.png,tsrd,31,U-turn,-1,0.006106,11.482642,12.366206,1.426194
+for_unseen_data/images/031_0018.png,tsrd,31,U-turn,-1,0.006663,10.447776,11.294135,1.419939
+for_unseen_data/images/031_0019.png,tsrd,31,U-turn,-1,0.007277,11.102660,11.906362,1.748702
+for_unseen_data/images/031_0020.png,tsrd,31,U-turn,-1,0.005899,11.765941,12.553552,1.409584
+for_unseen_data/images/032_0001.png,tsrd,32,Detour left or right (warning),-1,0.010250,12.823911,13.863218,3.069586
+for_unseen_data/images/032_0001_j.png,tsrd,32,Detour left or right (warning),-1,0.008295,16.818849,17.144339,3.159334
+for_unseen_data/images/032_0002.png,tsrd,32,Detour left or right (warning),-1,0.009729,12.989601,14.073454,2.925465
+for_unseen_data/images/032_0002_j.png,tsrd,32,Detour left or right (warning),-1,0.012967,19.944444,20.581162,5.313710
+for_unseen_data/images/032_0003.png,tsrd,32,Detour left or right (warning),-1,0.009139,12.417704,13.440782,2.620281
+for_unseen_data/images/032_0003_j.png,tsrd,32,Detour left or right (warning),-1,0.008911,14.242068,15.231161,2.884681
+for_unseen_data/images/032_0004.png,tsrd,32,Detour left or right (warning),-1,0.008970,12.250979,13.235975,2.532320
+for_unseen_data/images/032_0004_j.png,tsrd,32,Detour left or right (warning),-1,0.009062,13.881075,14.812870,2.867948
+for_unseen_data/images/040_0001.png,tsrd,40,Steep descent,-1,0.002800,7.514030,8.349249,-0.426695
+for_unseen_data/images/040_0001_j.png,tsrd,40,Steep descent,-1,0.013246,17.041679,17.814402,4.864867
+for_unseen_data/images/040_0002.png,tsrd,40,Steep descent,-1,0.004267,9.298312,10.344029,0.399851
+for_unseen_data/images/040_0002_j.png,tsrd,40,Steep descent,-1,0.013278,17.910254,18.685436,5.037982
+for_unseen_data/images/040_0003.png,tsrd,40,Steep descent,-1,0.004701,8.369389,9.070696,0.372064
+for_unseen_data/images/040_0003_j.png,tsrd,40,Steep descent,-1,0.007345,14.871858,15.511288,2.476122
+for_unseen_data/images/040_0004.png,tsrd,40,Steep descent,-1,0.007805,9.147752,9.652402,1.560720
+for_unseen_data/images/040_0004_j.png,tsrd,40,Steep descent,-1,0.009512,13.877570,14.504636,3.018524
+for_unseen_data/images/040_0005.png,tsrd,40,Steep descent,-1,0.005362,7.951267,8.450093,0.516047
+for_unseen_data/images/040_0005_j.png,tsrd,40,Steep descent,-1,0.007838,18.765004,19.447621,3.369541
+for_unseen_data/images/040_0006.png,tsrd,40,Steep descent,-1,0.005160,8.214415,8.665087,0.497350
+for_unseen_data/images/040_0006_j.png,tsrd,40,Steep descent,-1,0.007161,16.584848,16.754998,2.734490
+for_unseen_data/images/040_0007.png,tsrd,40,Steep descent,-1,0.021686,15.543336,16.349449,7.421210
+for_unseen_data/images/040_0008.png,tsrd,40,Steep descent,-1,0.015884,13.791588,14.455458,5.143886
+for_unseen_data/images/040_0009.png,tsrd,40,Steep descent,-1,0.005669,8.370137,8.743651,0.697519
+for_unseen_data/images/040_0010.png,tsrd,40,Steep descent,-1,0.005352,8.578958,8.910251,0.630019
+for_unseen_data/images/040_0011.png,tsrd,40,Steep descent,-1,0.011398,10.206169,10.308588,2.966065
+for_unseen_data/images/040_0012.png,tsrd,40,Steep descent,-1,0.011438,12.150998,12.562697,3.343050
+for_unseen_data/images/040_0013.png,tsrd,40,Steep descent,-1,0.018621,13.604547,14.016344,6.028744
+for_unseen_data/images/040_0014.png,tsrd,40,Steep descent,-1,0.005352,9.930478,10.747089,0.882655
+for_unseen_data/images/041_0001.png,tsrd,41,Steep ascent,-1,0.002630,9.179421,9.912632,-0.172519
+for_unseen_data/images/041_0001_j.png,tsrd,41,Steep ascent,-1,0.003959,12.171280,12.825726,0.833378
+for_unseen_data/images/041_0002.png,tsrd,41,Steep ascent,-1,0.001412,6.371040,7.382486,-1.106815
+for_unseen_data/images/041_0002_j.png,tsrd,41,Steep ascent,-1,0.009360,14.847053,15.082291,3.148665
+for_unseen_data/images/041_0003.png,tsrd,41,Steep ascent,-1,0.006289,10.246159,10.532166,1.256562
+for_unseen_data/images/041_0003_j.png,tsrd,41,Steep ascent,-1,0.009129,13.907447,14.146746,2.895395
+for_unseen_data/images/041_0004.png,tsrd,41,Steep ascent,-1,0.006408,9.326170,9.821692,1.124583
+for_unseen_data/images/041_0004_j.png,tsrd,41,Steep ascent,-1,0.009758,14.270916,14.513858,3.174725
+for_unseen_data/images/041_0005.png,tsrd,41,Steep ascent,-1,0.010290,10.386066,10.686560,2.627328
+for_unseen_data/images/041_0005_j.png,tsrd,41,Steep ascent,-1,0.015320,18.601171,19.265097,5.853386
+for_unseen_data/images/041_0006.png,tsrd,41,Steep ascent,-1,0.005835,10.904986,11.295660,1.227139
+for_unseen_data/images/041_0007.png,tsrd,41,Steep ascent,-1,0.004382,8.629282,9.147356,0.313439
+for_unseen_data/images/041_0008.png,tsrd,41,Steep ascent,-1,0.007017,9.419647,10.034078,1.346722
+for_unseen_data/images/042_0001.png,tsrd,42,Slow down,-1,0.002228,7.425507,8.257119,-0.635473
+for_unseen_data/images/042_0001_j.png,tsrd,42,Slow down,-1,0.027703,21.191891,21.691100,10.499210
+for_unseen_data/images/042_0002.png,tsrd,42,Slow down,-1,0.019650,14.927562,15.601088,6.621868
+for_unseen_data/images/042_0002_j.png,tsrd,42,Slow down,-1,0.028807,21.446762,22.028079,10.917873
+for_unseen_data/images/042_0003.png,tsrd,42,Slow down,-1,0.017521,14.376522,15.080279,5.803372
+for_unseen_data/images/042_0003_j.png,tsrd,42,Slow down,-1,0.019320,17.489881,18.002390,6.989933
+for_unseen_data/images/042_0004.png,tsrd,42,Slow down,-1,0.017878,15.369990,15.706901,6.109055
+for_unseen_data/images/042_0004_j.png,tsrd,42,Slow down,-1,0.024507,18.664552,19.037459,8.952703
+for_unseen_data/images/042_0005.png,tsrd,42,Slow down,-1,0.016626,14.068196,14.617892,5.444955
+for_unseen_data/images/042_0005_j.png,tsrd,42,Slow down,-1,0.022746,17.766555,17.950084,8.193025
+for_unseen_data/images/042_0006.png,tsrd,42,Slow down,-1,0.015567,14.682768,15.002225,5.203938
+for_unseen_data/images/042_0006_j.png,tsrd,42,Slow down,-1,0.016385,18.962076,19.385113,6.278764
+for_unseen_data/images/042_0007.png,tsrd,42,Slow down,-1,0.014147,14.043560,14.426452,4.607234
+for_unseen_data/images/042_0007_j.png,tsrd,42,Slow down,-1,0.012192,20.519216,20.997628,5.160697
+for_unseen_data/images/042_0008.png,tsrd,42,Slow down,-1,0.016642,14.503570,14.988050,5.531715
+for_unseen_data/images/042_0008_j.png,tsrd,42,Slow down,-1,0.007336,10.424843,10.720301,1.641827
+for_unseen_data/images/042_0009.png,tsrd,42,Slow down,-1,0.018613,15.491601,15.945414,6.378798
+for_unseen_data/images/042_0009_j.png,tsrd,42,Slow down,-1,0.011590,15.134588,15.740831,3.951848
+for_unseen_data/images/042_0010_j.png,tsrd,42,Slow down,-1,0.011053,14.216068,14.640433,3.599682
+for_unseen_data/images/042_0011_j.png,tsrd,42,Slow down,-1,0.012546,19.945984,20.393975,5.172513
+for_unseen_data/images/042_0012_j.png,tsrd,42,Slow down,-1,0.004832,11.608559,12.253637,1.021579
+for_unseen_data/images/042_0013_j.png,tsrd,42,Slow down,-1,0.008728,18.117703,18.296035,3.547644
+for_unseen_data/images/042_0014_j.png,tsrd,42,Slow down,-1,0.012757,14.975288,15.480603,4.314263
+for_unseen_data/images/042_0015_j.png,tsrd,42,Slow down,-1,0.013129,15.087539,15.610538,4.460264
+for_unseen_data/images/042_0016_j.png,tsrd,42,Slow down,-1,0.012969,18.722764,19.072249,5.086017
+for_unseen_data/images/043_0001.png,tsrd,43,Side road on the right,-1,0.014448,12.780856,13.777560,4.472356
+for_unseen_data/images/043_0001_j.png,tsrd,43,Side road on the right,-1,0.011950,22.075412,22.674360,5.370264
+for_unseen_data/images/043_0002.png,tsrd,43,Side road on the right,-1,0.012952,13.063385,14.191474,4.022409
+for_unseen_data/images/043_0003.png,tsrd,43,Side road on the right,-1,0.014044,12.676153,13.713820,4.317012
+for_unseen_data/images/043_0004.png,tsrd,43,Side road on the right,-1,0.001809,5.822084,6.822851,-1.076011
+for_unseen_data/images/043_0004_j.png,tsrd,43,Side road on the right,-1,0.011825,21.440686,22.134005,5.209608
+for_unseen_data/images/043_0005.png,tsrd,43,Side road on the right,-1,0.006345,8.804395,9.818982,1.005876
+for_unseen_data/images/043_0005_j.png,tsrd,43,Side road on the right,-1,0.016276,15.057921,16.212859,5.512338
+for_unseen_data/images/043_0006.png,tsrd,43,Side road on the right,-1,0.005807,8.982718,10.017771,0.858404
+for_unseen_data/images/043_0006_j.png,tsrd,43,Side road on the right,-1,0.014827,15.710232,16.886184,5.147308
+for_unseen_data/images/043_0007.png,tsrd,43,Side road on the right,-1,0.007787,10.253377,11.224492,1.761343
+for_unseen_data/images/043_0007_j.png,tsrd,43,Side road on the right,-1,0.007844,15.847278,16.239159,2.826153
+for_unseen_data/images/043_0008.png,tsrd,43,Side road on the right,-1,0.009404,11.634578,12.450418,2.562952
+for_unseen_data/images/043_0008_j.png,tsrd,43,Side road on the right,-1,0.003388,11.481307,12.316977,0.512508
+for_unseen_data/images/043_0009.png,tsrd,43,Side road on the right,-1,0.012926,14.439327,14.970542,4.270873
+for_unseen_data/images/043_0009_j.png,tsrd,43,Side road on the right,-1,0.004825,11.599821,12.245185,1.017593
+for_unseen_data/images/043_0010.png,tsrd,43,Side road on the right,-1,0.008735,12.208872,12.439213,2.445473
+for_unseen_data/images/043_0010_j.png,tsrd,43,Side road on the right,-1,0.007718,12.623421,13.383952,2.181181
+for_unseen_data/images/043_0011.png,tsrd,43,Side road on the right,-1,0.005457,10.063188,11.055459,0.942750
+for_unseen_data/images/043_0011_j.png,tsrd,43,Side road on the right,-1,0.007777,12.552806,13.262255,2.187809
+for_unseen_data/images/043_0012.png,tsrd,43,Side road on the right,-1,0.001152,5.604606,6.375869,-1.337461
+for_unseen_data/images/043_0012_j.png,tsrd,43,Side road on the right,-1,0.007288,13.226628,14.039419,2.149427
+for_unseen_data/images/043_0013.png,tsrd,43,Side road on the right,-1,0.000619,4.985558,5.684574,-1.632303
+for_unseen_data/images/043_0013_j.png,tsrd,43,Side road on the right,-1,0.019622,20.591062,20.743171,7.671122
+for_unseen_data/images/043_0014.png,tsrd,43,Side road on the right,-1,0.001486,6.017721,6.790271,-1.147991
+for_unseen_data/images/043_0014_j.png,tsrd,43,Side road on the right,-1,0.029075,23.720017,24.667109,11.432874
+for_unseen_data/images/043_0015.png,tsrd,43,Side road on the right,-1,0.000812,5.162840,5.820417,-1.534303
+for_unseen_data/images/043_0015_j.png,tsrd,43,Side road on the right,-1,0.028162,24.205725,25.232510,11.216835
+for_unseen_data/images/043_0016.png,tsrd,43,Side road on the right,-1,0.003966,8.836945,9.463834,0.212452
+for_unseen_data/images/043_0016_j.png,tsrd,43,Side road on the right,-1,0.013352,16.416517,17.157118,4.783630
+for_unseen_data/images/043_0017.png,tsrd,43,Side road on the right,-1,0.001944,6.685130,7.538884,-0.869314
+for_unseen_data/images/043_0017_j.png,tsrd,43,Side road on the right,-1,0.016617,15.711465,16.586074,5.749103
+for_unseen_data/images/043_0018.png,tsrd,43,Side road on the right,-1,0.002392,6.768348,7.489311,-0.703199
+for_unseen_data/images/043_0018_j.png,tsrd,43,Side road on the right,-1,0.018157,22.210179,22.839195,7.481438
+for_unseen_data/images/043_0019.png,tsrd,43,Side road on the right,-1,0.010486,12.312346,13.006129,3.053272
+for_unseen_data/images/043_0019_j.png,tsrd,43,Side road on the right,-1,0.017226,19.876612,20.374017,6.732350
+for_unseen_data/images/043_0020.png,tsrd,43,Side road on the right,-1,0.010853,12.345435,12.968553,3.182795
+for_unseen_data/images/043_0020_j.png,tsrd,43,Side road on the right,-1,0.012226,17.933897,18.217019,4.688856
+for_unseen_data/images/043_0021.png,tsrd,43,Side road on the right,-1,0.008138,11.883309,12.180465,2.183983
+for_unseen_data/images/043_0021_j.png,tsrd,43,Side road on the right,-1,0.012747,16.427741,16.644386,4.582406
+for_unseen_data/images/043_0022.png,tsrd,43,Side road on the right,-1,0.018397,17.056736,17.714186,6.598774
+for_unseen_data/images/043_0022_j.png,tsrd,43,Side road on the right,-1,0.017345,20.305642,20.587532,6.852540
+for_unseen_data/images/043_0023.png,tsrd,43,Side road on the right,-1,0.012464,15.317944,15.952871,4.279847
+for_unseen_data/images/043_0023_j.png,tsrd,43,Side road on the right,-1,0.017036,20.319545,20.784941,6.751293
+for_unseen_data/images/043_0024_j.png,tsrd,43,Side road on the right,-1,0.013370,21.125240,21.304752,5.669870
+for_unseen_data/images/043_0025.png,tsrd,43,Side road on the right,-1,0.016120,14.591743,15.206265,5.372769
+for_unseen_data/images/043_0025_j.png,tsrd,43,Side road on the right,-1,0.015452,19.459003,20.236271,6.058100
+for_unseen_data/images/043_0026.png,tsrd,43,Side road on the right,-1,0.012080,14.212839,14.981307,3.944221
+for_unseen_data/images/043_0026_j.png,tsrd,43,Side road on the right,-1,0.019532,21.735094,22.387422,7.854727
+for_unseen_data/images/043_0027.png,tsrd,43,Side road on the right,-1,0.002316,7.192528,7.692789,-0.649450
+for_unseen_data/images/043_0027_j.png,tsrd,43,Side road on the right,-1,0.024003,20.495547,21.276219,9.125588
+for_unseen_data/images/043_0028.png,tsrd,43,Side road on the right,-1,0.001107,6.016589,6.393366,-1.275573
+for_unseen_data/images/043_0028_j.png,tsrd,43,Side road on the right,-1,0.012032,12.997010,13.884872,3.700818
+for_unseen_data/images/043_0029.png,tsrd,43,Side road on the right,-1,0.001741,6.656358,6.967603,-0.942915
+for_unseen_data/images/043_0029_j.png,tsrd,43,Side road on the right,-1,0.012120,13.066471,14.064616,3.743376
+for_unseen_data/images/043_0030_j.png,tsrd,43,Side road on the right,-1,0.028175,19.328676,20.296191,10.309549
+for_unseen_data/images/043_0031.png,tsrd,43,Side road on the right,-1,0.012887,13.540176,14.291817,4.089690
+for_unseen_data/images/043_0031_j.png,tsrd,43,Side road on the right,-1,0.026225,18.439618,19.244223,9.488024
+for_unseen_data/images/043_0032.png,tsrd,43,Side road on the right,-1,0.011806,12.424142,13.168837,3.517781
+for_unseen_data/images/043_0032_j.png,tsrd,43,Side road on the right,-1,0.007401,11.254393,12.019804,1.818738
+for_unseen_data/images/043_0033.png,tsrd,43,Side road on the right,-1,0.012891,12.693834,13.452137,3.932830
+for_unseen_data/images/043_0033_j.png,tsrd,43,Side road on the right,-1,0.012059,18.137314,18.319282,4.670757
+for_unseen_data/images/043_0034.png,tsrd,43,Side road on the right,-1,0.017864,14.551723,15.252283,5.951393
+for_unseen_data/images/043_0034_j.png,tsrd,43,Side road on the right,-1,0.015902,18.292842,18.861265,5.991344
+for_unseen_data/images/043_0035.png,tsrd,43,Side road on the right,-1,0.005700,9.762364,10.511634,0.968182
+for_unseen_data/images/043_0035_j.png,tsrd,43,Side road on the right,-1,0.017351,19.574885,20.074768,6.717957
+for_unseen_data/images/043_0036.png,tsrd,43,Side road on the right,-1,0.027518,27.966089,28.875343,11.703322
+for_unseen_data/images/043_0037.png,tsrd,43,Side road on the right,-1,0.027332,30.395285,31.334085,12.094897
+for_unseen_data/images/043_0039.png,tsrd,43,Side road on the right,-1,0.026518,28.652777,29.304387,11.495614
+for_unseen_data/images/043_0040.png,tsrd,43,Side road on the right,-1,0.004845,13.788405,14.561161,1.433421
+for_unseen_data/images/043_0041.png,tsrd,43,Side road on the right,-1,0.004783,13.613694,14.498406,1.379927
+for_unseen_data/images/043_0042.png,tsrd,43,Side road on the right,-1,0.005105,13.386841,14.239025,1.445736
+for_unseen_data/images/043_0044.png,tsrd,43,Side road on the right,-1,0.011641,21.841985,22.525258,5.222785
+for_unseen_data/images/043_0045.png,tsrd,43,Side road on the right,-1,0.009788,18.186729,18.815581,3.916780
+for_unseen_data/images/043_0046.png,tsrd,43,Side road on the right,-1,0.009919,18.485157,19.093826,4.016590
+for_unseen_data/images/043_0047.png,tsrd,43,Side road on the right,-1,0.008005,12.910713,13.727948,2.331336
+for_unseen_data/images/043_0048.png,tsrd,43,Side road on the right,-1,0.008093,12.957403,13.780374,2.369637
+for_unseen_data/images/043_0049.png,tsrd,43,Side road on the right,-1,0.006979,13.466489,14.369809,2.090418
+for_unseen_data/images/043_0050.png,tsrd,43,Side road on the right,-1,0.007277,13.133861,14.013677,2.128390
+for_unseen_data/images/043_0051.png,tsrd,43,Side road on the right,-1,0.011587,17.250824,17.865904,4.346422
+for_unseen_data/images/043_0052.png,tsrd,43,Side road on the right,-1,0.011514,16.907135,17.567044,4.257644
+for_unseen_data/images/043_0053.png,tsrd,43,Side road on the right,-1,0.010829,15.274630,15.987644,3.722277
+for_unseen_data/images/043_0055.png,tsrd,43,Side road on the right,-1,0.005004,11.547988,12.234380,1.068061
+for_unseen_data/images/043_0056.png,tsrd,43,Side road on the right,-1,0.004938,11.121229,11.793116,0.966107
+for_unseen_data/images/043_0057.png,tsrd,43,Side road on the right,-1,0.029081,27.695406,28.601337,12.178000
+for_unseen_data/images/043_0058.png,tsrd,43,Side road on the right,-1,0.026489,28.401904,29.002767,11.438973
+for_unseen_data/images/043_0059.png,tsrd,43,Side road on the right,-1,0.011429,20.576674,21.311596,4.915017
+for_unseen_data/images/044_0001.png,tsrd,44,Side road on the left,-1,0.009732,11.664116,12.581618,2.678704
+for_unseen_data/images/044_0001_j.png,tsrd,44,Side road on the left,-1,0.013675,19.470358,20.163242,5.463028
+for_unseen_data/images/044_0002.png,tsrd,44,Side road on the left,-1,0.008362,10.308477,11.256397,1.964883
+for_unseen_data/images/044_0002_j.png,tsrd,44,Side road on the left,-1,0.018313,27.751989,28.444513,8.569783
+for_unseen_data/images/044_0003.png,tsrd,44,Side road on the left,-1,0.008532,11.190723,12.156349,2.186930
+for_unseen_data/images/044_0003_j.png,tsrd,44,Side road on the left,-1,0.019258,26.130547,26.573483,8.584276
+for_unseen_data/images/044_0004.png,tsrd,44,Side road on the left,-1,0.010923,17.696804,18.333130,4.206638
+for_unseen_data/images/044_0004_j.png,tsrd,44,Side road on the left,-1,0.019382,28.845017,29.369117,9.133358
+for_unseen_data/images/044_0005.png,tsrd,44,Side road on the left,-1,0.007091,11.082284,11.738255,1.682384
+for_unseen_data/images/044_0005_j.png,tsrd,44,Side road on the left,-1,0.019382,28.299893,28.926840,9.031459
+for_unseen_data/images/044_0006.png,tsrd,44,Side road on the left,-1,0.006402,10.359630,11.031131,1.315749
+for_unseen_data/images/044_0006_j.png,tsrd,44,Side road on the left,-1,0.007370,17.323963,17.120488,2.942890
+for_unseen_data/images/044_0007.png,tsrd,44,Side road on the left,-1,0.006344,10.586392,11.202968,1.338645
+for_unseen_data/images/044_0007_j.png,tsrd,44,Side road on the left,-1,0.007255,17.624913,17.107659,2.960498
+for_unseen_data/images/044_0008.png,tsrd,44,Side road on the left,-1,0.001381,6.160783,6.839465,-1.156536
+for_unseen_data/images/044_0008_j.png,tsrd,44,Side road on the left,-1,0.013921,19.031936,19.595102,5.463747
+for_unseen_data/images/044_0009.png,tsrd,44,Side road on the left,-1,0.000487,4.689503,5.509090,-1.732005
+for_unseen_data/images/044_0009_j.png,tsrd,44,Side road on the left,-1,0.013065,17.773147,18.004994,4.940770
+for_unseen_data/images/044_0010.png,tsrd,44,Side road on the left,-1,0.001127,5.522840,6.130318,-1.361147
+for_unseen_data/images/044_0010_j.png,tsrd,44,Side road on the left,-1,0.013537,17.915815,18.321320,5.126063
+for_unseen_data/images/044_0011.png,tsrd,44,Side road on the left,-1,0.001160,5.690899,5.968155,-1.318642
+for_unseen_data/images/044_0011_j.png,tsrd,44,Side road on the left,-1,0.008886,12.701663,13.627543,2.588335
+for_unseen_data/images/044_0012.png,tsrd,44,Side road on the left,-1,0.001647,6.517113,6.777765,-1.000534
+for_unseen_data/images/044_0012_j.png,tsrd,44,Side road on the left,-1,0.009229,12.710750,13.532979,2.705306
+for_unseen_data/images/044_0013.png,tsrd,44,Side road on the left,-1,0.001081,6.053547,6.059502,-1.277402
+for_unseen_data/images/044_0013_j.png,tsrd,44,Side road on the left,-1,0.014200,18.723792,18.964162,5.499910
+for_unseen_data/images/044_0014.png,tsrd,44,Side road on the left,-1,0.001925,6.557168,6.607711,-0.899619
+for_unseen_data/images/045_0001.png,tsrd,45,Village,-1,0.009880,17.063943,17.325964,3.737819
+for_unseen_data/images/045_0002.png,tsrd,45,Village,-1,0.011368,17.637657,18.058804,4.345133
+for_unseen_data/images/045_0003.png,tsrd,45,Village,-1,0.011201,16.898010,17.128505,4.150749
+for_unseen_data/images/045_0004.png,tsrd,45,Village,-1,0.020231,21.412752,21.989027,8.029385
+for_unseen_data/images/045_0005.png,tsrd,45,Village,-1,0.017218,20.760374,21.393996,6.894861
+for_unseen_data/images/045_0006.png,tsrd,45,Village,-1,0.020061,21.708483,22.123776,8.027534
+for_unseen_data/images/045_0007.png,tsrd,45,Village,-1,0.014100,19.730286,19.572481,5.654445
+for_unseen_data/images/045_0008.png,tsrd,45,Village,-1,0.011672,17.540891,17.992808,4.429210
+for_unseen_data/images/045_0009.png,tsrd,45,Village,-1,0.009405,20.825348,21.013156,4.281297
+for_unseen_data/images/045_0010.png,tsrd,45,Village,-1,0.009484,14.992629,15.420259,3.217550
+for_unseen_data/images/045_0011.png,tsrd,45,Village,-1,0.004317,15.929667,15.940526,1.656238
+for_unseen_data/images/045_0012.png,tsrd,45,Village,-1,0.009480,13.785022,14.036992,2.990470
+for_unseen_data/images/045_0013.png,tsrd,45,Village,-1,0.008986,13.518387,13.741340,2.774611
+for_unseen_data/images/047_0001.png,tsrd,47,Railway crossing without barrier,-1,0.005792,13.142152,14.306279,1.630876
+for_unseen_data/images/047_0001_j.png,tsrd,47,Railway crossing without barrier,-1,0.005908,12.923417,13.677506,1.628973
+for_unseen_data/images/047_0002.png,tsrd,47,Railway crossing without barrier,-1,0.005937,14.079958,14.964109,1.854908
+for_unseen_data/images/047_0002_j.png,tsrd,47,Railway crossing without barrier,-1,0.006037,13.392352,14.451949,1.759983
+for_unseen_data/images/047_0003.png,tsrd,47,Railway crossing without barrier,-1,0.005845,13.605104,14.641223,1.735227
+for_unseen_data/images/047_0003_j.png,tsrd,47,Railway crossing without barrier,-1,0.003414,11.585641,12.504570,0.540749
+for_unseen_data/images/047_0004.png,tsrd,47,Railway crossing without barrier,-1,0.005793,13.125454,14.015695,1.628091
+for_unseen_data/images/047_0004_j.png,tsrd,47,Railway crossing without barrier,-1,0.003177,11.694677,12.663815,0.481482
+for_unseen_data/images/047_0005.png,tsrd,47,Railway crossing without barrier,-1,0.022686,20.750224,22.740875,8.730591
+for_unseen_data/images/047_0005_j.png,tsrd,47,Railway crossing without barrier,-1,0.015025,20.345644,21.988536,6.080336
+for_unseen_data/images/047_0006_j.png,tsrd,47,Railway crossing without barrier,-1,0.014408,18.631240,20.229433,5.552512
+for_unseen_data/images/050_0001.png,tsrd,50,Railway crossing with barrier,-1,0.014350,14.699857,15.369478,4.798136
+for_unseen_data/images/050_0001_j.png,tsrd,50,Railway crossing with barrier,-1,0.008785,18.085449,18.593887,3.560771
+for_unseen_data/images/050_0002.png,tsrd,50,Railway crossing with barrier,-1,0.014325,14.620452,15.268674,4.774891
+for_unseen_data/images/050_0002_j.png,tsrd,50,Railway crossing with barrier,-1,0.006549,13.398438,13.968461,1.933188
+for_unseen_data/images/050_0003.png,tsrd,50,Railway crossing with barrier,-1,0.014674,14.102812,14.755728,4.795418
+for_unseen_data/images/050_0003_j.png,tsrd,50,Railway crossing with barrier,-1,0.009238,12.751741,13.258529,2.715993
+for_unseen_data/images/050_0004.png,tsrd,50,Railway crossing with barrier,-1,0.014673,15.098118,15.818221,4.981132
+for_unseen_data/images/050_0004_j.png,tsrd,50,Railway crossing with barrier,-1,0.008734,12.095190,12.591633,2.423886
+for_unseen_data/images/050_0005.png,tsrd,50,Railway crossing with barrier,-1,0.014396,14.275420,14.901291,4.734256
+for_unseen_data/images/050_0005_j.png,tsrd,50,Railway crossing with barrier,-1,0.007280,14.148911,14.795083,2.319139
+for_unseen_data/images/050_0006.png,tsrd,50,Railway crossing with barrier,-1,0.014308,14.070714,14.706909,4.666417
+for_unseen_data/images/050_0006_j.png,tsrd,50,Railway crossing with barrier,-1,0.001970,8.205430,8.625339,-0.576390
+for_unseen_data/images/050_0007.png,tsrd,50,Railway crossing with barrier,-1,0.011324,11.911063,12.203438,3.259887
+for_unseen_data/images/050_0007_j.png,tsrd,50,Railway crossing with barrier,-1,0.002921,8.715429,9.121265,-0.161455
+for_unseen_data/images/050_0008.png,tsrd,50,Railway crossing with barrier,-1,0.010938,11.727390,12.156524,3.095831
+for_unseen_data/images/050_0008_j.png,tsrd,50,Railway crossing with barrier,-1,0.002636,8.395047,8.728724,-0.317123
+for_unseen_data/images/050_0009.png,tsrd,50,Railway crossing with barrier,-1,0.011025,12.006892,12.463547,3.177316
+for_unseen_data/images/050_0009_j.png,tsrd,50,Railway crossing with barrier,-1,0.006201,10.298850,10.467563,1.236837
+for_unseen_data/images/050_0010.png,tsrd,50,Railway crossing with barrier,-1,0.011896,12.183665,12.605502,3.503076
+for_unseen_data/images/050_0010_j.png,tsrd,50,Railway crossing with barrier,-1,0.006888,11.265894,11.595584,1.648484
+for_unseen_data/images/050_0011.png,tsrd,50,Railway crossing with barrier,-1,0.011963,12.152186,12.446637,3.519708
+for_unseen_data/images/050_0011_j.png,tsrd,50,Railway crossing with barrier,-1,0.006601,12.956051,13.471832,1.867969
+for_unseen_data/images/050_0012.png,tsrd,50,Railway crossing with barrier,-1,0.011771,12.118998,12.507716,3.448979
+for_unseen_data/images/050_0013.png,tsrd,50,Railway crossing with barrier,-1,0.011475,12.450556,12.804116,3.411480
+for_unseen_data/images/050_0014.png,tsrd,50,Railway crossing with barrier,-1,0.011667,11.541908,11.881860,3.306154
+for_unseen_data/images/050_0015.png,tsrd,50,Railway crossing with barrier,-1,0.011876,12.264219,12.665240,3.511412
+for_unseen_data/images/050_0016.png,tsrd,50,Railway crossing with barrier,-1,0.011345,12.207400,12.378158,3.322338
+for_unseen_data/images/050_0017.png,tsrd,50,Railway crossing with barrier,-1,0.011045,12.464014,12.695435,3.269486
+for_unseen_data/images/050_0018.png,tsrd,50,Railway crossing with barrier,-1,0.011624,11.758904,11.993159,3.332266
+for_unseen_data/images/050_0019.png,tsrd,50,Railway crossing with barrier,-1,0.015323,14.734876,15.438330,5.131677
+for_unseen_data/images/050_0020.png,tsrd,50,Railway crossing with barrier,-1,0.015284,14.730525,15.436221,5.117757
+for_unseen_data/images/050_0021.png,tsrd,50,Railway crossing with barrier,-1,0.015804,16.048557,16.685941,5.538890
+for_unseen_data/images/050_0022.png,tsrd,50,Railway crossing with barrier,-1,0.015682,14.876907,15.352767,5.278876
+for_unseen_data/images/050_0023.png,tsrd,50,Railway crossing with barrier,-1,0.016729,14.331509,14.552415,5.528791
+for_unseen_data/images/050_0024.png,tsrd,50,Railway crossing with barrier,-1,0.017323,15.024806,15.475756,5.858012
+for_unseen_data/images/050_0025.png,tsrd,50,Railway crossing with barrier,-1,0.015144,14.176101,14.893723,4.967071
+for_unseen_data/images/050_0026.png,tsrd,50,Railway crossing with barrier,-1,0.015730,15.151027,15.764791,5.346248
+for_unseen_data/images/050_0027.png,tsrd,50,Railway crossing with barrier,-1,0.016485,14.398902,14.641244,5.459387
+for_unseen_data/images/051_0001.png,tsrd,51,Accident-prone area,-1,0.025564,23.978347,24.621237,10.301223
+for_unseen_data/images/051_0001_j.png,tsrd,51,Accident-prone area,-1,0.025509,24.595519,25.529098,10.398106
+for_unseen_data/images/051_0002_j.png,tsrd,51,Accident-prone area,-1,0.014563,18.962401,19.654633,5.666506
+for_unseen_data/images/051_0003_j.png,tsrd,51,Accident-prone area,-1,0.023825,22.269083,22.909132,9.397290
+for_unseen_data/images/051_0004_j.png,tsrd,51,Accident-prone area,-1,0.023438,22.003318,22.723602,9.217553
+for_unseen_data/images/051_0005_j.png,tsrd,51,Accident-prone area,-1,0.007697,13.767325,13.902869,2.387951
+for_unseen_data/images/054_0001.png,tsrd,54,No parking,-1,0.036893,14.924399,15.810905,12.416120
+for_unseen_data/images/054_0001_j.png,tsrd,54,No parking,-1,0.007613,9.895201,10.574166,1.635914
+for_unseen_data/images/054_0002.png,tsrd,54,No parking,-1,0.025191,12.038530,12.860518,7.943988
+for_unseen_data/images/054_0002_j.png,tsrd,54,No parking,-1,0.005192,12.111838,12.610485,1.236641
+for_unseen_data/images/054_0003.png,tsrd,54,No parking,-1,0.034856,13.131226,14.028369,11.396353
+for_unseen_data/images/054_0003_j.png,tsrd,54,No parking,-1,0.019658,17.316744,18.732274,7.071161
+for_unseen_data/images/054_0004.png,tsrd,54,No parking,-1,0.021307,11.960916,12.834626,6.624187
+for_unseen_data/images/054_0004_j.png,tsrd,54,No parking,-1,0.004017,7.920853,8.622719,0.058348
+for_unseen_data/images/054_0005.png,tsrd,54,No parking,-1,0.033852,13.001589,13.971403,11.034707
+for_unseen_data/images/054_0005_j.png,tsrd,54,No parking,-1,0.007796,11.254074,11.891262,1.951425
+for_unseen_data/images/054_0006.png,tsrd,54,No parking,-1,0.041738,17.632222,18.610843,14.550543
+for_unseen_data/images/054_0006_j.png,tsrd,54,No parking,-1,0.021222,13.049545,13.859585,6.799116
+for_unseen_data/images/054_0007.png,tsrd,54,No parking,-1,0.041438,15.371309,16.441073,14.027095
+for_unseen_data/images/054_0007_j.png,tsrd,54,No parking,-1,0.015579,11.563164,12.292385,4.624831
+for_unseen_data/images/054_0008.png,tsrd,54,No parking,-1,0.050702,16.333529,17.053944,17.320307
+for_unseen_data/images/054_0009.png,tsrd,54,No parking,-1,0.048999,16.343988,16.984815,16.749936
+for_unseen_data/images/054_0009_j.png,tsrd,54,No parking,-1,0.005076,10.559843,11.066142,0.907546
+for_unseen_data/images/054_0010.png,tsrd,54,No parking,-1,0.055664,18.026775,18.886205,19.304398
+for_unseen_data/images/054_0010_j.png,tsrd,54,No parking,-1,0.019200,15.489043,16.160667,6.575593
+for_unseen_data/images/054_0011.png,tsrd,54,No parking,-1,0.054914,17.841521,18.750669,19.017716
+for_unseen_data/images/054_0011_j.png,tsrd,54,No parking,-1,0.019332,12.123467,12.785576,5.990835
+for_unseen_data/images/054_0012.png,tsrd,54,No parking,-1,0.052361,17.711124,18.563677,18.135357
+for_unseen_data/images/054_0012_j.png,tsrd,54,No parking,-1,0.013570,11.626886,12.554941,3.961579
+for_unseen_data/images/054_0013.png,tsrd,54,No parking,-1,0.017625,10.662843,11.690544,5.144134
+for_unseen_data/images/054_0013_j.png,tsrd,54,No parking,-1,0.014843,11.829125,12.639060,4.427199
+for_unseen_data/images/054_0014.png,tsrd,54,No parking,-1,0.016947,11.231131,12.301749,5.022507
+for_unseen_data/images/054_0014_j.png,tsrd,54,No parking,-1,0.010105,10.135738,10.995381,2.518362
+for_unseen_data/images/054_0015.png,tsrd,54,No parking,-1,0.025674,14.055458,15.237002,8.483329
+for_unseen_data/images/054_0015_j.png,tsrd,54,No parking,-1,0.038225,19.503348,20.567519,13.719696
+for_unseen_data/images/054_0016.png,tsrd,54,No parking,-1,0.026258,15.207287,16.349420,8.894902
+for_unseen_data/images/054_0016_j.png,tsrd,54,No parking,-1,0.006055,11.557869,12.528446,1.423116
+for_unseen_data/images/054_0017.png,tsrd,54,No parking,-1,0.027814,13.991227,15.243963,9.190511
+for_unseen_data/images/054_0017_j.png,tsrd,54,No parking,-1,0.024492,14.993558,15.828536,8.261452
+for_unseen_data/images/054_0018.png,tsrd,54,No parking,-1,0.019853,11.464616,12.489934,6.042770
+for_unseen_data/images/054_0018_j.png,tsrd,54,No parking,-1,0.017600,16.483804,16.992307,6.223830
+for_unseen_data/images/054_0019.png,tsrd,54,No parking,-1,0.032185,13.209634,14.379434,10.513369
+for_unseen_data/images/054_0019_j.png,tsrd,54,No parking,-1,0.017948,14.415256,15.267845,5.954114
+for_unseen_data/images/054_0020.png,tsrd,54,No parking,-1,0.027943,12.313621,13.400581,8.920273
+for_unseen_data/images/054_0020_j.png,tsrd,54,No parking,-1,0.011155,12.337642,13.400827,3.282831
+for_unseen_data/images/054_0021.png,tsrd,54,No parking,-1,0.051915,16.225819,17.079042,17.707825
+for_unseen_data/images/054_0021_j.png,tsrd,54,No parking,-1,0.006847,14.475107,15.036803,2.234596
+for_unseen_data/images/054_0022.png,tsrd,54,No parking,-1,0.005773,6.982683,7.751889,0.473116
+for_unseen_data/images/054_0022_j.png,tsrd,54,No parking,-1,0.015449,12.603707,13.276863,4.775648
+for_unseen_data/images/054_0023.png,tsrd,54,No parking,-1,0.011117,9.168618,9.952073,2.677682
+for_unseen_data/images/054_0023_j.png,tsrd,54,No parking,-1,0.022658,12.266091,13.003817,7.135262
+for_unseen_data/images/054_0024.png,tsrd,54,No parking,-1,0.010272,8.929420,9.867087,2.348991
+for_unseen_data/images/054_0024_j.png,tsrd,54,No parking,-1,0.025159,14.009475,14.696982,8.301658
+for_unseen_data/images/054_0025.png,tsrd,54,No parking,-1,0.009150,9.183035,10.097508,2.019329
+for_unseen_data/images/054_0025_j.png,tsrd,54,No parking,-1,0.007186,10.535154,11.109278,1.612037
+for_unseen_data/images/054_0026.png,tsrd,54,No parking,-1,0.010465,8.334811,9.385122,2.302704
+for_unseen_data/images/054_0026_j.png,tsrd,54,No parking,-1,0.006486,9.413156,10.224662,1.167056
+for_unseen_data/images/054_0027.png,tsrd,54,No parking,-1,0.030165,13.655159,14.612563,9.917790
+for_unseen_data/images/054_0027_j.png,tsrd,54,No parking,-1,0.017448,17.535614,18.148585,6.369360
+for_unseen_data/images/054_0028.png,tsrd,54,No parking,-1,0.027090,12.874311,13.784045,8.738414
+for_unseen_data/images/054_0028_j.png,tsrd,54,No parking,-1,0.003519,8.999321,9.805280,0.092581
+for_unseen_data/images/054_0029.png,tsrd,54,No parking,-1,0.011927,9.453083,10.223491,3.003073
+for_unseen_data/images/054_0029_j.png,tsrd,54,No parking,-1,0.026078,16.805906,17.432689,9.133236
+for_unseen_data/images/054_0030.png,tsrd,54,No parking,-1,0.022764,12.697082,13.501372,7.251449
+for_unseen_data/images/054_0030_j.png,tsrd,54,No parking,-1,0.021882,17.516557,19.216458,7.855929
+for_unseen_data/images/054_0031.png,tsrd,54,No parking,-1,0.023798,12.891649,13.800055,7.635315
+for_unseen_data/images/054_0031_j.png,tsrd,54,No parking,-1,0.004945,10.387977,10.857051,0.831394
+for_unseen_data/images/054_0032.png,tsrd,54,No parking,-1,0.011047,9.786513,10.701229,2.769659
+for_unseen_data/images/054_0032_j.png,tsrd,54,No parking,-1,0.022128,14.894903,15.698608,7.448543
+for_unseen_data/images/054_0033.png,tsrd,54,No parking,-1,0.011115,9.628216,10.453125,2.762922
+for_unseen_data/images/054_0033_j.png,tsrd,54,No parking,-1,0.003015,7.408456,8.104811,-0.374174
+for_unseen_data/images/054_0034.png,tsrd,54,No parking,-1,0.015519,10.968248,11.652044,4.493460
+for_unseen_data/images/054_0034_j.png,tsrd,54,No parking,-1,0.007933,11.964076,12.437701,2.130186
+for_unseen_data/images/054_0035.png,tsrd,54,No parking,-1,0.021128,11.728106,12.431444,6.520512
+for_unseen_data/images/054_0035_j.png,tsrd,54,No parking,-1,0.011252,12.167854,12.940780,3.283692
+for_unseen_data/images/054_0036.png,tsrd,54,No parking,-1,0.037031,14.631194,15.814790,12.407690
+for_unseen_data/images/054_0036_j.png,tsrd,54,No parking,-1,0.014612,14.377011,14.974791,4.825837
+for_unseen_data/images/054_0037.png,tsrd,54,No parking,-1,0.036588,14.341867,15.437896,12.204728
+for_unseen_data/images/054_0037_j.png,tsrd,54,No parking,-1,0.047920,18.103694,18.748320,16.716255
+for_unseen_data/images/054_0038.png,tsrd,54,No parking,-1,0.035815,14.454876,15.573272,11.966071
+for_unseen_data/images/054_0038_j.png,tsrd,54,No parking,-1,0.005982,10.988388,11.969714,1.292132
+for_unseen_data/images/054_0039.png,tsrd,54,No parking,-1,0.029701,13.225651,13.952449,9.681567
+for_unseen_data/images/054_0039_j.png,tsrd,54,No parking,-1,0.033034,16.661657,17.458532,11.443970
+for_unseen_data/images/054_0040.png,tsrd,54,No parking,-1,0.027518,13.009280,13.823749,8.907481
+for_unseen_data/images/054_0040_j.png,tsrd,54,No parking,-1,0.028302,14.868387,15.544526,9.518478
+for_unseen_data/images/054_0041.png,tsrd,54,No parking,-1,0.028945,13.219179,13.880145,9.426288
+for_unseen_data/images/054_0041_j.png,tsrd,54,No parking,-1,0.015812,13.626860,14.457541,5.088897
+for_unseen_data/images/054_0042.png,tsrd,54,No parking,-1,0.013775,10.521636,11.213796,3.823871
+for_unseen_data/images/054_0042_j.png,tsrd,54,No parking,-1,0.015228,13.623103,14.474608,4.891930
+for_unseen_data/images/054_0043.png,tsrd,54,No parking,-1,0.014120,10.154489,10.972343,3.871185
+for_unseen_data/images/054_0043_j.png,tsrd,54,No parking,-1,0.009918,10.336219,11.251727,2.492992
+for_unseen_data/images/054_0044.png,tsrd,54,No parking,-1,0.017187,11.364011,12.150188,5.128003
+for_unseen_data/images/054_0044_j.png,tsrd,54,No parking,-1,0.009936,10.211331,11.190902,2.475696
+for_unseen_data/images/054_0045.png,tsrd,54,No parking,-1,0.031579,14.906035,15.938297,10.626815
+for_unseen_data/images/054_0045_j.png,tsrd,54,No parking,-1,0.004745,10.343156,10.690675,0.755802
+for_unseen_data/images/054_0046.png,tsrd,54,No parking,-1,0.021422,12.302097,13.206027,6.726611
+for_unseen_data/images/054_0046_j.png,tsrd,54,No parking,-1,0.012957,13.614214,14.453114,4.127055
+for_unseen_data/images/054_0047.png,tsrd,54,No parking,-1,0.023066,13.008681,13.938062,7.411189
+for_unseen_data/images/054_0047_j.png,tsrd,54,No parking,-1,0.028586,13.569332,14.300181,9.371093
+for_unseen_data/images/054_0048.png,tsrd,54,No parking,-1,0.023767,13.011603,13.990144,7.647320
+for_unseen_data/images/054_0048_j.png,tsrd,54,No parking,-1,0.025852,15.209930,16.087939,8.758952
+for_unseen_data/images/054_0049.png,tsrd,54,No parking,-1,0.028465,12.791680,13.781839,9.185064
+for_unseen_data/images/054_0049_j.png,tsrd,54,No parking,-1,0.007235,13.886924,14.439452,2.255043
+for_unseen_data/images/054_0050.png,tsrd,54,No parking,-1,0.022172,11.038658,12.003480,6.742491
+for_unseen_data/images/054_0050_j.png,tsrd,54,No parking,-1,0.009530,14.085100,14.898293,3.063367
+for_unseen_data/images/054_0051.png,tsrd,54,No parking,-1,0.025789,11.923667,12.939853,8.123486
+for_unseen_data/images/054_0051_j.png,tsrd,54,No parking,-1,0.009347,13.955900,14.763338,2.977715
+for_unseen_data/images/054_0052.png,tsrd,54,No parking,-1,0.042598,14.839065,16.000844,14.317444
+for_unseen_data/images/054_0052_j.png,tsrd,54,No parking,-1,0.026155,15.472739,16.234909,8.909907
+for_unseen_data/images/054_0053.png,tsrd,54,No parking,-1,0.018355,10.371365,11.405155,5.334979
+for_unseen_data/images/054_0053_j.png,tsrd,54,No parking,-1,0.028481,15.701592,16.430686,9.734384
+for_unseen_data/images/054_0054.png,tsrd,54,No parking,-1,0.018597,10.301525,11.381738,5.403253
+for_unseen_data/images/054_0054_j.png,tsrd,54,No parking,-1,0.035376,21.789095,22.744732,13.189504
+for_unseen_data/images/054_0055.png,tsrd,54,No parking,-1,0.018189,10.579060,11.599656,5.318015
+for_unseen_data/images/054_0055_j.png,tsrd,54,No parking,-1,0.026176,14.047902,15.009624,8.650624
+for_unseen_data/images/054_0056.png,tsrd,54,No parking,-1,0.013352,9.173350,10.122526,3.429682
+for_unseen_data/images/054_0056_j.png,tsrd,54,No parking,-1,0.033879,15.398857,16.378444,11.491896
+for_unseen_data/images/054_0057.png,tsrd,54,No parking,-1,0.009074,8.075194,8.933537,1.786702
+for_unseen_data/images/054_0057_j.png,tsrd,54,No parking,-1,0.017782,13.546815,14.231688,5.735991
+for_unseen_data/images/054_0058.png,tsrd,54,No parking,-1,0.006529,7.179732,7.967370,0.764019
+for_unseen_data/images/054_0058_j.png,tsrd,54,No parking,-1,0.022259,16.026427,16.761399,7.704081
+for_unseen_data/images/054_0059.png,tsrd,54,No parking,-1,0.040413,15.441724,16.366963,13.695787
+for_unseen_data/images/054_0059_j.png,tsrd,54,No parking,-1,0.011844,10.399182,11.276078,3.152031
+for_unseen_data/images/054_0060.png,tsrd,54,No parking,-1,0.038836,14.945283,15.817914,13.073007
+for_unseen_data/images/054_0060_j.png,tsrd,54,No parking,-1,0.012310,10.402486,11.271261,3.309257
+for_unseen_data/images/054_0061.png,tsrd,54,No parking,-1,0.023656,11.387749,12.175199,7.306473
+for_unseen_data/images/054_0061_j.png,tsrd,54,No parking,-1,0.030724,14.441954,15.238739,10.252726
+for_unseen_data/images/054_0062.png,tsrd,54,No parking,-1,0.032033,13.255368,14.112133,10.470835
+for_unseen_data/images/054_0062_j.png,tsrd,54,No parking,-1,0.012895,12.492608,13.308255,3.896559
+for_unseen_data/images/054_0063.png,tsrd,54,No parking,-1,0.026966,12.277313,13.205038,8.585146
+for_unseen_data/images/054_0063_j.png,tsrd,54,No parking,-1,0.029266,16.825555,18.321599,10.208298
+for_unseen_data/images/054_0064.png,tsrd,54,No parking,-1,0.020072,12.216318,12.951791,6.256883
+for_unseen_data/images/054_0064_j.png,tsrd,54,No parking,-1,0.009466,11.579720,12.242433,2.573534
+for_unseen_data/images/054_0065.png,tsrd,54,No parking,-1,0.019346,12.136001,12.845270,5.997883
+for_unseen_data/images/054_0065_j.png,tsrd,54,No parking,-1,0.034167,19.920359,20.723362,12.433878
+for_unseen_data/images/054_0066.png,tsrd,54,No parking,-1,0.013091,12.480489,13.040920,3.960163
+for_unseen_data/images/054_0066_j.png,tsrd,54,No parking,-1,0.010525,16.705534,17.870596,3.887587
+for_unseen_data/images/054_0067.png,tsrd,54,No parking,-1,0.014953,12.356367,13.000829,4.562723
+for_unseen_data/images/054_0067_j.png,tsrd,54,No parking,-1,0.004169,11.573468,12.228734,0.792206
+for_unseen_data/images/054_0068.png,tsrd,54,No parking,-1,0.057221,18.078372,19.102382,19.837302
+for_unseen_data/images/054_0068_j.png,tsrd,54,No parking,-1,0.011443,12.847788,13.645069,3.474980
+for_unseen_data/images/054_0069.png,tsrd,54,No parking,-1,0.058217,17.930717,19.000216,20.144427
+for_unseen_data/images/054_0069_j.png,tsrd,54,No parking,-1,0.003476,8.804953,9.720850,0.041798
+for_unseen_data/images/054_0070.png,tsrd,54,No parking,-1,0.048424,16.315403,17.063814,16.551353
+for_unseen_data/images/054_0070_j.png,tsrd,54,No parking,-1,0.021978,13.043846,13.752715,7.052119
+for_unseen_data/images/054_0071.png,tsrd,54,No parking,-1,0.032590,15.091138,15.957653,11.001182
+for_unseen_data/images/054_0071_j.png,tsrd,54,No parking,-1,0.029595,13.831047,14.628257,9.759108
+for_unseen_data/images/054_0072.png,tsrd,54,No parking,-1,0.033266,14.709297,15.682876,11.156988
+for_unseen_data/images/054_0072_j.png,tsrd,54,No parking,-1,0.016566,13.437770,14.369248,5.306947
+for_unseen_data/images/054_0073.png,tsrd,54,No parking,-1,0.033958,14.542012,15.511466,11.358278
+for_unseen_data/images/054_0073_j.png,tsrd,54,No parking,-1,0.019862,13.170406,14.066608,6.364653
+for_unseen_data/images/054_0074.png,tsrd,54,No parking,-1,0.005553,7.168877,8.024676,0.433986
+for_unseen_data/images/054_0074_j.png,tsrd,54,No parking,-1,0.008463,9.920481,10.647723,1.926298
+for_unseen_data/images/054_0075.png,tsrd,54,No parking,-1,0.008709,8.741013,9.608546,1.788496
+for_unseen_data/images/054_0075_j.png,tsrd,54,No parking,-1,0.029870,15.448204,16.280411,10.153819
+for_unseen_data/images/054_0076.png,tsrd,54,No parking,-1,0.002442,5.106045,5.910637,-0.997126
+for_unseen_data/images/054_0077.png,tsrd,54,No parking,-1,0.001377,4.405677,5.097049,-1.485958
+for_unseen_data/images/054_0077_j.png,tsrd,54,No parking,-1,0.012839,12.122309,12.940538,3.808520
+for_unseen_data/images/054_0078.png,tsrd,54,No parking,-1,0.024382,12.358473,13.372509,7.731914
+for_unseen_data/images/054_0078_j.png,tsrd,54,No parking,-1,0.010688,10.587183,11.589741,2.798678
+for_unseen_data/images/054_0079.png,tsrd,54,No parking,-1,0.005871,7.468489,8.288336,0.596862
+for_unseen_data/images/054_0079_j.png,tsrd,54,No parking,-1,0.004227,8.198926,8.971519,0.180902
+for_unseen_data/images/054_0080.png,tsrd,54,No parking,-1,0.007550,8.343654,9.210608,1.324715
+for_unseen_data/images/054_0080_j.png,tsrd,54,No parking,-1,0.004404,8.337240,9.115639,0.266241
+for_unseen_data/images/054_0081.png,tsrd,54,No parking,-1,0.029261,12.795642,13.805295,9.453315
+for_unseen_data/images/054_0081_j.png,tsrd,54,No parking,-1,0.013674,12.031476,12.847556,4.072159
+for_unseen_data/images/054_0082.png,tsrd,54,No parking,-1,0.017120,10.513462,11.424565,4.946495
+for_unseen_data/images/054_0082_j.png,tsrd,54,No parking,-1,0.005391,9.589044,10.403742,0.831939
+for_unseen_data/images/054_0083.png,tsrd,54,No parking,-1,0.011657,10.456523,11.290440,3.099905
+for_unseen_data/images/054_0083_j.png,tsrd,54,No parking,-1,0.012328,11.335266,12.173186,3.489669
+for_unseen_data/images/054_0084.png,tsrd,54,No parking,-1,0.005940,7.194401,7.834928,0.568816
+for_unseen_data/images/054_0084_j.png,tsrd,54,No parking,-1,0.010021,8.819170,9.908545,2.244029
+for_unseen_data/images/054_0085.png,tsrd,54,No parking,-1,0.005754,7.255271,7.965632,0.517685
+for_unseen_data/images/054_0085_j.png,tsrd,54,No parking,-1,0.012854,11.066765,12.133451,3.616251
+for_unseen_data/images/054_0086.png,tsrd,54,No parking,-1,0.043856,15.557708,16.314021,14.874554
+for_unseen_data/images/054_0086_j.png,tsrd,54,No parking,-1,0.039367,15.080255,15.579275,13.276690
+for_unseen_data/images/054_0087.png,tsrd,54,No parking,-1,0.042604,15.362060,16.094583,14.417223
+for_unseen_data/images/054_0087_j.png,tsrd,54,No parking,-1,0.040366,16.046796,16.899729,13.793096
+for_unseen_data/images/054_0088.png,tsrd,54,No parking,-1,0.041415,15.035879,15.764329,13.956665
+for_unseen_data/images/054_0088_j.png,tsrd,54,No parking,-1,0.041167,20.867652,21.678775,14.963439
+for_unseen_data/images/054_0089.png,tsrd,54,No parking,-1,0.036807,15.696686,16.452023,12.531580
+for_unseen_data/images/054_0089_j.png,tsrd,54,No parking,-1,0.003147,6.968323,7.889379,-0.412086
+for_unseen_data/images/054_0090.png,tsrd,54,No parking,-1,0.039106,16.642992,17.206748,13.481094
+for_unseen_data/images/054_0091.png,tsrd,54,No parking,-1,0.008216,10.113455,10.903861,1.879361
+for_unseen_data/images/054_0092.png,tsrd,54,No parking,-1,0.008057,9.933113,10.657970,1.792215
+for_unseen_data/images/054_0093.png,tsrd,54,No parking,-1,0.002717,11.293230,11.898749,0.251849
+for_unseen_data/images/054_0097.png,tsrd,54,No parking,-1,0.029609,17.578810,18.533453,10.464374
+for_unseen_data/images/054_0098.png,tsrd,54,No parking,-1,0.007401,11.302576,11.997455,1.827744
+for_unseen_data/images/054_0099.png,tsrd,54,No parking,-1,0.005036,11.769948,12.232925,1.120305
+for_unseen_data/images/054_0100.png,tsrd,54,No parking,-1,0.029060,17.849234,18.575676,10.330421
+for_unseen_data/images/054_0101.png,tsrd,54,No parking,-1,0.009508,12.559315,13.531016,2.770762
+for_unseen_data/images/054_0102.png,tsrd,54,No parking,-1,0.020208,16.263999,17.569983,7.059211
+for_unseen_data/images/054_0103.png,tsrd,54,No parking,-1,0.021971,16.317606,17.011572,7.661722
+for_unseen_data/images/054_0104.png,tsrd,54,No parking,-1,0.002725,8.056828,8.677585,-0.350436
+for_unseen_data/images/054_0105.png,tsrd,54,No parking,-1,0.003361,7.823289,8.562941,-0.180351
+for_unseen_data/images/054_0106.png,tsrd,54,No parking,-1,0.013394,12.943609,13.600374,4.148562
+for_unseen_data/images/054_0107.png,tsrd,54,No parking,-1,0.008142,11.123368,11.763707,2.043273
+for_unseen_data/images/054_0108.png,tsrd,54,No parking,-1,0.020015,12.404346,13.272651,6.272874
+for_unseen_data/images/054_0109.png,tsrd,54,No parking,-1,0.029937,15.012649,15.810039,10.094918
+for_unseen_data/images/054_0110.png,tsrd,54,No parking,-1,0.009456,13.097701,13.674566,2.853925
+for_unseen_data/images/054_0112.png,tsrd,54,No parking,-1,0.023043,15.267000,16.055732,7.825601
+for_unseen_data/images/054_0113.png,tsrd,54,No parking,-1,0.023375,11.743343,12.790937,7.278508
+for_unseen_data/images/054_0114.png,tsrd,54,No parking,-1,0.023246,11.903480,12.902905,7.265089
+for_unseen_data/images/054_0115.png,tsrd,54,No parking,-1,0.021633,11.567167,12.537459,6.660143
+for_unseen_data/images/054_0117.png,tsrd,54,No parking,-1,0.022539,11.799842,12.794371,7.008115
+for_unseen_data/images/054_0118.png,tsrd,54,No parking,-1,0.023680,11.912162,12.926133,7.412566
+for_unseen_data/images/054_0119.png,tsrd,54,No parking,-1,0.038111,15.170430,15.962014,12.871443
+for_unseen_data/images/054_0120.png,tsrd,54,No parking,-1,0.036705,14.930614,15.739225,12.354101
+for_unseen_data/images/054_0121.png,tsrd,54,No parking,-1,0.040624,15.591683,16.432142,13.794729
+for_unseen_data/images/054_0122.png,tsrd,54,No parking,-1,0.038791,15.338498,16.128153,13.131386
+for_unseen_data/images/054_0123.png,tsrd,54,No parking,-1,0.047300,16.163939,16.984659,16.145298
+for_unseen_data/images/054_0124.png,tsrd,54,No parking,-1,0.045305,16.361826,17.131203,15.511830
+for_unseen_data/images/054_0125.png,tsrd,54,No parking,-1,0.042392,15.300979,16.063337,14.334559
+for_unseen_data/images/054_0126.png,tsrd,54,No parking,-1,0.041841,15.373620,16.105922,14.162963
+for_unseen_data/images/054_0127.png,tsrd,54,No parking,-1,0.039590,16.466974,17.122907,13.610849
+for_unseen_data/images/054_0128.png,tsrd,54,No parking,-1,0.040037,16.332236,17.078676,13.735886
+for_unseen_data/images/054_0129.png,tsrd,54,No parking,-1,0.008464,9.955155,10.746887,1.933116
+for_unseen_data/images/054_0130.png,tsrd,54,No parking,-1,0.008264,9.878305,10.636101,1.851537
+for_unseen_data/images/054_0133.png,tsrd,54,No parking,-1,0.002525,10.677434,11.262721,0.072214
+for_unseen_data/images/054_0135.png,tsrd,54,No parking,-1,0.029025,17.095417,18.326810,10.177750
+for_unseen_data/images/054_0136.png,tsrd,54,No parking,-1,0.007069,10.171815,10.840649,1.504799
+for_unseen_data/images/054_0137.png,tsrd,54,No parking,-1,0.005134,10.727109,11.251261,0.958305
+for_unseen_data/images/054_0138.png,tsrd,54,No parking,-1,0.028049,18.052401,18.913260,10.028633
+for_unseen_data/images/054_0139.png,tsrd,54,No parking,-1,0.010163,12.641036,13.739294,3.006163
+for_unseen_data/images/054_0140.png,tsrd,54,No parking,-1,0.019621,16.309316,17.740293,6.870410
+for_unseen_data/images/054_0141.png,tsrd,54,No parking,-1,0.021737,16.705789,17.398711,7.655644
+for_unseen_data/images/054_0142.png,tsrd,54,No parking,-1,0.002810,7.442962,8.059457,-0.436618
+for_unseen_data/images/054_0143.png,tsrd,54,No parking,-1,0.003466,7.954558,8.654027,-0.120526
+for_unseen_data/images/054_0144.png,tsrd,54,No parking,-1,0.013133,13.387544,14.000754,4.143832
+for_unseen_data/images/054_0145.png,tsrd,54,No parking,-1,0.008095,12.028208,12.686509,2.196617
+for_unseen_data/images/054_0146.png,tsrd,54,No parking,-1,0.021413,12.899431,13.695002,6.835244
+for_unseen_data/images/054_0147.png,tsrd,54,No parking,-1,0.032297,15.067290,15.756105,10.898256
+for_unseen_data/images/054_0148.png,tsrd,54,No parking,-1,0.009257,13.364681,13.886389,2.836954
+for_unseen_data/images/054_0149.png,tsrd,54,No parking,-1,0.016076,12.163398,12.930932,4.904057
+for_unseen_data/images/054_0150.png,tsrd,54,No parking,-1,0.022733,14.600324,15.406296,7.596800
+for_unseen_data/images/054_0152.png,tsrd,54,No parking,-1,0.024126,11.896183,12.935796,7.559466
+for_unseen_data/images/054_0153.png,tsrd,54,No parking,-1,0.021903,11.658990,12.653133,6.768046
+for_unseen_data/images/054_0154.png,tsrd,54,No parking,-1,0.021210,11.554774,12.506299,6.515669
+for_unseen_data/images/054_0155.png,tsrd,54,No parking,-1,0.022175,11.670425,12.656304,6.861594
+for_unseen_data/images/054_0156.png,tsrd,54,No parking,-1,0.022571,11.767053,12.732249,7.012740
+for_unseen_data/images/054_0157.png,tsrd,54,No parking,-1,0.037859,15.372206,16.241457,12.824471
+for_unseen_data/images/054_0158.png,tsrd,54,No parking,-1,0.035459,15.008304,15.803961,11.949881
+for_unseen_data/images/054_0159.png,tsrd,54,No parking,-1,0.037729,15.315332,16.180914,12.770150
+for_unseen_data/images/054_0160.png,tsrd,54,No parking,-1,0.039115,15.629386,16.474746,13.294648
+for_unseen_data/images/054_0161.png,tsrd,54,No parking,-1,0.045423,16.223505,17.021664,15.525630
+for_unseen_data/images/057_0001.png,tsrd,57,Stop for inspection,-1,0.013856,21.266715,23.128587,5.859645
+for_unseen_data/images/057_0002.png,tsrd,57,Stop for inspection,-1,0.015061,20.886223,22.874590,6.193484
+for_unseen_data/images/057_0003_j.png,tsrd,57,Stop for inspection,-1,0.015469,20.538382,22.487950,6.265579

@@ -1,0 +1,27 @@
+{
+  "n_train": 33359,
+  "latent_dim": 128,
+  "ridge": 1e-06,
+  "condition_number_global": 1055.1416180565714,
+  "condition_number_class": 974.3359934968086,
+  "train": {
+    "mahalanobis": 8.722731942068545,
+    "mahalanobis_class": 8.549700261146494,
+    "combined": -0.7127245408924929
+  },
+  "val": {
+    "mahalanobis": 8.899611874114608,
+    "mahalanobis_class": 8.889087879118279,
+    "combined": -0.5887590135100849
+  },
+  "test_seen": {
+    "mahalanobis": 8.582926107691872,
+    "mahalanobis_class": 8.539937380869821,
+    "combined": -0.6666610431754455
+  },
+  "unseen_test": {
+    "mahalanobis": 13.730707495361631,
+    "mahalanobis_class": 14.598148174121055,
+    "combined": 3.92062954923937
+  }
+}

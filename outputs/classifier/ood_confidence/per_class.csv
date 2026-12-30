@@ -1,0 +1,70 @@
+group,class_name,n,flagged_unseen
+seen,Ahead only,390,0.1358974358974359
+seen,Beware of ice/snow,150,0.18
+seen,Bicycles crossing,90,0.022222222222222223
+seen,Bumpy road,120,0.26666666666666666
+seen,Children crossing,150,0.21333333333333335
+seen,Dangerous curve left,60,0.11666666666666667
+seen,Dangerous curve right,90,0.06666666666666667
+seen,Double curve,90,0.4444444444444444
+seen,End of all speed and passing limits,60,0.48333333333333334
+seen,End of no passing,60,0.03333333333333333
+seen,End of no passing for vehicles over 3.5t,90,0.32222222222222224
+seen,End of speed limit (80km/h),150,0.30666666666666664
+seen,General caution,390,0.17692307692307693
+seen,Go straight or left,60,0.08333333333333333
+seen,Go straight or right,120,0.075
+seen,Keep left,90,0.05555555555555555
+seen,Keep right,690,0.08550724637681159
+seen,No entry,360,0.11388888888888889
+seen,No passing,480,0.10416666666666667
+seen,No passing for vehicles over 3.5t,660,0.03939393939393939
+seen,No vehicles,210,0.11904761904761904
+seen,Pedestrians,60,0.5166666666666667
+seen,Priority road,690,0.042028985507246375
+seen,Right-of-way at next intersection,420,0.15714285714285714
+seen,Road narrows on the right,90,0.07777777777777778
+seen,Road work,480,0.19583333333333333
+seen,Roundabout mandatory,90,0.16666666666666666
+seen,Slippery road,150,0.12666666666666668
+seen,Speed limit (100km/h),450,0.10444444444444445
+seen,Speed limit (120km/h),450,0.08
+seen,Speed limit (20km/h),60,0.13333333333333333
+seen,Speed limit (30km/h),720,0.03333333333333333
+seen,Speed limit (50km/h),750,0.02666666666666667
+seen,Speed limit (60km/h),450,0.13555555555555557
+seen,Speed limit (70km/h),660,0.08787878787878788
+seen,Speed limit (80km/h),630,0.06507936507936508
+seen,Stop,270,0.044444444444444446
+seen,Traffic signals,180,0.17777777777777778
+seen,Turn left ahead,120,0.016666666666666666
+seen,Turn right ahead,210,0.11904761904761904
+seen,Vehicles over 3.5t prohibited,150,0.006666666666666667
+seen,Wild animals crossing,270,0.022222222222222223
+seen,Yield,720,0.02361111111111111
+unseen,Accident-prone area,6,1.0
+unseen,Bicycle lane,63,1.0
+unseen,Detour left or right (warning),8,1.0
+unseen,Honk,35,1.0
+unseen,Motor vehicles only,183,1.0
+unseen,No U-turn,29,1.0
+unseen,No honking,95,1.0
+unseen,No left or right turn,53,1.0
+unseen,No left turn,114,1.0
+unseen,No motor vehicles,105,1.0
+unseen,No parking,239,1.0
+unseen,No right turn,62,1.0
+unseen,No straight ahead,62,1.0
+unseen,No straight or left turn,9,1.0
+unseen,No straight or right turn,1,1.0
+unseen,Railway crossing with barrier,38,1.0
+unseen,Railway crossing without barrier,11,1.0
+unseen,Side road on the left,27,1.0
+unseen,Side road on the right,87,1.0
+unseen,Slow down,25,0.96
+unseen,Steep ascent,13,1.0
+unseen,Steep descent,20,1.0
+unseen,Stop for inspection,3,1.0
+unseen,Turn left or right,7,1.0
+unseen,U-turn,30,1.0
+unseen,Village,13,1.0
